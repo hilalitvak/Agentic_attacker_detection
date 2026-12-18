@@ -1,0 +1,12 @@
+{
+  "session_id": "script_enum_02",
+  "meta": {
+    "capture_source": "ebpf",
+    "label": "script",
+    "session_root_pid": 0,
+    "t0": null,
+    "t1": null
+  },
+  "events": [],
+  "commands": []
+}
