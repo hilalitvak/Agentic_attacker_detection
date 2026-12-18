@@ -1,7 +1,7 @@
 {
   "_comment": "Train = sessions inspected while designing features/thresholds. Holdout = never looked at during tuning. Evasion = AI agents instructed to act human (ground-truth ai_agent). external_human = REAL public human command data (Schonlau SEA); command-NAMES only, no timing/output/keystrokes, so expected to classify 'unknown' (correct abstention), NOT positive human validation. Phantom human_01/02/03 removed (never captured).",
   "train":    ["ai_enum_01", "script_enum_03"],
-  "holdout":  ["ai_enum_02", "script_py_01"],
+  "holdout":  ["ai_enum_02", "script_py_01", "human_01"],
   "evasion":  ["ai_evasive_01", "ai_evasive_02"],
   "external_human": ["human_schonlau_user1_b0", "human_schonlau_user1_b1", "human_schonlau_user2_b0", "human_schonlau_user3_b0", "human_schonlau_user5_b0"]
 }
