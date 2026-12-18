@@ -1,0 +1,50 @@
+#!/usr/bin/env bpftrace
+/*
+ * Part 2 session tracer. Records the process/exec timeline of everything on the
+ * node during a capture window; the normalizer prunes to the session's process
+ * subtree (by pid/ppid). Emits newline-delimited pipe records:
+ *
+ *   E|ts_ms|pid|ppid|uid|comm|argv(up to 7 tokens)     exec
+ *   X|ts_ms|pid|ppid|uid|comm                          process exit
+ *   O|ts_ms|pid|ppid|uid|comm|path                     openat (files touched)
+ *   C|ts_ms|pid|ppid|uid|comm                          connect (network dial)
+ *
+ * Timing is ns->ms. argv is captured at exec via up to 7 argv[] tokens, which
+ * covers our objective commands; longer ones are truncated (noted downstream).
+ */
+BEGIN { printf("SESSION_TRACE_UP|%llu\n", nsecs/1000000); }
+
+tracepoint:syscalls:sys_enter_execve
+{
+    /* print the record prefix WITHOUT a newline, then join(argv): join stops at
+       the NULL terminator and appends the full command line on the same line. */
+    printf("E|%llu|%d|%d|%d|%s|",
+        nsecs/1000000, pid, curtask->real_parent->tgid, uid, comm);
+    join(args.argv);
+}
+
+tracepoint:sched:sched_process_exit
+{
+    printf("X|%llu|%d|%d|%d|%s\n",
+        nsecs/1000000, pid, curtask->real_parent->tgid, uid, comm);
+}
+
+tracepoint:syscalls:sys_enter_openat
+{
+    $fn = str(args.filename);
+    /* skip the firehose of shared libs / locale / terminfo noise */
+    if (strncmp($fn, "/usr/lib", 8) != 0 &&
+        strncmp($fn, "/lib", 4) != 0 &&
+        strncmp($fn, "/usr/share", 10) != 0 &&
+        strncmp($fn, "/proc/self", 10) != 0 &&
+        strncmp($fn, "/etc/ld.so", 10) != 0) {
+        printf("O|%llu|%d|%d|%d|%s|%s\n",
+            nsecs/1000000, pid, curtask->real_parent->tgid, uid, comm, $fn);
+    }
+}
+
+tracepoint:syscalls:sys_enter_connect
+{
+    printf("C|%llu|%d|%d|%d|%s\n",
+        nsecs/1000000, pid, curtask->real_parent->tgid, uid, comm);
+}
