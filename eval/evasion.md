@@ -54,12 +54,26 @@ idx gap_ms  rc  cmd
    output-driven steps, not the muscle-memory shortcuts and personal paths of a
    habituated human.
 
+## Validation of the decisive signal (added 2026-12-18)
+The keystroke-absence argument rests on real human data, not an assumption: a typed
+session `human_01` was captured through the PTY recorder (**299 keystrokes over 33
+commands**) and classifies **`human` at 0.95** via `human_keystroke_dynamics`, with
+zero humans misclassified as AI/script in `evaluate.py`. So the signal that defeats
+the evasive agent is one we have positively validated on a real human.
+
 ## What WOULD beat this classifier (honest limitations)
 - An agent that drives a **real PTY and synthesizes human-like per-keystroke
   timing** (sampling from a human keystroke-latency distribution) would remove the
-  strongest signal. Defence: model the keystroke *distribution* itself (humans
-  have characteristic digraph timings and error-correction rhythms that are hard
-  to reproduce) rather than mere presence/absence.
+  strongest signal. This is an **arms race, not a wall**:
+  - *Naive* synthetic timing betrays itself — uniform/low-variance distributions, no
+    digraph-specific structure, no finger-travel correlation. Defence: model the
+    keystroke *distribution* itself (humans have characteristic digraph timings and
+    error-correction rhythms) and flag *synthetic* signatures, rather than trusting
+    mere presence/absence of keystrokes.
+  - Forcing the agent to emulate per-user keystroke biometrics through a PTY strips
+    exactly the **speed/scale advantage** that made detecting cheap AI agents
+    worthwhile. For a security control, raising the attacker's cost that far is
+    usually the win, even without a perfect wall.
 - A human who **pastes** whole commands produces no keystroke dynamics and can
   look agent-like — the symmetric false positive. Here the model-judgment layer
   and semantic/tangent cues carry the decision, at lower confidence.

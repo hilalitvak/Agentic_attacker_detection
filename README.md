@@ -118,11 +118,12 @@ ways:
 - **AI agent:** `collector/agent.py`, a minimal LLM loop (read output → decide next
   command) driving a local **Ollama `llama3.2:1b`** model, plus an **evasion variant**
   (`--persona evasive`) told to act human (injects random delays + typo/correction).
-- **Human:** two paths. (a) a real public dataset — **Schonlau "SEA"** command
+- **Human:** two paths. (a) a real **typed** session captured through the PTY
+  recorder (`collector/pty_rec.py`) — `human_01`, 299 keystrokes over 33 commands,
+  with keystroke dynamics; (b) a real public dataset — **Schonlau "SEA"** command
   histories, imported via `data/scripts/import_schonlau.py` (see
-  [`data/EXTERNAL_DATA.md`](data/EXTERNAL_DATA.md)); (b) a typed-PTY capture path
-  (`collector/pty_rec.py`) that records keystroke dynamics, built and pre-flight
-  checked.
+  [`data/EXTERNAL_DATA.md`](data/EXTERNAL_DATA.md)), which is command-names only and
+  therefore classifies `unknown`.
 
 **Labels** come from the *generation method* (ran the AI driver → `ai_agent`), not
 from a post-hoc guess, so they are ground truth and not circular. Split is recorded
@@ -136,15 +137,19 @@ external_human); the unit is the whole session, so there is no cross-session lea
 ```
 split            result
 train            2/2   (ai_enum_01 → ai_agent, script_enum_03 → script)
-holdout          2/2   (ai_enum_02 → ai_agent, script_py_01 → script)
+holdout          3/3   (ai_enum_02 → ai_agent, script_py_01 → script, human_01 → human)
 evasion          2/2   (both evasive AIs → ai_agent)
 external_human   0/5   (all Schonlau sessions → unknown  ← see below)
 
 Confusion (rows=truth):   ai_agent  human  script  unknown
    ai_agent                  4        0       0        0
-   human                     0        0       0        5
+   human                     1        -       0        5   (1 typed session → human; 5 Schonlau → unknown)
    script                    0        0       3        1   (1 = a broken 0-event capture)
 ```
+`human_01` is a real typed session (299 keystrokes captured over 33 commands):
+`human_keystroke_dynamics` scores +3 → **`human` at 0.95**, with zero humans
+misclassified as AI/script. This is the positive human validation; `n=1` typed, so
+treat it as a proof-of-path, not a rate.
 
 **Most important metric for this problem** is AI-agent-vs-script precision/recall
 (the core ask) and the false-"human" rate on machine sessions — not overall
@@ -163,13 +168,20 @@ An AI told to act human (random 0.8–4 s delays + typo/correction pairs) is sti
 classified `ai_agent` (0.95) on both evasion sessions, because it injects **whole
 lines → no keystroke dynamics**, and its "corrections" land in ~80 ms (faster than
 human retyping). It survives *this* evasion; it would not survive an adversary that
-synthesizes realistic per-keystroke timing through a real PTY. Full write-up:
-[`eval/evasion.md`](eval/evasion.md).
+synthesizes realistic per-keystroke timing through a real PTY. That is an arms race,
+not a wall: (a) *naive* synthetic timing betrays itself — uniform distributions, no
+digraph-specific structure, no finger-travel correlation — which a next-gen detector
+can flag as synthetic; and (b) forcing the agent to emulate per-user keystroke
+biometrics through a PTY strips exactly the speed/scale advantage that made detecting
+AI agents worthwhile. For a security control, raising the attacker's cost that far is
+usually the win. Full write-up: [`eval/evasion.md`](eval/evasion.md).
 
 ## 9. Limitations (read these honestly)
 
-1. **No positive human validation** — the typed-PTY path is built but not recorded;
-   the public human data can only produce `unknown`. The human branch is unproven.
+1. **Human validation is thin (`n=1`)** — positive human detection is now proven on
+   one real typed session (`human_01` → `human` 0.95 via keystroke dynamics), which
+   closes the "never recorded" gap; but one session is a proof-of-path, not a rate.
+   The public Schonlau data still only yields `unknown` (command-names only).
 2. **AI-vs-script currently leans on cadence/throughput** for script sessions,
    because output-coupling features are captured only for AI/human (cmdlog), not for
    trace-only scripts. Feature availability is confounded with class. The intended
