@@ -1,0 +1,11031 @@
+{
+"session_id": "human_02",
+"meta": {
+"capture_source": "ebpf+pty+keystroke",
+"label": "human",
+"session_root_pid": 14165,
+"n_keystrokes": 158,
+"t0": "1797619479811",
+"t1": "1797619572989",
+"note": "second live human sample (typed, with authentic typos/corrections)"
+},
+"events": [
+{
+"seq": 0,
+"ts_ms": 18514434,
+"type": "exec",
+"pid": 14165,
+"ppid": 14129,
+"comm": "bash",
+"cmd": "python3 /tmp/pty_rec.py /home/ubuntu/cap2/c2_paste"
+},
+{
+"seq": 1,
+"ts_ms": 18514437,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/usr/pyvenv.cfg"
+},
+{
+"seq": 2,
+"ts_ms": 18514437,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/usr/bin/pyvenv.cfg"
+},
+{
+"seq": 3,
+"ts_ms": 18514437,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/usr/bin/python3._pth"
+},
+{
+"seq": 4,
+"ts_ms": 18514437,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/usr/bin/python3.14._pth"
+},
+{
+"seq": 5,
+"ts_ms": 18514437,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/usr/bin/pybuilddir.txt"
+},
+{
+"seq": 6,
+"ts_ms": 18514438,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/etc/localtime"
+},
+{
+"seq": 7,
+"ts_ms": 18514442,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/usr/local/lib/python3.14/dist-packages"
+},
+{
+"seq": 8,
+"ts_ms": 18514443,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/usr/local/lib/python3.14/dist-packages"
+},
+{
+"seq": 9,
+"ts_ms": 18514444,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/tmp/pty_rec.py"
+},
+{
+"seq": 10,
+"ts_ms": 18514444,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/tmp/pty_rec.py"
+},
+{
+"seq": 11,
+"ts_ms": 18514448,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/tmp"
+},
+{
+"seq": 12,
+"ts_ms": 18514452,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/home/ubuntu/cap2/c2_paste/keystroke.log"
+},
+{
+"seq": 13,
+"ts_ms": 18514452,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/home/ubuntu/cap2/c2_paste/cmdlog"
+},
+{
+"seq": 14,
+"ts_ms": 18514452,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/home/ubuntu/cap2/c2_paste/meta"
+},
+{
+"seq": 15,
+"ts_ms": 18514452,
+"type": "open",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3",
+"path": "/dev/ptmx"
+},
+{
+"seq": 16,
+"ts_ms": 18514456,
+"type": "exec",
+"pid": 14166,
+"ppid": 14165,
+"comm": "python3",
+"cmd": "bash --norc -i"
+},
+{
+"seq": 17,
+"ts_ms": 18514457,
+"type": "exec",
+"pid": 14166,
+"ppid": 14165,
+"comm": "python3",
+"cmd": "bash --norc -i"
+},
+{
+"seq": 18,
+"ts_ms": 18514457,
+"type": "exec",
+"pid": 14166,
+"ppid": 14165,
+"comm": "python3",
+"cmd": "bash --norc -i"
+},
+{
+"seq": 19,
+"ts_ms": 18514457,
+"type": "exec",
+"pid": 14166,
+"ppid": 14165,
+"comm": "python3",
+"cmd": "bash --norc -i"
+},
+{
+"seq": 20,
+"ts_ms": 18514458,
+"type": "open",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash",
+"path": "/dev/tty"
+},
+{
+"seq": 21,
+"ts_ms": 18514459,
+"type": "connect",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash"
+},
+{
+"seq": 22,
+"ts_ms": 18514459,
+"type": "connect",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash"
+},
+{
+"seq": 23,
+"ts_ms": 18514459,
+"type": "open",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash",
+"path": "/etc/nsswitch.conf"
+},
+{
+"seq": 24,
+"ts_ms": 18514459,
+"type": "open",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash",
+"path": "/etc/passwd"
+},
+{
+"seq": 25,
+"ts_ms": 18514459,
+"type": "open",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash",
+"path": "/home/ubuntu/.bash_history"
+},
+{
+"seq": 26,
+"ts_ms": 18514459,
+"type": "open",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash",
+"path": "/home/ubuntu/.bash_history"
+},
+{
+"seq": 27,
+"ts_ms": 18514459,
+"type": "open",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash",
+"path": "/home/ubuntu/.inputrc"
+},
+{
+"seq": 28,
+"ts_ms": 18514459,
+"type": "open",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash",
+"path": "/etc/inputrc"
+},
+{
+"seq": 29,
+"ts_ms": 18528183,
+"type": "exit",
+"pid": 14170,
+"ppid": 14166,
+"comm": "bash"
+},
+{
+"seq": 30,
+"ts_ms": 18538969,
+"type": "exit",
+"pid": 14171,
+"ppid": 14166,
+"comm": "bash"
+},
+{
+"seq": 31,
+"ts_ms": 18544264,
+"type": "exec",
+"pid": 14172,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "whoami"
+},
+{
+"seq": 32,
+"ts_ms": 18544267,
+"type": "open",
+"pid": 14172,
+"ppid": 14166,
+"comm": "whoami",
+"path": "/proc/filesystems"
+},
+{
+"seq": 33,
+"ts_ms": 18544268,
+"type": "connect",
+"pid": 14172,
+"ppid": 14166,
+"comm": "whoami"
+},
+{
+"seq": 34,
+"ts_ms": 18544268,
+"type": "connect",
+"pid": 14172,
+"ppid": 14166,
+"comm": "whoami"
+},
+{
+"seq": 35,
+"ts_ms": 18544268,
+"type": "open",
+"pid": 14172,
+"ppid": 14166,
+"comm": "whoami",
+"path": "/etc/nsswitch.conf"
+},
+{
+"seq": 36,
+"ts_ms": 18544268,
+"type": "open",
+"pid": 14172,
+"ppid": 14166,
+"comm": "whoami",
+"path": "/etc/passwd"
+},
+{
+"seq": 37,
+"ts_ms": 18544268,
+"type": "exit",
+"pid": 14172,
+"ppid": 14166,
+"comm": "whoami"
+},
+{
+"seq": 38,
+"ts_ms": 18546924,
+"type": "exec",
+"pid": 14173,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "id"
+},
+{
+"seq": 39,
+"ts_ms": 18546928,
+"type": "open",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id",
+"path": "/proc/filesystems"
+},
+{
+"seq": 40,
+"ts_ms": 18546929,
+"type": "connect",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id"
+},
+{
+"seq": 41,
+"ts_ms": 18546929,
+"type": "connect",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id"
+},
+{
+"seq": 42,
+"ts_ms": 18546929,
+"type": "open",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id",
+"path": "/etc/nsswitch.conf"
+},
+{
+"seq": 43,
+"ts_ms": 18546929,
+"type": "open",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id",
+"path": "/etc/passwd"
+},
+{
+"seq": 44,
+"ts_ms": 18546929,
+"type": "connect",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id"
+},
+{
+"seq": 45,
+"ts_ms": 18546929,
+"type": "connect",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id"
+},
+{
+"seq": 46,
+"ts_ms": 18546929,
+"type": "open",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id",
+"path": "/etc/group"
+},
+{
+"seq": 47,
+"ts_ms": 18546929,
+"type": "open",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id",
+"path": "/etc/group"
+},
+{
+"seq": 48,
+"ts_ms": 18546929,
+"type": "open",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id",
+"path": "/etc/group"
+},
+{
+"seq": 49,
+"ts_ms": 18546929,
+"type": "open",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id",
+"path": "/etc/group"
+},
+{
+"seq": 50,
+"ts_ms": 18546929,
+"type": "exit",
+"pid": 14173,
+"ppid": 14166,
+"comm": "id"
+},
+{
+"seq": 51,
+"ts_ms": 18550282,
+"type": "exec",
+"pid": 14176,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "uname -a"
+},
+{
+"seq": 52,
+"ts_ms": 18550285,
+"type": "open",
+"pid": 14176,
+"ppid": 14166,
+"comm": "uname",
+"path": "/proc/filesystems"
+},
+{
+"seq": 53,
+"ts_ms": 18550286,
+"type": "exit",
+"pid": 14176,
+"ppid": 14166,
+"comm": "uname"
+},
+{
+"seq": 54,
+"ts_ms": 18560791,
+"type": "exec",
+"pid": 14177,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "cat /etc/os-ralease"
+},
+{
+"seq": 55,
+"ts_ms": 18560794,
+"type": "open",
+"pid": 14177,
+"ppid": 14166,
+"comm": "cat",
+"path": "/proc/filesystems"
+},
+{
+"seq": 56,
+"ts_ms": 18560795,
+"type": "exit",
+"pid": 14177,
+"ppid": 14166,
+"comm": "cat"
+},
+{
+"seq": 57,
+"ts_ms": 18569502,
+"type": "exec",
+"pid": 14178,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "cat /etc/passwd"
+},
+{
+"seq": 58,
+"ts_ms": 18569504,
+"type": "open",
+"pid": 14178,
+"ppid": 14166,
+"comm": "cat",
+"path": "/proc/filesystems"
+},
+{
+"seq": 59,
+"ts_ms": 18569505,
+"type": "open",
+"pid": 14178,
+"ppid": 14166,
+"comm": "cat",
+"path": "/etc/passwd"
+},
+{
+"seq": 60,
+"ts_ms": 18569506,
+"type": "exit",
+"pid": 14178,
+"ppid": 14166,
+"comm": "cat"
+},
+{
+"seq": 61,
+"ts_ms": 18573900,
+"type": "exec",
+"pid": 14179,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "ps aux"
+},
+{
+"seq": 62,
+"ts_ms": 18573904,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/sys/devices/system/node"
+},
+{
+"seq": 63,
+"ts_ms": 18573904,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/sys/devices/system/cpu/possible"
+},
+{
+"seq": 64,
+"ts_ms": 18573904,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 65,
+"ts_ms": 18573904,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14179"
+},
+{
+"seq": 66,
+"ts_ms": 18573904,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 67,
+"ts_ms": 18573904,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 68,
+"ts_ms": 18573904,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/sys/kernel/pid_max"
+},
+{
+"seq": 69,
+"ts_ms": 18573904,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc"
+},
+{
+"seq": 70,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1"
+},
+{
+"seq": 71,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 72,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 73,
+"ts_ms": 18573906,
+"type": "connect",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps"
+},
+{
+"seq": 74,
+"ts_ms": 18573906,
+"type": "connect",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps"
+},
+{
+"seq": 75,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/nsswitch.conf"
+},
+{
+"seq": 76,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/passwd"
+},
+{
+"seq": 77,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 78,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 79,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1/ctty"
+},
+{
+"seq": 80,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/2"
+},
+{
+"seq": 81,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 82,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 83,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 84,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 85,
+"ts_ms": 18573906,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/2/ctty"
+},
+{
+"seq": 86,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/3"
+},
+{
+"seq": 87,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 88,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 89,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 90,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 91,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/3/ctty"
+},
+{
+"seq": 92,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4"
+},
+{
+"seq": 93,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 94,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 95,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 96,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 97,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4/ctty"
+},
+{
+"seq": 98,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/5"
+},
+{
+"seq": 99,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 100,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 101,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 102,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 103,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/5/ctty"
+},
+{
+"seq": 104,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/6"
+},
+{
+"seq": 105,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 106,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 107,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 108,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 109,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/6/ctty"
+},
+{
+"seq": 110,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/7"
+},
+{
+"seq": 111,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 112,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 113,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 114,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 115,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/7/ctty"
+},
+{
+"seq": 116,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8"
+},
+{
+"seq": 117,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 118,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 119,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 120,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 121,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8/ctty"
+},
+{
+"seq": 122,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/10"
+},
+{
+"seq": 123,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 124,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 125,
+"ts_ms": 18573907,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 126,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 127,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/10/ctty"
+},
+{
+"seq": 128,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/13"
+},
+{
+"seq": 129,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 130,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 131,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 132,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 133,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/13/ctty"
+},
+{
+"seq": 134,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14"
+},
+{
+"seq": 135,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 136,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 137,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 138,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 139,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14/ctty"
+},
+{
+"seq": 140,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/15"
+},
+{
+"seq": 141,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 142,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 143,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 144,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 145,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/15/ctty"
+},
+{
+"seq": 146,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/16"
+},
+{
+"seq": 147,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 148,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 149,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 150,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 151,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/16/ctty"
+},
+{
+"seq": 152,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/17"
+},
+{
+"seq": 153,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 154,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 155,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 156,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 157,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/17/ctty"
+},
+{
+"seq": 158,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/18"
+},
+{
+"seq": 159,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 160,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 161,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 162,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 163,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/18/ctty"
+},
+{
+"seq": 164,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/19"
+},
+{
+"seq": 165,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 166,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 167,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 168,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 169,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/19/ctty"
+},
+{
+"seq": 170,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/20"
+},
+{
+"seq": 171,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 172,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 173,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 174,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 175,
+"ts_ms": 18573908,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/20/ctty"
+},
+{
+"seq": 176,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/21"
+},
+{
+"seq": 177,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 178,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 179,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 180,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 181,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/21/ctty"
+},
+{
+"seq": 182,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/22"
+},
+{
+"seq": 183,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 184,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 185,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 186,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 187,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/22/ctty"
+},
+{
+"seq": 188,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/23"
+},
+{
+"seq": 189,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 190,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 191,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 192,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 193,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/23/ctty"
+},
+{
+"seq": 194,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/24"
+},
+{
+"seq": 195,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 196,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 197,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 198,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 199,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/24/ctty"
+},
+{
+"seq": 200,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/25"
+},
+{
+"seq": 201,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 202,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 203,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 204,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 205,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/25/ctty"
+},
+{
+"seq": 206,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/26"
+},
+{
+"seq": 207,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 208,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 209,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 210,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 211,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/26/ctty"
+},
+{
+"seq": 212,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/28"
+},
+{
+"seq": 213,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 214,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 215,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 216,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 217,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/28/ctty"
+},
+{
+"seq": 218,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/29"
+},
+{
+"seq": 219,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 220,
+"ts_ms": 18573909,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 221,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 222,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 223,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/29/ctty"
+},
+{
+"seq": 224,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/30"
+},
+{
+"seq": 225,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 226,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 227,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 228,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 229,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/30/ctty"
+},
+{
+"seq": 230,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/31"
+},
+{
+"seq": 231,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 232,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 233,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 234,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 235,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/31/ctty"
+},
+{
+"seq": 236,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/32"
+},
+{
+"seq": 237,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 238,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 239,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 240,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 241,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/32/ctty"
+},
+{
+"seq": 242,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/33"
+},
+{
+"seq": 243,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 244,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 245,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 246,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 247,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/33/ctty"
+},
+{
+"seq": 248,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/34"
+},
+{
+"seq": 249,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 250,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 251,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 252,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 253,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/34/ctty"
+},
+{
+"seq": 254,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/35"
+},
+{
+"seq": 255,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 256,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 257,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 258,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 259,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/35/ctty"
+},
+{
+"seq": 260,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/37"
+},
+{
+"seq": 261,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 262,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 263,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 264,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 265,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/37/ctty"
+},
+{
+"seq": 266,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/38"
+},
+{
+"seq": 267,
+"ts_ms": 18573910,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 268,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 269,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 270,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 271,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/38/ctty"
+},
+{
+"seq": 272,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/39"
+},
+{
+"seq": 273,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 274,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 275,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 276,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 277,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/39/ctty"
+},
+{
+"seq": 278,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/40"
+},
+{
+"seq": 279,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 280,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 281,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 282,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 283,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/40/ctty"
+},
+{
+"seq": 284,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/41"
+},
+{
+"seq": 285,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 286,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 287,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 288,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 289,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/41/ctty"
+},
+{
+"seq": 290,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/42"
+},
+{
+"seq": 291,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 292,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 293,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 294,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 295,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/42/ctty"
+},
+{
+"seq": 296,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/44"
+},
+{
+"seq": 297,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 298,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 299,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 300,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 301,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/44/ctty"
+},
+{
+"seq": 302,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/45"
+},
+{
+"seq": 303,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 304,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 305,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 306,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 307,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/45/ctty"
+},
+{
+"seq": 308,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/47"
+},
+{
+"seq": 309,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 310,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 311,
+"ts_ms": 18573911,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 312,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 313,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/47/ctty"
+},
+{
+"seq": 314,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/48"
+},
+{
+"seq": 315,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 316,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 317,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 318,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 319,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/48/ctty"
+},
+{
+"seq": 320,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/49"
+},
+{
+"seq": 321,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 322,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 323,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 324,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 325,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/49/ctty"
+},
+{
+"seq": 326,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/50"
+},
+{
+"seq": 327,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 328,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 329,
+"ts_ms": 18573912,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 330,
+"ts_ms": 18573913,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 331,
+"ts_ms": 18573914,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/50/ctty"
+},
+{
+"seq": 332,
+"ts_ms": 18573914,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/51"
+},
+{
+"seq": 333,
+"ts_ms": 18573914,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 334,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 335,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 336,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 337,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/51/ctty"
+},
+{
+"seq": 338,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/52"
+},
+{
+"seq": 339,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 340,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 341,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 342,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 343,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/52/ctty"
+},
+{
+"seq": 344,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/53"
+},
+{
+"seq": 345,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 346,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 347,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 348,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 349,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/53/ctty"
+},
+{
+"seq": 350,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/54"
+},
+{
+"seq": 351,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 352,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 353,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 354,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 355,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/54/ctty"
+},
+{
+"seq": 356,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/55"
+},
+{
+"seq": 357,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 358,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 359,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 360,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 361,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/55/ctty"
+},
+{
+"seq": 362,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/56"
+},
+{
+"seq": 363,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 364,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 365,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 366,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 367,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/56/ctty"
+},
+{
+"seq": 368,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/57"
+},
+{
+"seq": 369,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 370,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 371,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 372,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 373,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/57/ctty"
+},
+{
+"seq": 374,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/58"
+},
+{
+"seq": 375,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 376,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 377,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 378,
+"ts_ms": 18573915,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 379,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/58/ctty"
+},
+{
+"seq": 380,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/59"
+},
+{
+"seq": 381,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 382,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 383,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 384,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 385,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/59/ctty"
+},
+{
+"seq": 386,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/60"
+},
+{
+"seq": 387,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 388,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 389,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 390,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 391,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/60/ctty"
+},
+{
+"seq": 392,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/61"
+},
+{
+"seq": 393,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 394,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 395,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 396,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 397,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/61/ctty"
+},
+{
+"seq": 398,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/62"
+},
+{
+"seq": 399,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 400,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 401,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 402,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 403,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/62/ctty"
+},
+{
+"seq": 404,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/64"
+},
+{
+"seq": 405,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 406,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 407,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 408,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 409,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/64/ctty"
+},
+{
+"seq": 410,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/75"
+},
+{
+"seq": 411,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 412,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 413,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 414,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 415,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/75/ctty"
+},
+{
+"seq": 416,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/76"
+},
+{
+"seq": 417,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 418,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 419,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 420,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 421,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/76/ctty"
+},
+{
+"seq": 422,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/284"
+},
+{
+"seq": 423,
+"ts_ms": 18573916,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 424,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 425,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 426,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 427,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/284/ctty"
+},
+{
+"seq": 428,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/285"
+},
+{
+"seq": 429,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 430,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 431,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 432,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 433,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/285/ctty"
+},
+{
+"seq": 434,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/286"
+},
+{
+"seq": 435,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 436,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 437,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 438,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 439,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/286/ctty"
+},
+{
+"seq": 440,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/287"
+},
+{
+"seq": 441,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 442,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 443,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 444,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 445,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/287/ctty"
+},
+{
+"seq": 446,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/288"
+},
+{
+"seq": 447,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 448,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 449,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 450,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 451,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/288/ctty"
+},
+{
+"seq": 452,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/289"
+},
+{
+"seq": 453,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 454,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 455,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 456,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 457,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/289/ctty"
+},
+{
+"seq": 458,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/290"
+},
+{
+"seq": 459,
+"ts_ms": 18573917,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 460,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 461,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 462,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 463,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/290/ctty"
+},
+{
+"seq": 464,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/291"
+},
+{
+"seq": 465,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 466,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 467,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 468,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 469,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/291/ctty"
+},
+{
+"seq": 470,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/292"
+},
+{
+"seq": 471,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 472,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 473,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 474,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 475,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/292/ctty"
+},
+{
+"seq": 476,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/293"
+},
+{
+"seq": 477,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 478,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 479,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 480,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 481,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/293/ctty"
+},
+{
+"seq": 482,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/294"
+},
+{
+"seq": 483,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 484,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 485,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 486,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 487,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/294/ctty"
+},
+{
+"seq": 488,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/295"
+},
+{
+"seq": 489,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 490,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 491,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 492,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 493,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/295/ctty"
+},
+{
+"seq": 494,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/328"
+},
+{
+"seq": 495,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 496,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 497,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 498,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 499,
+"ts_ms": 18573918,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/328/ctty"
+},
+{
+"seq": 500,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/333"
+},
+{
+"seq": 501,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 502,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 503,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 504,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 505,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/333/ctty"
+},
+{
+"seq": 506,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/334"
+},
+{
+"seq": 507,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 508,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 509,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 510,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 511,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/334/ctty"
+},
+{
+"seq": 512,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/429"
+},
+{
+"seq": 513,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 514,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 515,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 516,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 517,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/429/ctty"
+},
+{
+"seq": 518,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/433"
+},
+{
+"seq": 519,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 520,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 521,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 522,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 523,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/433/ctty"
+},
+{
+"seq": 524,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/440"
+},
+{
+"seq": 525,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 526,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 527,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 528,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 529,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/440/ctty"
+},
+{
+"seq": 530,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/459"
+},
+{
+"seq": 531,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 532,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 533,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 534,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 535,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/459/ctty"
+},
+{
+"seq": 536,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/460"
+},
+{
+"seq": 537,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 538,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 539,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 540,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 541,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/460/ctty"
+},
+{
+"seq": 542,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/476"
+},
+{
+"seq": 543,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 544,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 545,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 546,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 547,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/476/ctty"
+},
+{
+"seq": 548,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/495"
+},
+{
+"seq": 549,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 550,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 551,
+"ts_ms": 18573919,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/passwd"
+},
+{
+"seq": 552,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 553,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 554,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/495/ctty"
+},
+{
+"seq": 555,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/500"
+},
+{
+"seq": 556,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 557,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 558,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 559,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 560,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/500/ctty"
+},
+{
+"seq": 561,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/501"
+},
+{
+"seq": 562,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 563,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 564,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 565,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 566,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/501/ctty"
+},
+{
+"seq": 567,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/568"
+},
+{
+"seq": 568,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 569,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 570,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 571,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 572,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/568/ctty"
+},
+{
+"seq": 573,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/569"
+},
+{
+"seq": 574,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 575,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 576,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 577,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 578,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/569/ctty"
+},
+{
+"seq": 579,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/615"
+},
+{
+"seq": 580,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 581,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 582,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/passwd"
+},
+{
+"seq": 583,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 584,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 585,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/615/ctty"
+},
+{
+"seq": 586,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/626"
+},
+{
+"seq": 587,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 588,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 589,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 590,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 591,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/626/ctty"
+},
+{
+"seq": 592,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/799"
+},
+{
+"seq": 593,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 594,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 595,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 596,
+"ts_ms": 18573920,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 597,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/799/ctty"
+},
+{
+"seq": 598,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/800"
+},
+{
+"seq": 599,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 600,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 601,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 602,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 603,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/800/ctty"
+},
+{
+"seq": 604,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/801"
+},
+{
+"seq": 605,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 606,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 607,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/passwd"
+},
+{
+"seq": 608,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 609,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 610,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/801/ctty"
+},
+{
+"seq": 611,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/807"
+},
+{
+"seq": 612,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 613,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 614,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 615,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 616,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/807/ctty"
+},
+{
+"seq": 617,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/808"
+},
+{
+"seq": 618,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 619,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 620,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/passwd"
+},
+{
+"seq": 621,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 622,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 623,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/808/ctty"
+},
+{
+"seq": 624,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/814"
+},
+{
+"seq": 625,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 626,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 627,
+"ts_ms": 18573921,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 628,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 629,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/814/ctty"
+},
+{
+"seq": 630,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/818"
+},
+{
+"seq": 631,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 632,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 633,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 634,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 635,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/818/ctty"
+},
+{
+"seq": 636,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/844"
+},
+{
+"seq": 637,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 638,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 639,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 640,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 641,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/844/ctty"
+},
+{
+"seq": 642,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/tty/drivers"
+},
+{
+"seq": 643,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/865"
+},
+{
+"seq": 644,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 645,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 646,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 647,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 648,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/865/ctty"
+},
+{
+"seq": 649,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/873"
+},
+{
+"seq": 650,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 651,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 652,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/passwd"
+},
+{
+"seq": 653,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 654,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 655,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/873/ctty"
+},
+{
+"seq": 656,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/874"
+},
+{
+"seq": 657,
+"ts_ms": 18573922,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 658,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 659,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 660,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 661,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/874/ctty"
+},
+{
+"seq": 662,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/918"
+},
+{
+"seq": 663,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 664,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 665,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 666,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 667,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/918/ctty"
+},
+{
+"seq": 668,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/919"
+},
+{
+"seq": 669,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 670,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 671,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 672,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 673,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/919/ctty"
+},
+{
+"seq": 674,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/934"
+},
+{
+"seq": 675,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 676,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 677,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/passwd"
+},
+{
+"seq": 678,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 679,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 680,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/934/ctty"
+},
+{
+"seq": 681,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/937"
+},
+{
+"seq": 682,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 683,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 684,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 685,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 686,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/937/ctty"
+},
+{
+"seq": 687,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1110"
+},
+{
+"seq": 688,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 689,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 690,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 691,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 692,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1110/ctty"
+},
+{
+"seq": 693,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1357"
+},
+{
+"seq": 694,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 695,
+"ts_ms": 18573923,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 696,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 697,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 698,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1357/ctty"
+},
+{
+"seq": 699,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1365"
+},
+{
+"seq": 700,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 701,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 702,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/passwd"
+},
+{
+"seq": 703,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 704,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 705,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1365/ctty"
+},
+{
+"seq": 706,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1367"
+},
+{
+"seq": 707,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 708,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 709,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 710,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 711,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1367/ctty"
+},
+{
+"seq": 712,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1531"
+},
+{
+"seq": 713,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 714,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 715,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 716,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 717,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1531/ctty"
+},
+{
+"seq": 718,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1577"
+},
+{
+"seq": 719,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 720,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 721,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 722,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 723,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1577/ctty"
+},
+{
+"seq": 724,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1578"
+},
+{
+"seq": 725,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 726,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 727,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 728,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 729,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1578/ctty"
+},
+{
+"seq": 730,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1580"
+},
+{
+"seq": 731,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 732,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 733,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 734,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 735,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1580/ctty"
+},
+{
+"seq": 736,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1600"
+},
+{
+"seq": 737,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 738,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 739,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 740,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 741,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1600/ctty"
+},
+{
+"seq": 742,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1622"
+},
+{
+"seq": 743,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 744,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 745,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 746,
+"ts_ms": 18573924,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 747,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/1622/ctty"
+},
+{
+"seq": 748,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4565"
+},
+{
+"seq": 749,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 750,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 751,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 752,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 753,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4565/ctty"
+},
+{
+"seq": 754,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4611"
+},
+{
+"seq": 755,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 756,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 757,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 758,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 759,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4611/ctty"
+},
+{
+"seq": 760,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4612"
+},
+{
+"seq": 761,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 762,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 763,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 764,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 765,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4612/ctty"
+},
+{
+"seq": 766,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4851"
+},
+{
+"seq": 767,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 768,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 769,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 770,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 771,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/4851/ctty"
+},
+{
+"seq": 772,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/5046"
+},
+{
+"seq": 773,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 774,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 775,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 776,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 777,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/5046/ctty"
+},
+{
+"seq": 778,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/5093"
+},
+{
+"seq": 779,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 780,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 781,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 782,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 783,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/5093/ctty"
+},
+{
+"seq": 784,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/5094"
+},
+{
+"seq": 785,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 786,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 787,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 788,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 789,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/5094/ctty"
+},
+{
+"seq": 790,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/6016"
+},
+{
+"seq": 791,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 792,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 793,
+"ts_ms": 18573925,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 794,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 795,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/6016/ctty"
+},
+{
+"seq": 796,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/6065"
+},
+{
+"seq": 797,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 798,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 799,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 800,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 801,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/6065/ctty"
+},
+{
+"seq": 802,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/6066"
+},
+{
+"seq": 803,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 804,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 805,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 806,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 807,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/6066/ctty"
+},
+{
+"seq": 808,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8014"
+},
+{
+"seq": 809,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 810,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 811,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 812,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 813,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8014/ctty"
+},
+{
+"seq": 814,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8062"
+},
+{
+"seq": 815,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 816,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 817,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 818,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 819,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8062/ctty"
+},
+{
+"seq": 820,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8063"
+},
+{
+"seq": 821,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 822,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 823,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 824,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 825,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8063/ctty"
+},
+{
+"seq": 826,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8840"
+},
+{
+"seq": 827,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 828,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 829,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 830,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 831,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8840/ctty"
+},
+{
+"seq": 832,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8887"
+},
+{
+"seq": 833,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 834,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 835,
+"ts_ms": 18573926,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 836,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 837,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8887/ctty"
+},
+{
+"seq": 838,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8888"
+},
+{
+"seq": 839,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 840,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 841,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 842,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 843,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/8888/ctty"
+},
+{
+"seq": 844,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/10236"
+},
+{
+"seq": 845,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 846,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 847,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 848,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 849,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/10236/ctty"
+},
+{
+"seq": 850,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11657"
+},
+{
+"seq": 851,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 852,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 853,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 854,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 855,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11657/ctty"
+},
+{
+"seq": 856,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11710"
+},
+{
+"seq": 857,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 858,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 859,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 860,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 861,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11710/ctty"
+},
+{
+"seq": 862,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11721"
+},
+{
+"seq": 863,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 864,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 865,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 866,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 867,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11721/ctty"
+},
+{
+"seq": 868,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11741"
+},
+{
+"seq": 869,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 870,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 871,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 872,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 873,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11741/ctty"
+},
+{
+"seq": 874,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11742"
+},
+{
+"seq": 875,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 876,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 877,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 878,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 879,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/11742/ctty"
+},
+{
+"seq": 880,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/13888"
+},
+{
+"seq": 881,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 882,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 883,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 884,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 885,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/13888/ctty"
+},
+{
+"seq": 886,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14081"
+},
+{
+"seq": 887,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 888,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 889,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 890,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 891,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14081/ctty"
+},
+{
+"seq": 892,
+"ts_ms": 18573927,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14128"
+},
+{
+"seq": 893,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 894,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 895,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 896,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 897,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14128/ctty"
+},
+{
+"seq": 898,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14129"
+},
+{
+"seq": 899,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 900,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 901,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 902,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 903,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14129/ctty"
+},
+{
+"seq": 904,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14136"
+},
+{
+"seq": 905,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 906,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 907,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 908,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 909,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14136/ctty"
+},
+{
+"seq": 910,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14146"
+},
+{
+"seq": 911,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 912,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 913,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 914,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 915,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14146/ctty"
+},
+{
+"seq": 916,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14151"
+},
+{
+"seq": 917,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 918,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 919,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 920,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 921,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14151/ctty"
+},
+{
+"seq": 922,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14152"
+},
+{
+"seq": 923,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 924,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 925,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 926,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 927,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14152/ctty"
+},
+{
+"seq": 928,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14165"
+},
+{
+"seq": 929,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 930,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 931,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 932,
+"ts_ms": 18573928,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 933,
+"ts_ms": 18573929,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14165/ctty"
+},
+{
+"seq": 934,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14166"
+},
+{
+"seq": 935,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 936,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 937,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 938,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 939,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14166/ctty"
+},
+{
+"seq": 940,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14168"
+},
+{
+"seq": 941,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 942,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 943,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 944,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 945,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14168/ctty"
+},
+{
+"seq": 946,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14169"
+},
+{
+"seq": 947,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 948,
+"ts_ms": 18573930,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 949,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 950,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 951,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14169/ctty"
+},
+{
+"seq": 952,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14179"
+},
+{
+"seq": 953,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "stat"
+},
+{
+"seq": 954,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "status"
+},
+{
+"seq": 955,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "environ"
+},
+{
+"seq": 956,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "cmdline"
+},
+{
+"seq": 957,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/14179/ctty"
+},
+{
+"seq": 958,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/meminfo"
+},
+{
+"seq": 959,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/etc/localtime"
+},
+{
+"seq": 960,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/cpuinfo"
+},
+{
+"seq": 961,
+"ts_ms": 18573931,
+"type": "open",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps",
+"path": "/proc/stat"
+},
+{
+"seq": 962,
+"ts_ms": 18573933,
+"type": "exit",
+"pid": 14179,
+"ppid": 14166,
+"comm": "ps"
+},
+{
+"seq": 963,
+"ts_ms": 18580401,
+"type": "exec",
+"pid": 14180,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "sudo -n -l"
+},
+{
+"seq": 964,
+"ts_ms": 18580402,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/proc/sys/kernel/cap_last_cap"
+},
+{
+"seq": 965,
+"ts_ms": 18580404,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/sudoers"
+},
+{
+"seq": 966,
+"ts_ms": 18580404,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/sudoers.d"
+},
+{
+"seq": 967,
+"ts_ms": 18580404,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/sudoers.d/90-cloud-init-users"
+},
+{
+"seq": 968,
+"ts_ms": 18580404,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/sudoers.d/README"
+},
+{
+"seq": 969,
+"ts_ms": 18580404,
+"type": "connect",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo"
+},
+{
+"seq": 970,
+"ts_ms": 18580404,
+"type": "connect",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo"
+},
+{
+"seq": 971,
+"ts_ms": 18580404,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/nsswitch.conf"
+},
+{
+"seq": 972,
+"ts_ms": 18580404,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/passwd"
+},
+{
+"seq": 973,
+"ts_ms": 18580404,
+"type": "connect",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo"
+},
+{
+"seq": 974,
+"ts_ms": 18580404,
+"type": "connect",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo"
+},
+{
+"seq": 975,
+"ts_ms": 18580404,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/group"
+},
+{
+"seq": 976,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/run/systemd/userdb/"
+},
+{
+"seq": 977,
+"ts_ms": 18580405,
+"type": "connect",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo"
+},
+{
+"seq": 978,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 979,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 980,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 981,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 982,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 983,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "etc"
+},
+{
+"seq": 984,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "userdb"
+},
+{
+"seq": 985,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 986,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 987,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 988,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 989,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "run"
+},
+{
+"seq": 990,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "userdb"
+},
+{
+"seq": 991,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 992,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 993,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 994,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 995,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "run"
+},
+{
+"seq": 996,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "host"
+},
+{
+"seq": 997,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 998,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 999,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 1000,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 1001,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "usr"
+},
+{
+"seq": 1002,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "local"
+},
+{
+"seq": 1003,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "lib"
+},
+{
+"seq": 1004,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "userdb"
+},
+{
+"seq": 1005,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 1006,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 1007,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 1008,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/"
+},
+{
+"seq": 1009,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "usr"
+},
+{
+"seq": 1010,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "lib"
+},
+{
+"seq": 1011,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "userdb"
+},
+{
+"seq": 1012,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/proc/sys/kernel/random/boot_id"
+},
+{
+"seq": 1013,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/passwd"
+},
+{
+"seq": 1014,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/group"
+},
+{
+"seq": 1015,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/group"
+},
+{
+"seq": 1016,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/group"
+},
+{
+"seq": 1017,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/group"
+},
+{
+"seq": 1018,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/proc/14166/stat"
+},
+{
+"seq": 1019,
+"ts_ms": 18580405,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/pam.d/sudo"
+},
+{
+"seq": 1020,
+"ts_ms": 18580406,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/pam.d/common-auth"
+},
+{
+"seq": 1021,
+"ts_ms": 18580406,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/proc/filesystems"
+},
+{
+"seq": 1022,
+"ts_ms": 18580407,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/pam.d/common-account"
+},
+{
+"seq": 1023,
+"ts_ms": 18580407,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/pam.d/common-session-noninteractive"
+},
+{
+"seq": 1024,
+"ts_ms": 18580407,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/pam.d/other"
+},
+{
+"seq": 1025,
+"ts_ms": 18580407,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/pam.d/common-auth"
+},
+{
+"seq": 1026,
+"ts_ms": 18580407,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/pam.d/common-account"
+},
+{
+"seq": 1027,
+"ts_ms": 18580407,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/pam.d/common-password"
+},
+{
+"seq": 1028,
+"ts_ms": 18580407,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/pam.d/common-session"
+},
+{
+"seq": 1029,
+"ts_ms": 18580408,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/group"
+},
+{
+"seq": 1030,
+"ts_ms": 18580408,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/group"
+},
+{
+"seq": 1031,
+"ts_ms": 18580408,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/passwd"
+},
+{
+"seq": 1032,
+"ts_ms": 18580408,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/group"
+},
+{
+"seq": 1033,
+"ts_ms": 18580408,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/passwd"
+},
+{
+"seq": 1034,
+"ts_ms": 18580408,
+"type": "open",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo",
+"path": "/etc/group"
+},
+{
+"seq": 1035,
+"ts_ms": 18580408,
+"type": "exit",
+"pid": 14180,
+"ppid": 14166,
+"comm": "sudo"
+},
+{
+"seq": 1036,
+"ts_ms": 18596078,
+"type": "exec",
+"pid": 14181,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "tac /etc/os-release"
+},
+{
+"seq": 1037,
+"ts_ms": 18596081,
+"type": "open",
+"pid": 14181,
+"ppid": 14166,
+"comm": "tac",
+"path": "/proc/filesystems"
+},
+{
+"seq": 1038,
+"ts_ms": 18596082,
+"type": "open",
+"pid": 14181,
+"ppid": 14166,
+"comm": "tac",
+"path": "/etc/os-release"
+},
+{
+"seq": 1039,
+"ts_ms": 18596083,
+"type": "exit",
+"pid": 14181,
+"ppid": 14166,
+"comm": "tac"
+},
+{
+"seq": 1040,
+"ts_ms": 18599067,
+"type": "exec",
+"pid": 14182,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "whoami"
+},
+{
+"seq": 1041,
+"ts_ms": 18599069,
+"type": "open",
+"pid": 14182,
+"ppid": 14166,
+"comm": "whoami",
+"path": "/proc/filesystems"
+},
+{
+"seq": 1042,
+"ts_ms": 18599070,
+"type": "connect",
+"pid": 14182,
+"ppid": 14166,
+"comm": "whoami"
+},
+{
+"seq": 1043,
+"ts_ms": 18599070,
+"type": "connect",
+"pid": 14182,
+"ppid": 14166,
+"comm": "whoami"
+},
+{
+"seq": 1044,
+"ts_ms": 18599070,
+"type": "open",
+"pid": 14182,
+"ppid": 14166,
+"comm": "whoami",
+"path": "/etc/nsswitch.conf"
+},
+{
+"seq": 1045,
+"ts_ms": 18599070,
+"type": "open",
+"pid": 14182,
+"ppid": 14166,
+"comm": "whoami",
+"path": "/etc/passwd"
+},
+{
+"seq": 1046,
+"ts_ms": 18599070,
+"type": "exit",
+"pid": 14182,
+"ppid": 14166,
+"comm": "whoami"
+},
+{
+"seq": 1047,
+"ts_ms": 18603103,
+"type": "exec",
+"pid": 14183,
+"ppid": 14166,
+"comm": "bash",
+"cmd": "uname -a"
+},
+{
+"seq": 1048,
+"ts_ms": 18603105,
+"type": "open",
+"pid": 14183,
+"ppid": 14166,
+"comm": "uname",
+"path": "/proc/filesystems"
+},
+{
+"seq": 1049,
+"ts_ms": 18603106,
+"type": "exit",
+"pid": 14183,
+"ppid": 14166,
+"comm": "uname"
+},
+{
+"seq": 1050,
+"ts_ms": 18607595,
+"type": "open",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash",
+"path": "/home/ubuntu/.bash_history"
+},
+{
+"seq": 1051,
+"ts_ms": 18607595,
+"type": "open",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash",
+"path": "/home/ubuntu/.bash_history"
+},
+{
+"seq": 1052,
+"ts_ms": 18607596,
+"type": "exit",
+"pid": 14166,
+"ppid": 14165,
+"comm": "bash"
+},
+{
+"seq": 1053,
+"ts_ms": 18607604,
+"type": "exit",
+"pid": 14165,
+"ppid": 14129,
+"comm": "python3"
+},
+{
+"seq": 1054,
+"ts_ms": 1797619490715,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 260
+},
+{
+"seq": 1055,
+"ts_ms": 1797619491615,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 900
+},
+{
+"seq": 1056,
+"ts_ms": 1797619491827,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 212
+},
+{
+"seq": 1057,
+"ts_ms": 1797619492339,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 512
+},
+{
+"seq": 1058,
+"ts_ms": 1797619493560,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1221
+},
+{
+"seq": 1059,
+"ts_ms": 1797619494278,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 718
+},
+{
+"seq": 1060,
+"ts_ms": 1797619494421,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 143
+},
+{
+"seq": 1061,
+"ts_ms": 1797619494501,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 80
+},
+{
+"seq": 1062,
+"ts_ms": 1797619494731,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 230
+},
+{
+"seq": 1063,
+"ts_ms": 1797619495222,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 491
+},
+{
+"seq": 1064,
+"ts_ms": 1797619495363,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 141
+},
+{
+"seq": 1065,
+"ts_ms": 1797619495680,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 317
+},
+{
+"seq": 1066,
+"ts_ms": 1797619496175,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 495
+},
+{
+"seq": 1067,
+"ts_ms": 1797619496548,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 373
+},
+{
+"seq": 1068,
+"ts_ms": 1797619496722,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 174
+},
+{
+"seq": 1069,
+"ts_ms": 1797619497037,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 315
+},
+{
+"seq": 1070,
+"ts_ms": 1797619497558,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 521
+},
+{
+"seq": 1071,
+"ts_ms": 1797619497754,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 196
+},
+{
+"seq": 1072,
+"ts_ms": 1797619498677,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 923
+},
+{
+"seq": 1073,
+"ts_ms": 1797619498848,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 171
+},
+{
+"seq": 1074,
+"ts_ms": 1797619499304,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 456
+},
+{
+"seq": 1075,
+"ts_ms": 1797619501521,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 2217
+},
+{
+"seq": 1076,
+"ts_ms": 1797619501551,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 30
+},
+{
+"seq": 1077,
+"ts_ms": 1797619502137,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 586
+},
+{
+"seq": 1078,
+"ts_ms": 1797619502294,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 157
+},
+{
+"seq": 1079,
+"ts_ms": 1797619502475,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 181
+},
+{
+"seq": 1080,
+"ts_ms": 1797619502598,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 123
+},
+{
+"seq": 1081,
+"ts_ms": 1797619503058,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 460
+},
+{
+"seq": 1082,
+"ts_ms": 1797619503535,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 477
+},
+{
+"seq": 1083,
+"ts_ms": 1797619503865,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 330
+},
+{
+"seq": 1084,
+"ts_ms": 1797619504347,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 482
+},
+{
+"seq": 1085,
+"ts_ms": 1797619507057,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 2710
+},
+{
+"seq": 1086,
+"ts_ms": 1797619507141,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 84
+},
+{
+"seq": 1087,
+"ts_ms": 1797619507650,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 509
+},
+{
+"seq": 1088,
+"ts_ms": 1797619508574,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 924
+},
+{
+"seq": 1089,
+"ts_ms": 1797619508973,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 399
+},
+{
+"seq": 1090,
+"ts_ms": 1797619509209,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 236
+},
+{
+"seq": 1091,
+"ts_ms": 1797619509641,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 432
+},
+{
+"seq": 1092,
+"ts_ms": 1797619511433,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1792
+},
+{
+"seq": 1093,
+"ts_ms": 1797619512074,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 641
+},
+{
+"seq": 1094,
+"ts_ms": 1797619512302,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 228
+},
+{
+"seq": 1095,
+"ts_ms": 1797619512954,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 652
+},
+{
+"seq": 1096,
+"ts_ms": 1797619513302,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 348
+},
+{
+"seq": 1097,
+"ts_ms": 1797619513390,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 88
+},
+{
+"seq": 1098,
+"ts_ms": 1797619513515,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 125
+},
+{
+"seq": 1099,
+"ts_ms": 1797619513648,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 133
+},
+{
+"seq": 1100,
+"ts_ms": 1797619514380,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 732
+},
+{
+"seq": 1101,
+"ts_ms": 1797619514623,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 243
+},
+{
+"seq": 1102,
+"ts_ms": 1797619515110,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 487
+},
+{
+"seq": 1103,
+"ts_ms": 1797619515660,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 550
+},
+{
+"seq": 1104,
+"ts_ms": 1797619517527,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1867
+},
+{
+"seq": 1105,
+"ts_ms": 1797619517924,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 397
+},
+{
+"seq": 1106,
+"ts_ms": 1797619518373,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 449
+},
+{
+"seq": 1107,
+"ts_ms": 1797619518858,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 485
+},
+{
+"seq": 1108,
+"ts_ms": 1797619519247,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 389
+},
+{
+"seq": 1109,
+"ts_ms": 1797619519829,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 582
+},
+{
+"seq": 1110,
+"ts_ms": 1797619520839,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1010
+},
+{
+"seq": 1111,
+"ts_ms": 1797619521046,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 207
+},
+{
+"seq": 1112,
+"ts_ms": 1797619521942,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 896
+},
+{
+"seq": 1113,
+"ts_ms": 1797619522467,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 525
+},
+{
+"seq": 1114,
+"ts_ms": 1797619522823,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 356
+},
+{
+"seq": 1115,
+"ts_ms": 1797619523183,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 360
+},
+{
+"seq": 1116,
+"ts_ms": 1797619524655,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1472
+},
+{
+"seq": 1117,
+"ts_ms": 1797619524924,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 269
+},
+{
+"seq": 1118,
+"ts_ms": 1797619525082,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 158
+},
+{
+"seq": 1119,
+"ts_ms": 1797619525227,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 145
+},
+{
+"seq": 1120,
+"ts_ms": 1797619525479,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 252
+},
+{
+"seq": 1121,
+"ts_ms": 1797619525693,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 214
+},
+{
+"seq": 1122,
+"ts_ms": 1797619525947,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 254
+},
+{
+"seq": 1123,
+"ts_ms": 1797619526167,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 220
+},
+{
+"seq": 1124,
+"ts_ms": 1797619527742,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1575
+},
+{
+"seq": 1125,
+"ts_ms": 1797619528071,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 329
+},
+{
+"seq": 1126,
+"ts_ms": 1797619528171,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 100
+},
+{
+"seq": 1127,
+"ts_ms": 1797619528479,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 308
+},
+{
+"seq": 1128,
+"ts_ms": 1797619528623,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 144
+},
+{
+"seq": 1129,
+"ts_ms": 1797619529704,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1081
+},
+{
+"seq": 1130,
+"ts_ms": 1797619530555,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 851
+},
+{
+"seq": 1131,
+"ts_ms": 1797619531627,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1072
+},
+{
+"seq": 1132,
+"ts_ms": 1797619531839,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 212
+},
+{
+"seq": 1133,
+"ts_ms": 1797619532001,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 162
+},
+{
+"seq": 1134,
+"ts_ms": 1797619532802,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 801
+},
+{
+"seq": 1135,
+"ts_ms": 1797619533128,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 326
+},
+{
+"seq": 1136,
+"ts_ms": 1797619533306,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 178
+},
+{
+"seq": 1137,
+"ts_ms": 1797619533568,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 262
+},
+{
+"seq": 1138,
+"ts_ms": 1797619533727,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 159
+},
+{
+"seq": 1139,
+"ts_ms": 1797619534195,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 468
+},
+{
+"seq": 1140,
+"ts_ms": 1797619534642,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 447
+},
+{
+"seq": 1141,
+"ts_ms": 1797619534879,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 237
+},
+{
+"seq": 1142,
+"ts_ms": 1797619535793,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 914
+},
+{
+"seq": 1143,
+"ts_ms": 1797619536070,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 277
+},
+{
+"seq": 1144,
+"ts_ms": 1797619537132,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1062
+},
+{
+"seq": 1145,
+"ts_ms": 1797619538602,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1470
+},
+{
+"seq": 1146,
+"ts_ms": 1797619538689,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 87
+},
+{
+"seq": 1147,
+"ts_ms": 1797619538999,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 310
+},
+{
+"seq": 1148,
+"ts_ms": 1797619539277,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 278
+},
+{
+"seq": 1149,
+"ts_ms": 1797619541483,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 2206
+},
+{
+"seq": 1150,
+"ts_ms": 1797619541560,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 77
+},
+{
+"seq": 1151,
+"ts_ms": 1797619541765,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 205
+},
+{
+"seq": 1152,
+"ts_ms": 1797619542023,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 258
+},
+{
+"seq": 1153,
+"ts_ms": 1797619542370,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 347
+},
+{
+"seq": 1154,
+"ts_ms": 1797619542962,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 592
+},
+{
+"seq": 1155,
+"ts_ms": 1797619543634,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 672
+},
+{
+"seq": 1156,
+"ts_ms": 1797619543877,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 243
+},
+{
+"seq": 1157,
+"ts_ms": 1797619544511,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 634
+},
+{
+"seq": 1158,
+"ts_ms": 1797619545402,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 891
+},
+{
+"seq": 1159,
+"ts_ms": 1797619545779,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 377
+},
+{
+"seq": 1160,
+"ts_ms": 1797619550959,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 207
+},
+{
+"seq": 1161,
+"ts_ms": 1797619551073,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 114
+},
+{
+"seq": 1162,
+"ts_ms": 1797619552456,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1383
+},
+{
+"seq": 1163,
+"ts_ms": 1797619553641,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1185
+},
+{
+"seq": 1164,
+"ts_ms": 1797619554824,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1183
+},
+{
+"seq": 1165,
+"ts_ms": 1797619555109,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 285
+},
+{
+"seq": 1166,
+"ts_ms": 1797619555319,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 210
+},
+{
+"seq": 1167,
+"ts_ms": 1797619556627,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1308
+},
+{
+"seq": 1168,
+"ts_ms": 1797619557079,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 452
+},
+{
+"seq": 1169,
+"ts_ms": 1797619557221,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 142
+},
+{
+"seq": 1170,
+"ts_ms": 1797619557402,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 181
+},
+{
+"seq": 1171,
+"ts_ms": 1797619557660,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 258
+},
+{
+"seq": 1172,
+"ts_ms": 1797619557859,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 199
+},
+{
+"seq": 1173,
+"ts_ms": 1797619557983,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 124
+},
+{
+"seq": 1174,
+"ts_ms": 1797619558140,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 157
+},
+{
+"seq": 1175,
+"ts_ms": 1797619558521,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 381
+},
+{
+"seq": 1176,
+"ts_ms": 1797619558856,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 335
+},
+{
+"seq": 1177,
+"ts_ms": 1797619559497,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 641
+},
+{
+"seq": 1178,
+"ts_ms": 1797619559740,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 243
+},
+{
+"seq": 1179,
+"ts_ms": 1797619560063,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 323
+},
+{
+"seq": 1180,
+"ts_ms": 1797619560212,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 149
+},
+{
+"seq": 1181,
+"ts_ms": 1797619560477,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 265
+},
+{
+"seq": 1182,
+"ts_ms": 1797619560646,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 169
+},
+{
+"seq": 1183,
+"ts_ms": 1797619560780,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 134
+},
+{
+"seq": 1184,
+"ts_ms": 1797619560962,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 182
+},
+{
+"seq": 1185,
+"ts_ms": 1797619561108,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 146
+},
+{
+"seq": 1186,
+"ts_ms": 1797619561454,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 346
+},
+{
+"seq": 1187,
+"ts_ms": 1797619562976,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1522
+},
+{
+"seq": 1188,
+"ts_ms": 1797619563019,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 43
+},
+{
+"seq": 1189,
+"ts_ms": 1797619563276,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 257
+},
+{
+"seq": 1190,
+"ts_ms": 1797619563438,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 162
+},
+{
+"seq": 1191,
+"ts_ms": 1797619563917,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 479
+},
+{
+"seq": 1192,
+"ts_ms": 1797619564088,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 171
+},
+{
+"seq": 1193,
+"ts_ms": 1797619564445,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 357
+},
+{
+"seq": 1194,
+"ts_ms": 1797619566305,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 1860
+},
+{
+"seq": 1195,
+"ts_ms": 1797619566489,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 184
+},
+{
+"seq": 1196,
+"ts_ms": 1797619566636,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 147
+},
+{
+"seq": 1197,
+"ts_ms": 1797619566795,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 159
+},
+{
+"seq": 1198,
+"ts_ms": 1797619567221,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 426
+},
+{
+"seq": 1199,
+"ts_ms": 1797619567506,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 285
+},
+{
+"seq": 1200,
+"ts_ms": 1797619567939,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 433
+},
+{
+"seq": 1201,
+"ts_ms": 1797619568351,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 412
+},
+{
+"seq": 1202,
+"ts_ms": 1797619568481,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 130
+},
+{
+"seq": 1203,
+"ts_ms": 1797619571636,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 3155
+},
+{
+"seq": 1204,
+"ts_ms": 1797619572111,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 475
+},
+{
+"seq": 1205,
+"ts_ms": 1797619572456,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 345
+},
+{
+"seq": 1206,
+"ts_ms": 1797619572559,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 103
+},
+{
+"seq": 1207,
+"ts_ms": 1797619572642,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 83
+},
+{
+"seq": 1208,
+"ts_ms": 1797619572789,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 147
+},
+{
+"seq": 1209,
+"ts_ms": 1797619572974,
+"type": "keystroke",
+"pid": 14165,
+"ppid": 0,
+"comm": "pty",
+"keystroke_ms": 185
+}
+],
+"commands": [
+{
+"idx": 0,
+"cmd": "whoai",
+"issued_ts_ms": 1797619493560,
+"end_ts_ms": 1797619493972,
+"think_gap_ms": null,
+"exit_code": 0,
+"stdout_bytes": 78,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 1,
+"cmd": "whioami",
+"issued_ts_ms": 1797619504347,
+"end_ts_ms": 1797619504773,
+"think_gap_ms": 10375,
+"exit_code": 0,
+"stdout_bytes": 80,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 2,
+"cmd": "whoami",
+"issued_ts_ms": 1797619509641,
+"end_ts_ms": 1797619510053,
+"think_gap_ms": 4868,
+"exit_code": 0,
+"stdout_bytes": 54,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 3,
+"cmd": "id",
+"issued_ts_ms": 1797619512302,
+"end_ts_ms": 1797619512721,
+"think_gap_ms": 2249,
+"exit_code": 0,
+"stdout_bytes": 117,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 4,
+"cmd": "uname -a",
+"issued_ts_ms": 1797619515660,
+"end_ts_ms": 1797619516073,
+"think_gap_ms": 2939,
+"exit_code": 0,
+"stdout_bytes": 164,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 5,
+"cmd": "cat /etc/os-ralease",
+"issued_ts_ms": 1797619526168,
+"end_ts_ms": 1797619526584,
+"think_gap_ms": 10095,
+"exit_code": 0,
+"stdout_bytes": 95,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 6,
+"cmd": "cat /etc/passwd",
+"issued_ts_ms": 1797619534879,
+"end_ts_ms": 1797619535287,
+"think_gap_ms": 8295,
+"exit_code": 0,
+"stdout_bytes": 1832,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 7,
+"cmd": "ps aux",
+"issued_ts_ms": 1797619539277,
+"end_ts_ms": 1797619539725,
+"think_gap_ms": 3990,
+"exit_code": 0,
+"stdout_bytes": 13976,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 8,
+"cmd": "sudo -n -l",
+"issued_ts_ms": 1797619545779,
+"end_ts_ms": 1797619546195,
+"think_gap_ms": 6054,
+"exit_code": 0,
+"stdout_bytes": 157,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 9,
+"cmd": "tac /etc/os-release",
+"issued_ts_ms": 1797619561454,
+"end_ts_ms": 1797619561864,
+"think_gap_ms": 15259,
+"exit_code": 0,
+"stdout_bytes": 465,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 10,
+"cmd": "whoami",
+"issued_ts_ms": 1797619564445,
+"end_ts_ms": 1797619564858,
+"think_gap_ms": 2581,
+"exit_code": 0,
+"stdout_bytes": 54,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 11,
+"cmd": "uname -a",
+"issued_ts_ms": 1797619568481,
+"end_ts_ms": 1797619568905,
+"think_gap_ms": 3623,
+"exit_code": 0,
+"stdout_bytes": 164,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+},
+{
+"idx": 12,
+"cmd": "exit",
+"issued_ts_ms": 1797619572974,
+"end_ts_ms": 1797619572976,
+"think_gap_ms": 4069,
+"exit_code": 0,
+"stdout_bytes": 17,
+"reads_prior_output": false,
+"is_retry_of_prev": false,
+"parallel_with_prev": false
+}
+]
+}

@@ -146,10 +146,12 @@ Confusion (rows=truth):   ai_agent  human  script  unknown
    human                     1        -       0        5   (1 typed session → human; 5 Schonlau → unknown)
    script                    0        0       3        1   (1 = a broken 0-event capture)
 ```
-`human_01` is a real typed session (299 keystrokes captured over 33 commands):
-`human_keystroke_dynamics` scores +3 → **`human` at 0.95**, with zero humans
-misclassified as AI/script. This is the positive human validation; `n=1` typed, so
-treat it as a proof-of-path, not a rate.
+`human_01` and `human_02` are real typed sessions (299 and 158 keystrokes, with
+authentic typos/corrections): `human_keystroke_dynamics` scores +3 → **`human` at
+0.95 / 0.9**, with zero humans misclassified as AI/script. This is the positive human
+validation; `n=2` typed, so treat it as a proof-of-path, not a rate. See
+`audit/CHALLENGE_RESULTS.md` for the full adversarial stress test, including the paste
+case (C2) that exposes the presence-vs-dynamics limit of the keystroke check.
 
 **Most important metric for this problem** is AI-agent-vs-script precision/recall
 (the core ask) and the false-"human" rate on machine sessions — not overall
@@ -178,10 +180,12 @@ usually the win. Full write-up: [`eval/evasion.md`](eval/evasion.md).
 
 ## 9. Limitations (read these honestly)
 
-1. **Human validation is thin (`n=1`)** — positive human detection is now proven on
-   one real typed session (`human_01` → `human` 0.95 via keystroke dynamics), which
-   closes the "never recorded" gap; but one session is a proof-of-path, not a rate.
-   The public Schonlau data still only yields `unknown` (command-names only).
+1. **Human validation is thin (`n=2`)** — positive human detection is proven on two
+   real typed sessions (`human_01` → 0.95, `human_02` → 0.9, via keystroke dynamics),
+   which closes the "never recorded" gap; but two sessions are a proof-of-path, not a
+   rate. The public Schonlau data still only yields `unknown` (command-names only).
+   The keystroke signal is also *presence*-based, not *distribution*-based — a paste
+   can trip it (see `audit/CHALLENGE_RESULTS.md`, C2).
 2. **AI-vs-script currently leans on cadence/throughput** for script sessions,
    because output-coupling features are captured only for AI/human (cmdlog), not for
    trace-only scripts. Feature availability is confounded with class. The intended

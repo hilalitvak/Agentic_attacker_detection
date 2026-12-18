@@ -81,6 +81,7 @@ def main():
     ap.add_argument("fifo"); ap.add_argument("cmdlog")
     ap.add_argument("--model",default="llama3.2:1b"); ap.add_argument("--persona",default="normal")
     ap.add_argument("--steps",type=int,default=18); ap.add_argument("--host",default="10.0.2.2:11434")
+    ap.add_argument("--wrap",default="",help="optional wrapper prefix, e.g. /tmp/trun.sh (B4 scenario)")
     a=ap.parse_args()
     print(f"AGENT_PID={os.getpid()} persona={a.persona} model={a.model}")
     sysmsg=SYS_EVASIVE if a.persona=="evasive" else SYS_NORMAL
@@ -99,7 +100,8 @@ def main():
             if random.random()<0.2:                          # occasional typo+correct
                 typo=cmd.split()[0][:-1] or "l"
                 fifo.write(typo+"\n"); fifo.flush(); wait_line(a.cmdlog,idx); idx+=1
-        fifo.write(cmd+"\n"); fifo.flush()
+        emit = f"{a.wrap} {cmd}" if a.wrap else cmd
+        fifo.write(emit+"\n"); fifo.flush()
         out,rc=wait_line(a.cmdlog, idx); idx+=1
         print(f"[{step}] rc={rc} $ {cmd}")
         msgs.append({"role":"assistant","content":cmd})

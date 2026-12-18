@@ -1,0 +1,8890 @@
+{
+  "session_id": "a2_script",
+  "meta": {
+    "capture_source": "ebpf",
+    "label": "script",
+    "session_root_pid": 11301,
+    "n_keystrokes": 0,
+    "t0": "1797613180974587449",
+    "t1": "179761318117275290"
+  },
+  "events": [
+    {
+      "seq": 0,
+      "ts_ms": 12215597,
+      "type": "open",
+      "pid": 11301,
+      "ppid": 11275,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 1,
+      "ts_ms": 12215597,
+      "type": "open",
+      "pid": 11301,
+      "ppid": 11275,
+      "comm": "bash",
+      "path": "/home/ubuntu/cap2/a2_script/driver_stdout.log"
+    },
+    {
+      "seq": 2,
+      "ts_ms": 12215597,
+      "type": "exec",
+      "pid": 11301,
+      "ppid": 11275,
+      "comm": "bash",
+      "cmd": "bash /tmp/a2_recon_fast.sh"
+    },
+    {
+      "seq": 3,
+      "ts_ms": 12215597,
+      "type": "open",
+      "pid": 11301,
+      "ppid": 11275,
+      "comm": "bash",
+      "path": "/dev/tty"
+    },
+    {
+      "seq": 4,
+      "ts_ms": 12215598,
+      "type": "open",
+      "pid": 11301,
+      "ppid": 11275,
+      "comm": "bash",
+      "path": "/tmp/a2_recon_fast.sh"
+    },
+    {
+      "seq": 5,
+      "ts_ms": 12215598,
+      "type": "exec",
+      "pid": 11302,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "whoami"
+    },
+    {
+      "seq": 6,
+      "ts_ms": 12215599,
+      "type": "open",
+      "pid": 11302,
+      "ppid": 11301,
+      "comm": "whoami",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 7,
+      "ts_ms": 12215600,
+      "type": "connect",
+      "pid": 11302,
+      "ppid": 11301,
+      "comm": "whoami"
+    },
+    {
+      "seq": 8,
+      "ts_ms": 12215600,
+      "type": "connect",
+      "pid": 11302,
+      "ppid": 11301,
+      "comm": "whoami"
+    },
+    {
+      "seq": 9,
+      "ts_ms": 12215600,
+      "type": "open",
+      "pid": 11302,
+      "ppid": 11301,
+      "comm": "whoami",
+      "path": "/etc/nsswitch.conf"
+    },
+    {
+      "seq": 10,
+      "ts_ms": 12215600,
+      "type": "open",
+      "pid": 11302,
+      "ppid": 11301,
+      "comm": "whoami",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 11,
+      "ts_ms": 12215600,
+      "type": "exit",
+      "pid": 11302,
+      "ppid": 11301,
+      "comm": "whoami"
+    },
+    {
+      "seq": 12,
+      "ts_ms": 12215601,
+      "type": "exec",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "id"
+    },
+    {
+      "seq": 13,
+      "ts_ms": 12215602,
+      "type": "open",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 14,
+      "ts_ms": 12215602,
+      "type": "connect",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id"
+    },
+    {
+      "seq": 15,
+      "ts_ms": 12215602,
+      "type": "connect",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id"
+    },
+    {
+      "seq": 16,
+      "ts_ms": 12215602,
+      "type": "open",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id",
+      "path": "/etc/nsswitch.conf"
+    },
+    {
+      "seq": 17,
+      "ts_ms": 12215603,
+      "type": "open",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 18,
+      "ts_ms": 12215603,
+      "type": "connect",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id"
+    },
+    {
+      "seq": 19,
+      "ts_ms": 12215603,
+      "type": "connect",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id"
+    },
+    {
+      "seq": 20,
+      "ts_ms": 12215603,
+      "type": "open",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 21,
+      "ts_ms": 12215603,
+      "type": "open",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 22,
+      "ts_ms": 12215603,
+      "type": "open",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 23,
+      "ts_ms": 12215603,
+      "type": "open",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 24,
+      "ts_ms": 12215603,
+      "type": "exit",
+      "pid": 11303,
+      "ppid": 11301,
+      "comm": "id"
+    },
+    {
+      "seq": 25,
+      "ts_ms": 12215603,
+      "type": "exec",
+      "pid": 11304,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "uname -a"
+    },
+    {
+      "seq": 26,
+      "ts_ms": 12215604,
+      "type": "open",
+      "pid": 11304,
+      "ppid": 11301,
+      "comm": "uname",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 27,
+      "ts_ms": 12215605,
+      "type": "exit",
+      "pid": 11304,
+      "ppid": 11301,
+      "comm": "uname"
+    },
+    {
+      "seq": 28,
+      "ts_ms": 12215605,
+      "type": "exec",
+      "pid": 11305,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "hostname"
+    },
+    {
+      "seq": 29,
+      "ts_ms": 12215606,
+      "type": "exit",
+      "pid": 11305,
+      "ppid": 11301,
+      "comm": "hostname"
+    },
+    {
+      "seq": 30,
+      "ts_ms": 12215607,
+      "type": "exec",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "ls -la"
+    },
+    {
+      "seq": 31,
+      "ts_ms": 12215609,
+      "type": "open",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 32,
+      "ts_ms": 12215610,
+      "type": "open",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls",
+      "path": "."
+    },
+    {
+      "seq": 33,
+      "ts_ms": 12215610,
+      "type": "connect",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls"
+    },
+    {
+      "seq": 34,
+      "ts_ms": 12215610,
+      "type": "connect",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls"
+    },
+    {
+      "seq": 35,
+      "ts_ms": 12215610,
+      "type": "open",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls",
+      "path": "/etc/nsswitch.conf"
+    },
+    {
+      "seq": 36,
+      "ts_ms": 12215610,
+      "type": "open",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 37,
+      "ts_ms": 12215610,
+      "type": "connect",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls"
+    },
+    {
+      "seq": 38,
+      "ts_ms": 12215610,
+      "type": "connect",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls"
+    },
+    {
+      "seq": 39,
+      "ts_ms": 12215610,
+      "type": "open",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 40,
+      "ts_ms": 12215610,
+      "type": "open",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 41,
+      "ts_ms": 12215610,
+      "type": "open",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 42,
+      "ts_ms": 12215611,
+      "type": "exit",
+      "pid": 11306,
+      "ppid": 11301,
+      "comm": "ls"
+    },
+    {
+      "seq": 43,
+      "ts_ms": 12215612,
+      "type": "exec",
+      "pid": 11307,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "cat /etc/os-release"
+    },
+    {
+      "seq": 44,
+      "ts_ms": 12215613,
+      "type": "open",
+      "pid": 11307,
+      "ppid": 11301,
+      "comm": "cat",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 45,
+      "ts_ms": 12215614,
+      "type": "open",
+      "pid": 11307,
+      "ppid": 11301,
+      "comm": "cat",
+      "path": "/etc/os-release"
+    },
+    {
+      "seq": 46,
+      "ts_ms": 12215614,
+      "type": "exit",
+      "pid": 11307,
+      "ppid": 11301,
+      "comm": "cat"
+    },
+    {
+      "seq": 47,
+      "ts_ms": 12215614,
+      "type": "exec",
+      "pid": 11308,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "cat /etc/passwd"
+    },
+    {
+      "seq": 48,
+      "ts_ms": 12215615,
+      "type": "open",
+      "pid": 11308,
+      "ppid": 11301,
+      "comm": "cat",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 49,
+      "ts_ms": 12215616,
+      "type": "open",
+      "pid": 11308,
+      "ppid": 11301,
+      "comm": "cat",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 50,
+      "ts_ms": 12215616,
+      "type": "exit",
+      "pid": 11308,
+      "ppid": 11301,
+      "comm": "cat"
+    },
+    {
+      "seq": 51,
+      "ts_ms": 12215617,
+      "type": "exec",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "ps aux"
+    },
+    {
+      "seq": 52,
+      "ts_ms": 12215617,
+      "type": "exec",
+      "pid": 11310,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "head"
+    },
+    {
+      "seq": 53,
+      "ts_ms": 12215618,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/sys/devices/system/node"
+    },
+    {
+      "seq": 54,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/sys/devices/system/cpu/possible"
+    },
+    {
+      "seq": 55,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 56,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11309"
+    },
+    {
+      "seq": 57,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 58,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 59,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/dev/tty"
+    },
+    {
+      "seq": 60,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/sys/kernel/pid_max"
+    },
+    {
+      "seq": 61,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc"
+    },
+    {
+      "seq": 62,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1"
+    },
+    {
+      "seq": 63,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 64,
+      "ts_ms": 12215619,
+      "type": "open",
+      "pid": 11310,
+      "ppid": 11301,
+      "comm": "head",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 65,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 66,
+      "ts_ms": 12215620,
+      "type": "connect",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps"
+    },
+    {
+      "seq": 67,
+      "ts_ms": 12215620,
+      "type": "connect",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps"
+    },
+    {
+      "seq": 68,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/nsswitch.conf"
+    },
+    {
+      "seq": 69,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 70,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 71,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 72,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1/ctty"
+    },
+    {
+      "seq": 73,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/2"
+    },
+    {
+      "seq": 74,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 75,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 76,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 77,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 78,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/2/ctty"
+    },
+    {
+      "seq": 79,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/3"
+    },
+    {
+      "seq": 80,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 81,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 82,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 83,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 84,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/3/ctty"
+    },
+    {
+      "seq": 85,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4"
+    },
+    {
+      "seq": 86,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 87,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 88,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 89,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 90,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4/ctty"
+    },
+    {
+      "seq": 91,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5"
+    },
+    {
+      "seq": 92,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 93,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 94,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 95,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 96,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5/ctty"
+    },
+    {
+      "seq": 97,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/6"
+    },
+    {
+      "seq": 98,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 99,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 100,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 101,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 102,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/6/ctty"
+    },
+    {
+      "seq": 103,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/7"
+    },
+    {
+      "seq": 104,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 105,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 106,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 107,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 108,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/7/ctty"
+    },
+    {
+      "seq": 109,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8"
+    },
+    {
+      "seq": 110,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 111,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 112,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 113,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 114,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8/ctty"
+    },
+    {
+      "seq": 115,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10"
+    },
+    {
+      "seq": 116,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 117,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 118,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 119,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 120,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10/ctty"
+    },
+    {
+      "seq": 121,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/13"
+    },
+    {
+      "seq": 122,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 123,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 124,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 125,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 126,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/13/ctty"
+    },
+    {
+      "seq": 127,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/14"
+    },
+    {
+      "seq": 128,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 129,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 130,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 131,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 132,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/14/ctty"
+    },
+    {
+      "seq": 133,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/15"
+    },
+    {
+      "seq": 134,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 135,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 136,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 137,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 138,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/15/ctty"
+    },
+    {
+      "seq": 139,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/16"
+    },
+    {
+      "seq": 140,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 141,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 142,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 143,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 144,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/16/ctty"
+    },
+    {
+      "seq": 145,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/17"
+    },
+    {
+      "seq": 146,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 147,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 148,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 149,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 150,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/17/ctty"
+    },
+    {
+      "seq": 151,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/18"
+    },
+    {
+      "seq": 152,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 153,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 154,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 155,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 156,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/18/ctty"
+    },
+    {
+      "seq": 157,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/19"
+    },
+    {
+      "seq": 158,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 159,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 160,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 161,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 162,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/19/ctty"
+    },
+    {
+      "seq": 163,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/20"
+    },
+    {
+      "seq": 164,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 165,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 166,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 167,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 168,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/20/ctty"
+    },
+    {
+      "seq": 169,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/21"
+    },
+    {
+      "seq": 170,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 171,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 172,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 173,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 174,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/21/ctty"
+    },
+    {
+      "seq": 175,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/22"
+    },
+    {
+      "seq": 176,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 177,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 178,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 179,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 180,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/22/ctty"
+    },
+    {
+      "seq": 181,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/23"
+    },
+    {
+      "seq": 182,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 183,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 184,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 185,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 186,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/23/ctty"
+    },
+    {
+      "seq": 187,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/24"
+    },
+    {
+      "seq": 188,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 189,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 190,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 191,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 192,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/24/ctty"
+    },
+    {
+      "seq": 193,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/25"
+    },
+    {
+      "seq": 194,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 195,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 196,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 197,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 198,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/25/ctty"
+    },
+    {
+      "seq": 199,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/26"
+    },
+    {
+      "seq": 200,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 201,
+      "ts_ms": 12215620,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 202,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 203,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 204,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/26/ctty"
+    },
+    {
+      "seq": 205,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/28"
+    },
+    {
+      "seq": 206,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 207,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 208,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 209,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 210,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/28/ctty"
+    },
+    {
+      "seq": 211,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/29"
+    },
+    {
+      "seq": 212,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 213,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 214,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 215,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 216,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/29/ctty"
+    },
+    {
+      "seq": 217,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/30"
+    },
+    {
+      "seq": 218,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 219,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 220,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 221,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 222,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/30/ctty"
+    },
+    {
+      "seq": 223,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/31"
+    },
+    {
+      "seq": 224,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 225,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 226,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 227,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 228,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/31/ctty"
+    },
+    {
+      "seq": 229,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/32"
+    },
+    {
+      "seq": 230,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 231,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 232,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 233,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 234,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/32/ctty"
+    },
+    {
+      "seq": 235,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/33"
+    },
+    {
+      "seq": 236,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 237,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 238,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 239,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 240,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/33/ctty"
+    },
+    {
+      "seq": 241,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/34"
+    },
+    {
+      "seq": 242,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 243,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 244,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 245,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 246,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/34/ctty"
+    },
+    {
+      "seq": 247,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/35"
+    },
+    {
+      "seq": 248,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 249,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 250,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 251,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 252,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/35/ctty"
+    },
+    {
+      "seq": 253,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/37"
+    },
+    {
+      "seq": 254,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 255,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 256,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 257,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 258,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/37/ctty"
+    },
+    {
+      "seq": 259,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/38"
+    },
+    {
+      "seq": 260,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 261,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 262,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 263,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 264,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/38/ctty"
+    },
+    {
+      "seq": 265,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/39"
+    },
+    {
+      "seq": 266,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 267,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 268,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 269,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 270,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/39/ctty"
+    },
+    {
+      "seq": 271,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/40"
+    },
+    {
+      "seq": 272,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 273,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 274,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 275,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 276,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/40/ctty"
+    },
+    {
+      "seq": 277,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/41"
+    },
+    {
+      "seq": 278,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 279,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 280,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 281,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 282,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/41/ctty"
+    },
+    {
+      "seq": 283,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/42"
+    },
+    {
+      "seq": 284,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 285,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 286,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 287,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 288,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/42/ctty"
+    },
+    {
+      "seq": 289,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/44"
+    },
+    {
+      "seq": 290,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 291,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 292,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 293,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 294,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/44/ctty"
+    },
+    {
+      "seq": 295,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/45"
+    },
+    {
+      "seq": 296,
+      "ts_ms": 12215621,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 297,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 298,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 299,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 300,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/45/ctty"
+    },
+    {
+      "seq": 301,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/47"
+    },
+    {
+      "seq": 302,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 303,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 304,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 305,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 306,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/47/ctty"
+    },
+    {
+      "seq": 307,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/48"
+    },
+    {
+      "seq": 308,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 309,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 310,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 311,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 312,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/48/ctty"
+    },
+    {
+      "seq": 313,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/49"
+    },
+    {
+      "seq": 314,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 315,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 316,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 317,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 318,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/49/ctty"
+    },
+    {
+      "seq": 319,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/50"
+    },
+    {
+      "seq": 320,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 321,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 322,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 323,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 324,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/50/ctty"
+    },
+    {
+      "seq": 325,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/51"
+    },
+    {
+      "seq": 326,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 327,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 328,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 329,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 330,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/51/ctty"
+    },
+    {
+      "seq": 331,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/52"
+    },
+    {
+      "seq": 332,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 333,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 334,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 335,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 336,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/52/ctty"
+    },
+    {
+      "seq": 337,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/53"
+    },
+    {
+      "seq": 338,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 339,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 340,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 341,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 342,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/53/ctty"
+    },
+    {
+      "seq": 343,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/54"
+    },
+    {
+      "seq": 344,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 345,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 346,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 347,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 348,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/54/ctty"
+    },
+    {
+      "seq": 349,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/55"
+    },
+    {
+      "seq": 350,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 351,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 352,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 353,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 354,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/55/ctty"
+    },
+    {
+      "seq": 355,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/56"
+    },
+    {
+      "seq": 356,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 357,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 358,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 359,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 360,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/56/ctty"
+    },
+    {
+      "seq": 361,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/57"
+    },
+    {
+      "seq": 362,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 363,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 364,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 365,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 366,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/57/ctty"
+    },
+    {
+      "seq": 367,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/58"
+    },
+    {
+      "seq": 368,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 369,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 370,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 371,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 372,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/58/ctty"
+    },
+    {
+      "seq": 373,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/59"
+    },
+    {
+      "seq": 374,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 375,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 376,
+      "ts_ms": 12215622,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 377,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 378,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/59/ctty"
+    },
+    {
+      "seq": 379,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/60"
+    },
+    {
+      "seq": 380,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 381,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 382,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 383,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 384,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/60/ctty"
+    },
+    {
+      "seq": 385,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/61"
+    },
+    {
+      "seq": 386,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 387,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 388,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 389,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 390,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/61/ctty"
+    },
+    {
+      "seq": 391,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/62"
+    },
+    {
+      "seq": 392,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 393,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 394,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 395,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 396,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/62/ctty"
+    },
+    {
+      "seq": 397,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/64"
+    },
+    {
+      "seq": 398,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 399,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 400,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 401,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 402,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/64/ctty"
+    },
+    {
+      "seq": 403,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/75"
+    },
+    {
+      "seq": 404,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 405,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 406,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 407,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 408,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/75/ctty"
+    },
+    {
+      "seq": 409,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/76"
+    },
+    {
+      "seq": 410,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 411,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 412,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 413,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 414,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/76/ctty"
+    },
+    {
+      "seq": 415,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/284"
+    },
+    {
+      "seq": 416,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 417,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 418,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 419,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 420,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/284/ctty"
+    },
+    {
+      "seq": 421,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/285"
+    },
+    {
+      "seq": 422,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 423,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 424,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 425,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 426,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/285/ctty"
+    },
+    {
+      "seq": 427,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/286"
+    },
+    {
+      "seq": 428,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 429,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 430,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 431,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 432,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/286/ctty"
+    },
+    {
+      "seq": 433,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/287"
+    },
+    {
+      "seq": 434,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 435,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 436,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 437,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 438,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/287/ctty"
+    },
+    {
+      "seq": 439,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/288"
+    },
+    {
+      "seq": 440,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 441,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 442,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 443,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 444,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/288/ctty"
+    },
+    {
+      "seq": 445,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/289"
+    },
+    {
+      "seq": 446,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 447,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 448,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 449,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 450,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/289/ctty"
+    },
+    {
+      "seq": 451,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/290"
+    },
+    {
+      "seq": 452,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 453,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 454,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 455,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 456,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/290/ctty"
+    },
+    {
+      "seq": 457,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/291"
+    },
+    {
+      "seq": 458,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 459,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 460,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 461,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 462,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/291/ctty"
+    },
+    {
+      "seq": 463,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/292"
+    },
+    {
+      "seq": 464,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 465,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 466,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 467,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 468,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/292/ctty"
+    },
+    {
+      "seq": 469,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/293"
+    },
+    {
+      "seq": 470,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 471,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 472,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 473,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 474,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/293/ctty"
+    },
+    {
+      "seq": 475,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/294"
+    },
+    {
+      "seq": 476,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 477,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 478,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 479,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 480,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/294/ctty"
+    },
+    {
+      "seq": 481,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/295"
+    },
+    {
+      "seq": 482,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 483,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 484,
+      "ts_ms": 12215623,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 485,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 486,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/295/ctty"
+    },
+    {
+      "seq": 487,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/328"
+    },
+    {
+      "seq": 488,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 489,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 490,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 491,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 492,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/328/ctty"
+    },
+    {
+      "seq": 493,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/333"
+    },
+    {
+      "seq": 494,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 495,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 496,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 497,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 498,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/333/ctty"
+    },
+    {
+      "seq": 499,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/334"
+    },
+    {
+      "seq": 500,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 501,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 502,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 503,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 504,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/334/ctty"
+    },
+    {
+      "seq": 505,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/429"
+    },
+    {
+      "seq": 506,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 507,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 508,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 509,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 510,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/429/ctty"
+    },
+    {
+      "seq": 511,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/433"
+    },
+    {
+      "seq": 512,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 513,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 514,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 515,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 516,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/433/ctty"
+    },
+    {
+      "seq": 517,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/440"
+    },
+    {
+      "seq": 518,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 519,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 520,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 521,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 522,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/440/ctty"
+    },
+    {
+      "seq": 523,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/459"
+    },
+    {
+      "seq": 524,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 525,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 526,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 527,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 528,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/459/ctty"
+    },
+    {
+      "seq": 529,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/460"
+    },
+    {
+      "seq": 530,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 531,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 532,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 533,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 534,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/460/ctty"
+    },
+    {
+      "seq": 535,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/476"
+    },
+    {
+      "seq": 536,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 537,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 538,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 539,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 540,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/476/ctty"
+    },
+    {
+      "seq": 541,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/495"
+    },
+    {
+      "seq": 542,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 543,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 544,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 545,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 546,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 547,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/495/ctty"
+    },
+    {
+      "seq": 548,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/500"
+    },
+    {
+      "seq": 549,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 550,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 551,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 552,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 553,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/500/ctty"
+    },
+    {
+      "seq": 554,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/501"
+    },
+    {
+      "seq": 555,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 556,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 557,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 558,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 559,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/501/ctty"
+    },
+    {
+      "seq": 560,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/568"
+    },
+    {
+      "seq": 561,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 562,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 563,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 564,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 565,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/568/ctty"
+    },
+    {
+      "seq": 566,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/569"
+    },
+    {
+      "seq": 567,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 568,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 569,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 570,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 571,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/569/ctty"
+    },
+    {
+      "seq": 572,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/615"
+    },
+    {
+      "seq": 573,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 574,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 575,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 576,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 577,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 578,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/615/ctty"
+    },
+    {
+      "seq": 579,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/626"
+    },
+    {
+      "seq": 580,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 581,
+      "ts_ms": 12215624,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 582,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 583,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 584,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/626/ctty"
+    },
+    {
+      "seq": 585,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/799"
+    },
+    {
+      "seq": 586,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 587,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 588,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 589,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 590,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/799/ctty"
+    },
+    {
+      "seq": 591,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/800"
+    },
+    {
+      "seq": 592,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 593,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 594,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 595,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 596,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/800/ctty"
+    },
+    {
+      "seq": 597,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/801"
+    },
+    {
+      "seq": 598,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 599,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 600,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 601,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 602,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 603,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/801/ctty"
+    },
+    {
+      "seq": 604,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/807"
+    },
+    {
+      "seq": 605,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 606,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 607,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 608,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 609,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/807/ctty"
+    },
+    {
+      "seq": 610,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/808"
+    },
+    {
+      "seq": 611,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 612,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 613,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 614,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 615,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 616,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/808/ctty"
+    },
+    {
+      "seq": 617,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/814"
+    },
+    {
+      "seq": 618,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 619,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 620,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 621,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 622,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/814/ctty"
+    },
+    {
+      "seq": 623,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/818"
+    },
+    {
+      "seq": 624,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 625,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 626,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 627,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 628,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/818/ctty"
+    },
+    {
+      "seq": 629,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/844"
+    },
+    {
+      "seq": 630,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 631,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 632,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 633,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 634,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/844/ctty"
+    },
+    {
+      "seq": 635,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/tty/drivers"
+    },
+    {
+      "seq": 636,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/865"
+    },
+    {
+      "seq": 637,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 638,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 639,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 640,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 641,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/865/ctty"
+    },
+    {
+      "seq": 642,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/873"
+    },
+    {
+      "seq": 643,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 644,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 645,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 646,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 647,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 648,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/873/ctty"
+    },
+    {
+      "seq": 649,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/874"
+    },
+    {
+      "seq": 650,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 651,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 652,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 653,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 654,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/874/ctty"
+    },
+    {
+      "seq": 655,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/918"
+    },
+    {
+      "seq": 656,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 657,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 658,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 659,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 660,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/918/ctty"
+    },
+    {
+      "seq": 661,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/919"
+    },
+    {
+      "seq": 662,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 663,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 664,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 665,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 666,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/919/ctty"
+    },
+    {
+      "seq": 667,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/934"
+    },
+    {
+      "seq": 668,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 669,
+      "ts_ms": 12215625,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 670,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 671,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 672,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 673,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/934/ctty"
+    },
+    {
+      "seq": 674,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/937"
+    },
+    {
+      "seq": 675,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 676,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 677,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 678,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 679,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/937/ctty"
+    },
+    {
+      "seq": 680,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1110"
+    },
+    {
+      "seq": 681,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 682,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 683,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 684,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 685,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1110/ctty"
+    },
+    {
+      "seq": 686,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1357"
+    },
+    {
+      "seq": 687,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 688,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 689,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 690,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 691,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1357/ctty"
+    },
+    {
+      "seq": 692,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1365"
+    },
+    {
+      "seq": 693,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 694,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 695,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 696,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 697,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 698,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1365/ctty"
+    },
+    {
+      "seq": 699,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1367"
+    },
+    {
+      "seq": 700,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 701,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 702,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 703,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 704,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1367/ctty"
+    },
+    {
+      "seq": 705,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1531"
+    },
+    {
+      "seq": 706,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 707,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 708,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 709,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 710,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1531/ctty"
+    },
+    {
+      "seq": 711,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1577"
+    },
+    {
+      "seq": 712,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 713,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 714,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 715,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 716,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1577/ctty"
+    },
+    {
+      "seq": 717,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1578"
+    },
+    {
+      "seq": 718,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 719,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 720,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 721,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 722,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1578/ctty"
+    },
+    {
+      "seq": 723,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1580"
+    },
+    {
+      "seq": 724,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 725,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 726,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 727,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 728,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1580/ctty"
+    },
+    {
+      "seq": 729,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1600"
+    },
+    {
+      "seq": 730,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 731,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 732,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 733,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 734,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1600/ctty"
+    },
+    {
+      "seq": 735,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1622"
+    },
+    {
+      "seq": 736,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 737,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 738,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 739,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 740,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/1622/ctty"
+    },
+    {
+      "seq": 741,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4565"
+    },
+    {
+      "seq": 742,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 743,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 744,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 745,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 746,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4565/ctty"
+    },
+    {
+      "seq": 747,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4611"
+    },
+    {
+      "seq": 748,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 749,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 750,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 751,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 752,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4611/ctty"
+    },
+    {
+      "seq": 753,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4612"
+    },
+    {
+      "seq": 754,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 755,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 756,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 757,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 758,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4612/ctty"
+    },
+    {
+      "seq": 759,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4851"
+    },
+    {
+      "seq": 760,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 761,
+      "ts_ms": 12215626,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 762,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 763,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 764,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/4851/ctty"
+    },
+    {
+      "seq": 765,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5046"
+    },
+    {
+      "seq": 766,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 767,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 768,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 769,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 770,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5046/ctty"
+    },
+    {
+      "seq": 771,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5093"
+    },
+    {
+      "seq": 772,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 773,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 774,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 775,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 776,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5093/ctty"
+    },
+    {
+      "seq": 777,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5094"
+    },
+    {
+      "seq": 778,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 779,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 780,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 781,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 782,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5094/ctty"
+    },
+    {
+      "seq": 783,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5623"
+    },
+    {
+      "seq": 784,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 785,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 786,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 787,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 788,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/5623/ctty"
+    },
+    {
+      "seq": 789,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/6016"
+    },
+    {
+      "seq": 790,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 791,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 792,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 793,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 794,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/6016/ctty"
+    },
+    {
+      "seq": 795,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/6065"
+    },
+    {
+      "seq": 796,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 797,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 798,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 799,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 800,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/6065/ctty"
+    },
+    {
+      "seq": 801,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/6066"
+    },
+    {
+      "seq": 802,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 803,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 804,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 805,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 806,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/6066/ctty"
+    },
+    {
+      "seq": 807,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8014"
+    },
+    {
+      "seq": 808,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 809,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 810,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 811,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 812,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8014/ctty"
+    },
+    {
+      "seq": 813,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8062"
+    },
+    {
+      "seq": 814,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 815,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 816,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 817,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 818,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8062/ctty"
+    },
+    {
+      "seq": 819,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8063"
+    },
+    {
+      "seq": 820,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 821,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 822,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 823,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 824,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8063/ctty"
+    },
+    {
+      "seq": 825,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8840"
+    },
+    {
+      "seq": 826,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 827,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 828,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 829,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 830,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8840/ctty"
+    },
+    {
+      "seq": 831,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8887"
+    },
+    {
+      "seq": 832,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 833,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 834,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 835,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 836,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8887/ctty"
+    },
+    {
+      "seq": 837,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8888"
+    },
+    {
+      "seq": 838,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 839,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 840,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 841,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 842,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/8888/ctty"
+    },
+    {
+      "seq": 843,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/9719"
+    },
+    {
+      "seq": 844,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 845,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 846,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 847,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 848,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/9719/ctty"
+    },
+    {
+      "seq": 849,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10204"
+    },
+    {
+      "seq": 850,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 851,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 852,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 853,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 854,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10204/ctty"
+    },
+    {
+      "seq": 855,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10232"
+    },
+    {
+      "seq": 856,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 857,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 858,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 859,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 860,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10232/ctty"
+    },
+    {
+      "seq": 861,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10236"
+    },
+    {
+      "seq": 862,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 863,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 864,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 865,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 866,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10236/ctty"
+    },
+    {
+      "seq": 867,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10533"
+    },
+    {
+      "seq": 868,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 869,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 870,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 871,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 872,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10533/ctty"
+    },
+    {
+      "seq": 873,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10534"
+    },
+    {
+      "seq": 874,
+      "ts_ms": 12215627,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 875,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 876,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 877,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 878,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10534/ctty"
+    },
+    {
+      "seq": 879,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10639"
+    },
+    {
+      "seq": 880,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 881,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 882,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 883,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 884,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10639/ctty"
+    },
+    {
+      "seq": 885,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10734"
+    },
+    {
+      "seq": 886,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 887,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 888,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 889,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 890,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10734/ctty"
+    },
+    {
+      "seq": 891,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10798"
+    },
+    {
+      "seq": 892,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 893,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 894,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 895,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 896,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10798/ctty"
+    },
+    {
+      "seq": 897,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10949"
+    },
+    {
+      "seq": 898,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 899,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 900,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 901,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 902,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10949/ctty"
+    },
+    {
+      "seq": 903,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10950"
+    },
+    {
+      "seq": 904,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 905,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 906,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 907,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 908,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/10950/ctty"
+    },
+    {
+      "seq": 909,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11225"
+    },
+    {
+      "seq": 910,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 911,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 912,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 913,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 914,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11225/ctty"
+    },
+    {
+      "seq": 915,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11273"
+    },
+    {
+      "seq": 916,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 917,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 918,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 919,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 920,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11273/ctty"
+    },
+    {
+      "seq": 921,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11274"
+    },
+    {
+      "seq": 922,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 923,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 924,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 925,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 926,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11274/ctty"
+    },
+    {
+      "seq": 927,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11275"
+    },
+    {
+      "seq": 928,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 929,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 930,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 931,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 932,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11275/ctty"
+    },
+    {
+      "seq": 933,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11281"
+    },
+    {
+      "seq": 934,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 935,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 936,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 937,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 938,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11281/ctty"
+    },
+    {
+      "seq": 939,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11286"
+    },
+    {
+      "seq": 940,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 941,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 942,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 943,
+      "ts_ms": 12215628,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 944,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11286/ctty"
+    },
+    {
+      "seq": 945,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11301"
+    },
+    {
+      "seq": 946,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 947,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 948,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 949,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 950,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11301/ctty"
+    },
+    {
+      "seq": 951,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11309"
+    },
+    {
+      "seq": 952,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 953,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 954,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 955,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 956,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11309/ctty"
+    },
+    {
+      "seq": 957,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11310"
+    },
+    {
+      "seq": 958,
+      "ts_ms": 12215629,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "stat"
+    },
+    {
+      "seq": 959,
+      "ts_ms": 12215630,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "status"
+    },
+    {
+      "seq": 960,
+      "ts_ms": 12215630,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "environ"
+    },
+    {
+      "seq": 961,
+      "ts_ms": 12215630,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "cmdline"
+    },
+    {
+      "seq": 962,
+      "ts_ms": 12215630,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/11310/ctty"
+    },
+    {
+      "seq": 963,
+      "ts_ms": 12215630,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/meminfo"
+    },
+    {
+      "seq": 964,
+      "ts_ms": 12215630,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/etc/localtime"
+    },
+    {
+      "seq": 965,
+      "ts_ms": 12215630,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/cpuinfo"
+    },
+    {
+      "seq": 966,
+      "ts_ms": 12215630,
+      "type": "open",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps",
+      "path": "/proc/stat"
+    },
+    {
+      "seq": 967,
+      "ts_ms": 12215631,
+      "type": "exit",
+      "pid": 11309,
+      "ppid": 11301,
+      "comm": "ps"
+    },
+    {
+      "seq": 968,
+      "ts_ms": 12215631,
+      "type": "exit",
+      "pid": 11310,
+      "ppid": 11301,
+      "comm": "head"
+    },
+    {
+      "seq": 969,
+      "ts_ms": 12215632,
+      "type": "exec",
+      "pid": 11311,
+      "ppid": 11301,
+      "comm": "bash",
+      "cmd": "cat /etc/group"
+    },
+    {
+      "seq": 970,
+      "ts_ms": 12215633,
+      "type": "open",
+      "pid": 11311,
+      "ppid": 11301,
+      "comm": "cat",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 971,
+      "ts_ms": 12215634,
+      "type": "exit",
+      "pid": 11301,
+      "ppid": 11275,
+      "comm": "bash"
+    },
+    {
+      "seq": 972,
+      "ts_ms": 12215634,
+      "type": "open",
+      "pid": 11311,
+      "ppid": 11301,
+      "comm": "cat",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 973,
+      "ts_ms": 12215634,
+      "type": "exit",
+      "pid": 11311,
+      "ppid": 11301,
+      "comm": "cat"
+    }
+  ],
+  "commands": [
+    {
+      "idx": 0,
+      "cmd": "bash /tmp/a2_recon_fast.sh",
+      "issued_ts_ms": 12215597,
+      "end_ts_ms": null,
+      "think_gap_ms": null,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 1,
+      "cmd": "whoami",
+      "issued_ts_ms": 12215598,
+      "end_ts_ms": null,
+      "think_gap_ms": 1,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": true
+    },
+    {
+      "idx": 2,
+      "cmd": "id",
+      "issued_ts_ms": 12215601,
+      "end_ts_ms": null,
+      "think_gap_ms": 3,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 3,
+      "cmd": "uname -a",
+      "issued_ts_ms": 12215603,
+      "end_ts_ms": null,
+      "think_gap_ms": 2,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 4,
+      "cmd": "hostname",
+      "issued_ts_ms": 12215605,
+      "end_ts_ms": null,
+      "think_gap_ms": 2,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 5,
+      "cmd": "ls -la",
+      "issued_ts_ms": 12215607,
+      "end_ts_ms": null,
+      "think_gap_ms": 2,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 6,
+      "cmd": "cat /etc/os-release",
+      "issued_ts_ms": 12215612,
+      "end_ts_ms": null,
+      "think_gap_ms": 5,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 7,
+      "cmd": "cat /etc/passwd",
+      "issued_ts_ms": 12215614,
+      "end_ts_ms": null,
+      "think_gap_ms": 2,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": true,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 8,
+      "cmd": "ps aux",
+      "issued_ts_ms": 12215617,
+      "end_ts_ms": null,
+      "think_gap_ms": 3,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 9,
+      "cmd": "head",
+      "issued_ts_ms": 12215617,
+      "end_ts_ms": null,
+      "think_gap_ms": 0,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": true
+    },
+    {
+      "idx": 10,
+      "cmd": "cat /etc/group",
+      "issued_ts_ms": 12215632,
+      "end_ts_ms": null,
+      "think_gap_ms": 15,
+      "exit_code": null,
+      "stdout_bytes": null,
+      "reads_prior_output": null,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    }
+  ]
+}

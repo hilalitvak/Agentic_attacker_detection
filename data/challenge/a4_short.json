@@ -1,0 +1,3254 @@
+{
+  "session_id": "a4_short",
+  "meta": {
+    "capture_source": "ebpf+pty",
+    "label": "script",
+    "session_root_pid": 12409,
+    "n_keystrokes": 0,
+    "t0": "1797618846944693620",
+    "t1": "1797618852746003431"
+  },
+  "events": [
+    {
+      "seq": 0,
+      "ts_ms": 17881562,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 1,
+      "ts_ms": 17881562,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "path": "/home/ubuntu/cap2/a4_short/fifo_shell.out"
+    },
+    {
+      "seq": 2,
+      "ts_ms": 17881563,
+      "type": "exec",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "cmd": "nohup bash /tmp/fifo_shell.sh /home/ubuntu/cap2/a4_short/in.fifo /home/ubuntu/cap2/a4_short/cmdlog"
+    },
+    {
+      "seq": 3,
+      "ts_ms": 17881564,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "nohup",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 4,
+      "ts_ms": 17881565,
+      "type": "exec",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "nohup",
+      "cmd": "bash /tmp/fifo_shell.sh /home/ubuntu/cap2/a4_short/in.fifo /home/ubuntu/cap2/a4_short/cmdlog"
+    },
+    {
+      "seq": 5,
+      "ts_ms": 17881565,
+      "type": "exec",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "nohup",
+      "cmd": "bash /tmp/fifo_shell.sh /home/ubuntu/cap2/a4_short/in.fifo /home/ubuntu/cap2/a4_short/cmdlog"
+    },
+    {
+      "seq": 6,
+      "ts_ms": 17881565,
+      "type": "exec",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "nohup",
+      "cmd": "bash /tmp/fifo_shell.sh /home/ubuntu/cap2/a4_short/in.fifo /home/ubuntu/cap2/a4_short/cmdlog"
+    },
+    {
+      "seq": 7,
+      "ts_ms": 17881565,
+      "type": "exec",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "nohup",
+      "cmd": "bash /tmp/fifo_shell.sh /home/ubuntu/cap2/a4_short/in.fifo /home/ubuntu/cap2/a4_short/cmdlog"
+    },
+    {
+      "seq": 8,
+      "ts_ms": 17881566,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "path": "/dev/tty"
+    },
+    {
+      "seq": 9,
+      "ts_ms": 17881566,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "path": "/tmp/fifo_shell.sh"
+    },
+    {
+      "seq": 10,
+      "ts_ms": 17881566,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "path": "/home/ubuntu/cap2/a4_short/cmdlog"
+    },
+    {
+      "seq": 11,
+      "ts_ms": 17881566,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "path": "/home/ubuntu/cap2/a4_short/in.fifo"
+    },
+    {
+      "seq": 12,
+      "ts_ms": 17881618,
+      "type": "exec",
+      "pid": 12419,
+      "ppid": 12418,
+      "comm": "bash",
+      "cmd": "date +%s%N"
+    },
+    {
+      "seq": 13,
+      "ts_ms": 17881620,
+      "type": "open",
+      "pid": 12419,
+      "ppid": 12418,
+      "comm": "date",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 14,
+      "ts_ms": 17881621,
+      "type": "exit",
+      "pid": 12419,
+      "ppid": 12418,
+      "comm": "date"
+    },
+    {
+      "seq": 15,
+      "ts_ms": 17881622,
+      "type": "exit",
+      "pid": 12418,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 16,
+      "ts_ms": 17881622,
+      "type": "exec",
+      "pid": 12420,
+      "ppid": 12409,
+      "comm": "bash",
+      "cmd": "mktemp"
+    },
+    {
+      "seq": 17,
+      "ts_ms": 17881627,
+      "type": "open",
+      "pid": 12420,
+      "ppid": 12409,
+      "comm": "mktemp",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 18,
+      "ts_ms": 17881628,
+      "type": "open",
+      "pid": 12420,
+      "ppid": 12409,
+      "comm": "mktemp",
+      "path": "/tmp/tmp.lJNu9QYGXS"
+    },
+    {
+      "seq": 19,
+      "ts_ms": 17881629,
+      "type": "exit",
+      "pid": 12420,
+      "ppid": 12409,
+      "comm": "mktemp"
+    },
+    {
+      "seq": 20,
+      "ts_ms": 17881630,
+      "type": "open",
+      "pid": 12421,
+      "ppid": 12409,
+      "comm": "bash",
+      "path": "/tmp/tmp.lJNu9QYGXS"
+    },
+    {
+      "seq": 21,
+      "ts_ms": 17881630,
+      "type": "open",
+      "pid": 12421,
+      "ppid": 12409,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 22,
+      "ts_ms": 17881630,
+      "type": "exec",
+      "pid": 12421,
+      "ppid": 12409,
+      "comm": "bash",
+      "cmd": "timeout 15 bash -lc whoami"
+    },
+    {
+      "seq": 23,
+      "ts_ms": 17881631,
+      "type": "open",
+      "pid": 12421,
+      "ppid": 12409,
+      "comm": "timeout",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 24,
+      "ts_ms": 17881632,
+      "type": "exec",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "timeout",
+      "cmd": "bash -lc whoami"
+    },
+    {
+      "seq": 25,
+      "ts_ms": 17881632,
+      "type": "exec",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "timeout",
+      "cmd": "bash -lc whoami"
+    },
+    {
+      "seq": 26,
+      "ts_ms": 17881632,
+      "type": "exec",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "timeout",
+      "cmd": "bash -lc whoami"
+    },
+    {
+      "seq": 27,
+      "ts_ms": 17881632,
+      "type": "exec",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "timeout",
+      "cmd": "bash -lc whoami"
+    },
+    {
+      "seq": 28,
+      "ts_ms": 17881633,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/dev/tty"
+    },
+    {
+      "seq": 29,
+      "ts_ms": 17881633,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile"
+    },
+    {
+      "seq": 30,
+      "ts_ms": 17881634,
+      "type": "exec",
+      "pid": 12423,
+      "ppid": 12422,
+      "comm": "bash",
+      "cmd": "run-parts --list --regex ^[a-zA-Z0-9_][a-zA-Z0-9._-]*\\.sh$ /etc/profile.d"
+    },
+    {
+      "seq": 31,
+      "ts_ms": 17881635,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile.d/01-locale-fix.sh"
+    },
+    {
+      "seq": 32,
+      "ts_ms": 17881635,
+      "type": "open",
+      "pid": 12423,
+      "ppid": 12422,
+      "comm": "run-parts",
+      "path": "/etc/profile.d"
+    },
+    {
+      "seq": 33,
+      "ts_ms": 17881635,
+      "type": "exit",
+      "pid": 12423,
+      "ppid": 12422,
+      "comm": "run-parts"
+    },
+    {
+      "seq": 34,
+      "ts_ms": 17881636,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile.d/70-systemd-shell-extra.sh"
+    },
+    {
+      "seq": 35,
+      "ts_ms": 17881636,
+      "type": "exec",
+      "pid": 12424,
+      "ppid": 12422,
+      "comm": "bash",
+      "cmd": "/usr/bin/locale-check C.UTF-8"
+    },
+    {
+      "seq": 36,
+      "ts_ms": 17881636,
+      "type": "exit",
+      "pid": 12424,
+      "ppid": 12422,
+      "comm": "locale-check"
+    },
+    {
+      "seq": 37,
+      "ts_ms": 17881637,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile.d/80-systemd-osc-context.sh"
+    },
+    {
+      "seq": 38,
+      "ts_ms": 17881637,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile.d/Z99-cloud-locale-test.sh"
+    },
+    {
+      "seq": 39,
+      "ts_ms": 17881637,
+      "type": "exec",
+      "pid": 12425,
+      "ppid": 12422,
+      "comm": "bash",
+      "cmd": "locale"
+    },
+    {
+      "seq": 40,
+      "ts_ms": 17881637,
+      "type": "open",
+      "pid": 12426,
+      "ppid": 12422,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 41,
+      "ts_ms": 17881638,
+      "type": "exit",
+      "pid": 12425,
+      "ppid": 12422,
+      "comm": "locale"
+    },
+    {
+      "seq": 42,
+      "ts_ms": 17881639,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile.d/Z99-cloudinit-warnings.sh"
+    },
+    {
+      "seq": 43,
+      "ts_ms": 17881639,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 44,
+      "ts_ms": 17881639,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile.d/apps-bin-path.sh"
+    },
+    {
+      "seq": 45,
+      "ts_ms": 17881639,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile.d/bash_completion.sh"
+    },
+    {
+      "seq": 46,
+      "ts_ms": 17881639,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile.d/debuginfod.sh"
+    },
+    {
+      "seq": 47,
+      "ts_ms": 17881639,
+      "type": "exit",
+      "pid": 12426,
+      "ppid": 12422,
+      "comm": "bash"
+    },
+    {
+      "seq": 48,
+      "ts_ms": 17881640,
+      "type": "open",
+      "pid": 12428,
+      "ppid": 12427,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 49,
+      "ts_ms": 17881640,
+      "type": "exec",
+      "pid": 12428,
+      "ppid": 12427,
+      "comm": "bash",
+      "cmd": "find /etc/debuginfod -name *.urls -print0"
+    },
+    {
+      "seq": 50,
+      "ts_ms": 17881640,
+      "type": "open",
+      "pid": 12429,
+      "ppid": 12427,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 51,
+      "ts_ms": 17881640,
+      "type": "exec",
+      "pid": 12429,
+      "ppid": 12427,
+      "comm": "bash",
+      "cmd": "xargs -0 cat"
+    },
+    {
+      "seq": 52,
+      "ts_ms": 17881641,
+      "type": "open",
+      "pid": 12428,
+      "ppid": 12427,
+      "comm": "find",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 53,
+      "ts_ms": 17881641,
+      "type": "open",
+      "pid": 12428,
+      "ppid": 12427,
+      "comm": "find",
+      "path": "."
+    },
+    {
+      "seq": 54,
+      "ts_ms": 17881641,
+      "type": "open",
+      "pid": 12428,
+      "ppid": 12427,
+      "comm": "find",
+      "path": "/etc/debuginfod"
+    },
+    {
+      "seq": 55,
+      "ts_ms": 17881641,
+      "type": "exit",
+      "pid": 12428,
+      "ppid": 12427,
+      "comm": "find"
+    },
+    {
+      "seq": 56,
+      "ts_ms": 17881641,
+      "type": "exec",
+      "pid": 12430,
+      "ppid": 12427,
+      "comm": "bash",
+      "cmd": "tr \\n"
+    },
+    {
+      "seq": 57,
+      "ts_ms": 17881643,
+      "type": "open",
+      "pid": 12431,
+      "ppid": 12429,
+      "comm": "xargs",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 58,
+      "ts_ms": 17881643,
+      "type": "exec",
+      "pid": 12431,
+      "ppid": 12429,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 59,
+      "ts_ms": 17881643,
+      "type": "exec",
+      "pid": 12431,
+      "ppid": 12429,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 60,
+      "ts_ms": 17881643,
+      "type": "exec",
+      "pid": 12431,
+      "ppid": 12429,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 61,
+      "ts_ms": 17881643,
+      "type": "exec",
+      "pid": 12431,
+      "ppid": 12429,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 62,
+      "ts_ms": 17881645,
+      "type": "open",
+      "pid": 12431,
+      "ppid": 12429,
+      "comm": "cat",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 63,
+      "ts_ms": 17881646,
+      "type": "open",
+      "pid": 12431,
+      "ppid": 12429,
+      "comm": "cat",
+      "path": "/etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 64,
+      "ts_ms": 17881646,
+      "type": "exit",
+      "pid": 12431,
+      "ppid": 12429,
+      "comm": "cat"
+    },
+    {
+      "seq": 65,
+      "ts_ms": 17881647,
+      "type": "exit",
+      "pid": 12429,
+      "ppid": 12427,
+      "comm": "xargs"
+    },
+    {
+      "seq": 66,
+      "ts_ms": 17881647,
+      "type": "open",
+      "pid": 12430,
+      "ppid": 12427,
+      "comm": "tr",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 67,
+      "ts_ms": 17881649,
+      "type": "exit",
+      "pid": 12430,
+      "ppid": 12427,
+      "comm": "tr"
+    },
+    {
+      "seq": 68,
+      "ts_ms": 17881650,
+      "type": "exit",
+      "pid": 12427,
+      "ppid": 12422,
+      "comm": "bash"
+    },
+    {
+      "seq": 69,
+      "ts_ms": 17881651,
+      "type": "open",
+      "pid": 12433,
+      "ppid": 12432,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 70,
+      "ts_ms": 17881651,
+      "type": "exec",
+      "pid": 12433,
+      "ppid": 12432,
+      "comm": "bash",
+      "cmd": "find /etc/debuginfod -name *.certpath -print0"
+    },
+    {
+      "seq": 71,
+      "ts_ms": 17881651,
+      "type": "open",
+      "pid": 12434,
+      "ppid": 12432,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 72,
+      "ts_ms": 17881651,
+      "type": "exec",
+      "pid": 12434,
+      "ppid": 12432,
+      "comm": "bash",
+      "cmd": "xargs -0 cat"
+    },
+    {
+      "seq": 73,
+      "ts_ms": 17881652,
+      "type": "open",
+      "pid": 12433,
+      "ppid": 12432,
+      "comm": "find",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 74,
+      "ts_ms": 17881652,
+      "type": "open",
+      "pid": 12433,
+      "ppid": 12432,
+      "comm": "find",
+      "path": "."
+    },
+    {
+      "seq": 75,
+      "ts_ms": 17881652,
+      "type": "open",
+      "pid": 12433,
+      "ppid": 12432,
+      "comm": "find",
+      "path": "/etc/debuginfod"
+    },
+    {
+      "seq": 76,
+      "ts_ms": 17881652,
+      "type": "exit",
+      "pid": 12433,
+      "ppid": 12432,
+      "comm": "find"
+    },
+    {
+      "seq": 77,
+      "ts_ms": 17881652,
+      "type": "exec",
+      "pid": 12435,
+      "ppid": 12432,
+      "comm": "bash",
+      "cmd": "tr \\n :"
+    },
+    {
+      "seq": 78,
+      "ts_ms": 17881656,
+      "type": "open",
+      "pid": 12436,
+      "ppid": 12434,
+      "comm": "xargs",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 79,
+      "ts_ms": 17881656,
+      "type": "exec",
+      "pid": 12436,
+      "ppid": 12434,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 80,
+      "ts_ms": 17881656,
+      "type": "exec",
+      "pid": 12436,
+      "ppid": 12434,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 81,
+      "ts_ms": 17881657,
+      "type": "open",
+      "pid": 12435,
+      "ppid": 12432,
+      "comm": "tr",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 82,
+      "ts_ms": 17881657,
+      "type": "exec",
+      "pid": 12436,
+      "ppid": 12434,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 83,
+      "ts_ms": 17881657,
+      "type": "exec",
+      "pid": 12436,
+      "ppid": 12434,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 84,
+      "ts_ms": 17881659,
+      "type": "open",
+      "pid": 12436,
+      "ppid": 12434,
+      "comm": "cat",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 85,
+      "ts_ms": 17881660,
+      "type": "exit",
+      "pid": 12436,
+      "ppid": 12434,
+      "comm": "cat"
+    },
+    {
+      "seq": 86,
+      "ts_ms": 17881661,
+      "type": "exit",
+      "pid": 12434,
+      "ppid": 12432,
+      "comm": "xargs"
+    },
+    {
+      "seq": 87,
+      "ts_ms": 17881661,
+      "type": "exit",
+      "pid": 12435,
+      "ppid": 12432,
+      "comm": "tr"
+    },
+    {
+      "seq": 88,
+      "ts_ms": 17881662,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/etc/profile.d/gawk.sh"
+    },
+    {
+      "seq": 89,
+      "ts_ms": 17881662,
+      "type": "exit",
+      "pid": 12432,
+      "ppid": 12422,
+      "comm": "bash"
+    },
+    {
+      "seq": 90,
+      "ts_ms": 17881663,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/home/ubuntu/.bash_profile"
+    },
+    {
+      "seq": 91,
+      "ts_ms": 17881663,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/home/ubuntu/.bash_login"
+    },
+    {
+      "seq": 92,
+      "ts_ms": 17881663,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/home/ubuntu/.profile"
+    },
+    {
+      "seq": 93,
+      "ts_ms": 17881663,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "path": "/home/ubuntu/.bashrc"
+    },
+    {
+      "seq": 94,
+      "ts_ms": 17881663,
+      "type": "exec",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "bash",
+      "cmd": "whoami"
+    },
+    {
+      "seq": 95,
+      "ts_ms": 17881666,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "whoami",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 96,
+      "ts_ms": 17881666,
+      "type": "connect",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "whoami"
+    },
+    {
+      "seq": 97,
+      "ts_ms": 17881666,
+      "type": "connect",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "whoami"
+    },
+    {
+      "seq": 98,
+      "ts_ms": 17881666,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "whoami",
+      "path": "/etc/nsswitch.conf"
+    },
+    {
+      "seq": 99,
+      "ts_ms": 17881666,
+      "type": "open",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "whoami",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 100,
+      "ts_ms": 17881666,
+      "type": "exit",
+      "pid": 12422,
+      "ppid": 12421,
+      "comm": "whoami"
+    },
+    {
+      "seq": 101,
+      "ts_ms": 17881734,
+      "type": "exit",
+      "pid": 12421,
+      "ppid": 12409,
+      "comm": "timeout"
+    },
+    {
+      "seq": 102,
+      "ts_ms": 17881735,
+      "type": "exec",
+      "pid": 12438,
+      "ppid": 12437,
+      "comm": "bash",
+      "cmd": "date +%s%N"
+    },
+    {
+      "seq": 103,
+      "ts_ms": 17881738,
+      "type": "open",
+      "pid": 12438,
+      "ppid": 12437,
+      "comm": "date",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 104,
+      "ts_ms": 17881740,
+      "type": "exit",
+      "pid": 12438,
+      "ppid": 12437,
+      "comm": "date"
+    },
+    {
+      "seq": 105,
+      "ts_ms": 17881741,
+      "type": "exit",
+      "pid": 12437,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 106,
+      "ts_ms": 17881742,
+      "type": "open",
+      "pid": 12440,
+      "ppid": 12439,
+      "comm": "bash",
+      "path": "/tmp/tmp.lJNu9QYGXS"
+    },
+    {
+      "seq": 107,
+      "ts_ms": 17881742,
+      "type": "exec",
+      "pid": 12440,
+      "ppid": 12439,
+      "comm": "bash",
+      "cmd": "E"
+    },
+    {
+      "seq": 108,
+      "ts_ms": 17881743,
+      "type": "open",
+      "pid": 12440,
+      "ppid": 12439,
+      "comm": "wc",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 109,
+      "ts_ms": 17881743,
+      "type": "open",
+      "pid": 12441,
+      "ppid": 12439,
+      "comm": "tr",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 110,
+      "ts_ms": 17881744,
+      "type": "exit",
+      "pid": 12440,
+      "ppid": 12439,
+      "comm": "wc"
+    },
+    {
+      "seq": 111,
+      "ts_ms": 17881744,
+      "type": "exit",
+      "pid": 12441,
+      "ppid": 12439,
+      "comm": "tr"
+    },
+    {
+      "seq": 112,
+      "ts_ms": 17881745,
+      "type": "exit",
+      "pid": 12439,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 113,
+      "ts_ms": 17881745,
+      "type": "exit",
+      "pid": 12443,
+      "ppid": 12442,
+      "comm": "bash"
+    },
+    {
+      "seq": 114,
+      "ts_ms": 17881745,
+      "type": "exec",
+      "pid": 12444,
+      "ppid": 12442,
+      "comm": "bash",
+      "cmd": "base64 -w0"
+    },
+    {
+      "seq": 115,
+      "ts_ms": 17881747,
+      "type": "open",
+      "pid": 12444,
+      "ppid": 12442,
+      "comm": "base64",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 116,
+      "ts_ms": 17881748,
+      "type": "exit",
+      "pid": 12444,
+      "ppid": 12442,
+      "comm": "base64"
+    },
+    {
+      "seq": 117,
+      "ts_ms": 17881749,
+      "type": "exit",
+      "pid": 12442,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 118,
+      "ts_ms": 17881750,
+      "type": "exec",
+      "pid": 12447,
+      "ppid": 12445,
+      "comm": "bash",
+      "cmd": "E"
+    },
+    {
+      "seq": 119,
+      "ts_ms": 17881751,
+      "type": "open",
+      "pid": 12447,
+      "ppid": 12445,
+      "comm": "base64",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 120,
+      "ts_ms": 17881752,
+      "type": "open",
+      "pid": 12446,
+      "ppid": 12445,
+      "comm": "head",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 121,
+      "ts_ms": 17881752,
+      "type": "open",
+      "pid": 12446,
+      "ppid": 12445,
+      "comm": "head",
+      "path": "/tmp/tmp.lJNu9QYGXS"
+    },
+    {
+      "seq": 122,
+      "ts_ms": 17881752,
+      "type": "exit",
+      "pid": 12446,
+      "ppid": 12445,
+      "comm": "head"
+    },
+    {
+      "seq": 123,
+      "ts_ms": 17881753,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "path": "/home/ubuntu/cap2/a4_short/cmdlog"
+    },
+    {
+      "seq": 124,
+      "ts_ms": 17881753,
+      "type": "exit",
+      "pid": 12445,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 125,
+      "ts_ms": 17881753,
+      "type": "exit",
+      "pid": 12447,
+      "ppid": 12445,
+      "comm": "base64"
+    },
+    {
+      "seq": 126,
+      "ts_ms": 17881754,
+      "type": "exec",
+      "pid": 12448,
+      "ppid": 12409,
+      "comm": "bash",
+      "cmd": "rm -f /tmp/tmp.lJNu9QYGXS"
+    },
+    {
+      "seq": 127,
+      "ts_ms": 17881755,
+      "type": "exit",
+      "pid": 12448,
+      "ppid": 12409,
+      "comm": "rm"
+    },
+    {
+      "seq": 128,
+      "ts_ms": 17884278,
+      "type": "exec",
+      "pid": 12450,
+      "ppid": 12449,
+      "comm": "bash",
+      "cmd": "date +%s%N"
+    },
+    {
+      "seq": 129,
+      "ts_ms": 17884280,
+      "type": "open",
+      "pid": 12450,
+      "ppid": 12449,
+      "comm": "date",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 130,
+      "ts_ms": 17884282,
+      "type": "exit",
+      "pid": 12449,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 131,
+      "ts_ms": 17884282,
+      "type": "exit",
+      "pid": 12450,
+      "ppid": 12449,
+      "comm": "date"
+    },
+    {
+      "seq": 132,
+      "ts_ms": 17884283,
+      "type": "exec",
+      "pid": 12451,
+      "ppid": 12409,
+      "comm": "bash",
+      "cmd": "mktemp"
+    },
+    {
+      "seq": 133,
+      "ts_ms": 17884284,
+      "type": "open",
+      "pid": 12451,
+      "ppid": 12409,
+      "comm": "mktemp",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 134,
+      "ts_ms": 17884285,
+      "type": "open",
+      "pid": 12451,
+      "ppid": 12409,
+      "comm": "mktemp",
+      "path": "/tmp/tmp.QNHdo9CQ0g"
+    },
+    {
+      "seq": 135,
+      "ts_ms": 17884285,
+      "type": "exit",
+      "pid": 12451,
+      "ppid": 12409,
+      "comm": "mktemp"
+    },
+    {
+      "seq": 136,
+      "ts_ms": 17884285,
+      "type": "open",
+      "pid": 12452,
+      "ppid": 12409,
+      "comm": "bash",
+      "path": "/tmp/tmp.QNHdo9CQ0g"
+    },
+    {
+      "seq": 137,
+      "ts_ms": 17884285,
+      "type": "open",
+      "pid": 12452,
+      "ppid": 12409,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 138,
+      "ts_ms": 17884285,
+      "type": "exec",
+      "pid": 12452,
+      "ppid": 12409,
+      "comm": "bash",
+      "cmd": "timeout 15 bash -lc id"
+    },
+    {
+      "seq": 139,
+      "ts_ms": 17884287,
+      "type": "open",
+      "pid": 12452,
+      "ppid": 12409,
+      "comm": "timeout",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 140,
+      "ts_ms": 17884287,
+      "type": "exec",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "timeout",
+      "cmd": "bash -lc id"
+    },
+    {
+      "seq": 141,
+      "ts_ms": 17884288,
+      "type": "exec",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "timeout",
+      "cmd": "bash -lc id"
+    },
+    {
+      "seq": 142,
+      "ts_ms": 17884288,
+      "type": "exec",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "timeout",
+      "cmd": "bash -lc id"
+    },
+    {
+      "seq": 143,
+      "ts_ms": 17884288,
+      "type": "exec",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "timeout",
+      "cmd": "bash -lc id"
+    },
+    {
+      "seq": 144,
+      "ts_ms": 17884288,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/dev/tty"
+    },
+    {
+      "seq": 145,
+      "ts_ms": 17884289,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile"
+    },
+    {
+      "seq": 146,
+      "ts_ms": 17884289,
+      "type": "exec",
+      "pid": 12454,
+      "ppid": 12453,
+      "comm": "bash",
+      "cmd": "run-parts --list --regex ^[a-zA-Z0-9_][a-zA-Z0-9._-]*\\.sh$ /etc/profile.d"
+    },
+    {
+      "seq": 147,
+      "ts_ms": 17884290,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile.d/01-locale-fix.sh"
+    },
+    {
+      "seq": 148,
+      "ts_ms": 17884290,
+      "type": "open",
+      "pid": 12454,
+      "ppid": 12453,
+      "comm": "run-parts",
+      "path": "/etc/profile.d"
+    },
+    {
+      "seq": 149,
+      "ts_ms": 17884290,
+      "type": "exit",
+      "pid": 12454,
+      "ppid": 12453,
+      "comm": "run-parts"
+    },
+    {
+      "seq": 150,
+      "ts_ms": 17884290,
+      "type": "exec",
+      "pid": 12455,
+      "ppid": 12453,
+      "comm": "bash",
+      "cmd": "/usr/bin/locale-check C.UTF-8"
+    },
+    {
+      "seq": 151,
+      "ts_ms": 17884291,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile.d/70-systemd-shell-extra.sh"
+    },
+    {
+      "seq": 152,
+      "ts_ms": 17884291,
+      "type": "exit",
+      "pid": 12455,
+      "ppid": 12453,
+      "comm": "locale-check"
+    },
+    {
+      "seq": 153,
+      "ts_ms": 17884292,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile.d/80-systemd-osc-context.sh"
+    },
+    {
+      "seq": 154,
+      "ts_ms": 17884292,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile.d/Z99-cloud-locale-test.sh"
+    },
+    {
+      "seq": 155,
+      "ts_ms": 17884292,
+      "type": "exec",
+      "pid": 12456,
+      "ppid": 12453,
+      "comm": "bash",
+      "cmd": "locale"
+    },
+    {
+      "seq": 156,
+      "ts_ms": 17884292,
+      "type": "open",
+      "pid": 12457,
+      "ppid": 12453,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 157,
+      "ts_ms": 17884293,
+      "type": "exit",
+      "pid": 12456,
+      "ppid": 12453,
+      "comm": "locale"
+    },
+    {
+      "seq": 158,
+      "ts_ms": 17884293,
+      "type": "exit",
+      "pid": 12457,
+      "ppid": 12453,
+      "comm": "bash"
+    },
+    {
+      "seq": 159,
+      "ts_ms": 17884294,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile.d/Z99-cloudinit-warnings.sh"
+    },
+    {
+      "seq": 160,
+      "ts_ms": 17884294,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 161,
+      "ts_ms": 17884294,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile.d/apps-bin-path.sh"
+    },
+    {
+      "seq": 162,
+      "ts_ms": 17884294,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile.d/bash_completion.sh"
+    },
+    {
+      "seq": 163,
+      "ts_ms": 17884294,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile.d/debuginfod.sh"
+    },
+    {
+      "seq": 164,
+      "ts_ms": 17884295,
+      "type": "open",
+      "pid": 12459,
+      "ppid": 12458,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 165,
+      "ts_ms": 17884295,
+      "type": "exec",
+      "pid": 12459,
+      "ppid": 12458,
+      "comm": "bash",
+      "cmd": "find /etc/debuginfod -name *.urls -print0"
+    },
+    {
+      "seq": 166,
+      "ts_ms": 17884295,
+      "type": "open",
+      "pid": 12459,
+      "ppid": 12458,
+      "comm": "find",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 167,
+      "ts_ms": 17884295,
+      "type": "open",
+      "pid": 12459,
+      "ppid": 12458,
+      "comm": "find",
+      "path": "."
+    },
+    {
+      "seq": 168,
+      "ts_ms": 17884295,
+      "type": "open",
+      "pid": 12459,
+      "ppid": 12458,
+      "comm": "find",
+      "path": "/etc/debuginfod"
+    },
+    {
+      "seq": 169,
+      "ts_ms": 17884295,
+      "type": "open",
+      "pid": 12460,
+      "ppid": 12458,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 170,
+      "ts_ms": 17884295,
+      "type": "exec",
+      "pid": 12460,
+      "ppid": 12458,
+      "comm": "bash",
+      "cmd": "xargs -0 cat"
+    },
+    {
+      "seq": 171,
+      "ts_ms": 17884296,
+      "type": "exit",
+      "pid": 12459,
+      "ppid": 12458,
+      "comm": "find"
+    },
+    {
+      "seq": 172,
+      "ts_ms": 17884296,
+      "type": "exec",
+      "pid": 12461,
+      "ppid": 12458,
+      "comm": "bash",
+      "cmd": "tr \\n"
+    },
+    {
+      "seq": 173,
+      "ts_ms": 17884296,
+      "type": "open",
+      "pid": 12462,
+      "ppid": 12460,
+      "comm": "xargs",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 174,
+      "ts_ms": 17884297,
+      "type": "open",
+      "pid": 12461,
+      "ppid": 12458,
+      "comm": "tr",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 175,
+      "ts_ms": 17884297,
+      "type": "exec",
+      "pid": 12462,
+      "ppid": 12460,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 176,
+      "ts_ms": 17884297,
+      "type": "exec",
+      "pid": 12462,
+      "ppid": 12460,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 177,
+      "ts_ms": 17884297,
+      "type": "exec",
+      "pid": 12462,
+      "ppid": 12460,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 178,
+      "ts_ms": 17884297,
+      "type": "exec",
+      "pid": 12462,
+      "ppid": 12460,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 179,
+      "ts_ms": 17884298,
+      "type": "open",
+      "pid": 12462,
+      "ppid": 12460,
+      "comm": "cat",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 180,
+      "ts_ms": 17884299,
+      "type": "exit",
+      "pid": 12460,
+      "ppid": 12458,
+      "comm": "xargs"
+    },
+    {
+      "seq": 181,
+      "ts_ms": 17884299,
+      "type": "exit",
+      "pid": 12461,
+      "ppid": 12458,
+      "comm": "tr"
+    },
+    {
+      "seq": 182,
+      "ts_ms": 17884299,
+      "type": "open",
+      "pid": 12462,
+      "ppid": 12460,
+      "comm": "cat",
+      "path": "/etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 183,
+      "ts_ms": 17884299,
+      "type": "exit",
+      "pid": 12462,
+      "ppid": 12460,
+      "comm": "cat"
+    },
+    {
+      "seq": 184,
+      "ts_ms": 17884300,
+      "type": "exit",
+      "pid": 12458,
+      "ppid": 12453,
+      "comm": "bash"
+    },
+    {
+      "seq": 185,
+      "ts_ms": 17884301,
+      "type": "open",
+      "pid": 12464,
+      "ppid": 12463,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 186,
+      "ts_ms": 17884301,
+      "type": "exec",
+      "pid": 12464,
+      "ppid": 12463,
+      "comm": "bash",
+      "cmd": "find /etc/debuginfod -name *.certpath -print0"
+    },
+    {
+      "seq": 187,
+      "ts_ms": 17884301,
+      "type": "open",
+      "pid": 12465,
+      "ppid": 12463,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 188,
+      "ts_ms": 17884301,
+      "type": "exec",
+      "pid": 12465,
+      "ppid": 12463,
+      "comm": "bash",
+      "cmd": "xargs -0 cat"
+    },
+    {
+      "seq": 189,
+      "ts_ms": 17884302,
+      "type": "exec",
+      "pid": 12466,
+      "ppid": 12463,
+      "comm": "bash",
+      "cmd": "tr \\n :"
+    },
+    {
+      "seq": 190,
+      "ts_ms": 17884303,
+      "type": "open",
+      "pid": 12464,
+      "ppid": 12463,
+      "comm": "find",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 191,
+      "ts_ms": 17884303,
+      "type": "open",
+      "pid": 12464,
+      "ppid": 12463,
+      "comm": "find",
+      "path": "."
+    },
+    {
+      "seq": 192,
+      "ts_ms": 17884303,
+      "type": "open",
+      "pid": 12464,
+      "ppid": 12463,
+      "comm": "find",
+      "path": "/etc/debuginfod"
+    },
+    {
+      "seq": 193,
+      "ts_ms": 17884303,
+      "type": "exit",
+      "pid": 12464,
+      "ppid": 12463,
+      "comm": "find"
+    },
+    {
+      "seq": 194,
+      "ts_ms": 17884304,
+      "type": "open",
+      "pid": 12467,
+      "ppid": 12465,
+      "comm": "xargs",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 195,
+      "ts_ms": 17884304,
+      "type": "exec",
+      "pid": 12467,
+      "ppid": 12465,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 196,
+      "ts_ms": 17884304,
+      "type": "exec",
+      "pid": 12467,
+      "ppid": 12465,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 197,
+      "ts_ms": 17884304,
+      "type": "exec",
+      "pid": 12467,
+      "ppid": 12465,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 198,
+      "ts_ms": 17884304,
+      "type": "exec",
+      "pid": 12467,
+      "ppid": 12465,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 199,
+      "ts_ms": 17884305,
+      "type": "open",
+      "pid": 12466,
+      "ppid": 12463,
+      "comm": "tr",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 200,
+      "ts_ms": 17884305,
+      "type": "open",
+      "pid": 12467,
+      "ppid": 12465,
+      "comm": "cat",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 201,
+      "ts_ms": 17884306,
+      "type": "exit",
+      "pid": 12463,
+      "ppid": 12453,
+      "comm": "bash"
+    },
+    {
+      "seq": 202,
+      "ts_ms": 17884306,
+      "type": "exit",
+      "pid": 12465,
+      "ppid": 12463,
+      "comm": "xargs"
+    },
+    {
+      "seq": 203,
+      "ts_ms": 17884306,
+      "type": "exit",
+      "pid": 12466,
+      "ppid": 12463,
+      "comm": "tr"
+    },
+    {
+      "seq": 204,
+      "ts_ms": 17884306,
+      "type": "exit",
+      "pid": 12467,
+      "ppid": 12465,
+      "comm": "cat"
+    },
+    {
+      "seq": 205,
+      "ts_ms": 17884307,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/etc/profile.d/gawk.sh"
+    },
+    {
+      "seq": 206,
+      "ts_ms": 17884307,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/home/ubuntu/.bash_profile"
+    },
+    {
+      "seq": 207,
+      "ts_ms": 17884307,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/home/ubuntu/.bash_login"
+    },
+    {
+      "seq": 208,
+      "ts_ms": 17884307,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/home/ubuntu/.profile"
+    },
+    {
+      "seq": 209,
+      "ts_ms": 17884307,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "path": "/home/ubuntu/.bashrc"
+    },
+    {
+      "seq": 210,
+      "ts_ms": 17884307,
+      "type": "exec",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "bash",
+      "cmd": "id"
+    },
+    {
+      "seq": 211,
+      "ts_ms": 17884309,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 212,
+      "ts_ms": 17884309,
+      "type": "connect",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id"
+    },
+    {
+      "seq": 213,
+      "ts_ms": 17884309,
+      "type": "connect",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id"
+    },
+    {
+      "seq": 214,
+      "ts_ms": 17884309,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id",
+      "path": "/etc/nsswitch.conf"
+    },
+    {
+      "seq": 215,
+      "ts_ms": 17884309,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id",
+      "path": "/etc/passwd"
+    },
+    {
+      "seq": 216,
+      "ts_ms": 17884310,
+      "type": "connect",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id"
+    },
+    {
+      "seq": 217,
+      "ts_ms": 17884310,
+      "type": "connect",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id"
+    },
+    {
+      "seq": 218,
+      "ts_ms": 17884310,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 219,
+      "ts_ms": 17884310,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 220,
+      "ts_ms": 17884310,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 221,
+      "ts_ms": 17884310,
+      "type": "open",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id",
+      "path": "/etc/group"
+    },
+    {
+      "seq": 222,
+      "ts_ms": 17884310,
+      "type": "exit",
+      "pid": 12453,
+      "ppid": 12452,
+      "comm": "id"
+    },
+    {
+      "seq": 223,
+      "ts_ms": 17884392,
+      "type": "exit",
+      "pid": 12452,
+      "ppid": 12409,
+      "comm": "timeout"
+    },
+    {
+      "seq": 224,
+      "ts_ms": 17884394,
+      "type": "exec",
+      "pid": 12469,
+      "ppid": 12468,
+      "comm": "bash",
+      "cmd": "date +%s%N"
+    },
+    {
+      "seq": 225,
+      "ts_ms": 17884395,
+      "type": "open",
+      "pid": 12469,
+      "ppid": 12468,
+      "comm": "date",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 226,
+      "ts_ms": 17884397,
+      "type": "exit",
+      "pid": 12468,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 227,
+      "ts_ms": 17884397,
+      "type": "exit",
+      "pid": 12469,
+      "ppid": 12468,
+      "comm": "date"
+    },
+    {
+      "seq": 228,
+      "ts_ms": 17884398,
+      "type": "open",
+      "pid": 12471,
+      "ppid": 12470,
+      "comm": "bash",
+      "path": "/tmp/tmp.QNHdo9CQ0g"
+    },
+    {
+      "seq": 229,
+      "ts_ms": 17884398,
+      "type": "exec",
+      "pid": 12471,
+      "ppid": 12470,
+      "comm": "bash",
+      "cmd": "wc -c"
+    },
+    {
+      "seq": 230,
+      "ts_ms": 17884398,
+      "type": "exec",
+      "pid": 12472,
+      "ppid": 12470,
+      "comm": "bash",
+      "cmd": "tr -d"
+    },
+    {
+      "seq": 231,
+      "ts_ms": 17884399,
+      "type": "open",
+      "pid": 12471,
+      "ppid": 12470,
+      "comm": "wc",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 232,
+      "ts_ms": 17884400,
+      "type": "exit",
+      "pid": 12471,
+      "ppid": 12470,
+      "comm": "wc"
+    },
+    {
+      "seq": 233,
+      "ts_ms": 17884400,
+      "type": "open",
+      "pid": 12472,
+      "ppid": 12470,
+      "comm": "tr",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 234,
+      "ts_ms": 17884400,
+      "type": "exit",
+      "pid": 12472,
+      "ppid": 12470,
+      "comm": "tr"
+    },
+    {
+      "seq": 235,
+      "ts_ms": 17884401,
+      "type": "exit",
+      "pid": 12470,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 236,
+      "ts_ms": 17884401,
+      "type": "exit",
+      "pid": 12474,
+      "ppid": 12473,
+      "comm": "bash"
+    },
+    {
+      "seq": 237,
+      "ts_ms": 17884401,
+      "type": "exec",
+      "pid": 12475,
+      "ppid": 12473,
+      "comm": "bash",
+      "cmd": "base64 -w0"
+    },
+    {
+      "seq": 238,
+      "ts_ms": 17884402,
+      "type": "open",
+      "pid": 12475,
+      "ppid": 12473,
+      "comm": "base64",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 239,
+      "ts_ms": 17884403,
+      "type": "exit",
+      "pid": 12473,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 240,
+      "ts_ms": 17884403,
+      "type": "exit",
+      "pid": 12475,
+      "ppid": 12473,
+      "comm": "base64"
+    },
+    {
+      "seq": 241,
+      "ts_ms": 17884404,
+      "type": "exec",
+      "pid": 12477,
+      "ppid": 12476,
+      "comm": "bash",
+      "cmd": "head -c 400 /tmp/tmp.QNHdo9CQ0g"
+    },
+    {
+      "seq": 242,
+      "ts_ms": 17884404,
+      "type": "exec",
+      "pid": 12478,
+      "ppid": 12476,
+      "comm": "bash",
+      "cmd": "base64 -w0"
+    },
+    {
+      "seq": 243,
+      "ts_ms": 17884405,
+      "type": "open",
+      "pid": 12477,
+      "ppid": 12476,
+      "comm": "head",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 244,
+      "ts_ms": 17884405,
+      "type": "open",
+      "pid": 12477,
+      "ppid": 12476,
+      "comm": "head",
+      "path": "/tmp/tmp.QNHdo9CQ0g"
+    },
+    {
+      "seq": 245,
+      "ts_ms": 17884405,
+      "type": "open",
+      "pid": 12478,
+      "ppid": 12476,
+      "comm": "base64",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 246,
+      "ts_ms": 17884406,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "path": "/home/ubuntu/cap2/a4_short/cmdlog"
+    },
+    {
+      "seq": 247,
+      "ts_ms": 17884406,
+      "type": "exit",
+      "pid": 12476,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 248,
+      "ts_ms": 17884406,
+      "type": "exit",
+      "pid": 12477,
+      "ppid": 12476,
+      "comm": "head"
+    },
+    {
+      "seq": 249,
+      "ts_ms": 17884406,
+      "type": "exit",
+      "pid": 12478,
+      "ppid": 12476,
+      "comm": "base64"
+    },
+    {
+      "seq": 250,
+      "ts_ms": 17884406,
+      "type": "exec",
+      "pid": 12479,
+      "ppid": 12409,
+      "comm": "bash",
+      "cmd": "rm -f /tmp/tmp.QNHdo9CQ0g"
+    },
+    {
+      "seq": 251,
+      "ts_ms": 17884407,
+      "type": "exit",
+      "pid": 12479,
+      "ppid": 12409,
+      "comm": "rm"
+    },
+    {
+      "seq": 252,
+      "ts_ms": 17886150,
+      "type": "exec",
+      "pid": 12481,
+      "ppid": 12480,
+      "comm": "bash",
+      "cmd": "date +%s%N"
+    },
+    {
+      "seq": 253,
+      "ts_ms": 17886152,
+      "type": "open",
+      "pid": 12481,
+      "ppid": 12480,
+      "comm": "date",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 254,
+      "ts_ms": 17886154,
+      "type": "exit",
+      "pid": 12480,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 255,
+      "ts_ms": 17886154,
+      "type": "exit",
+      "pid": 12481,
+      "ppid": 12480,
+      "comm": "date"
+    },
+    {
+      "seq": 256,
+      "ts_ms": 17886155,
+      "type": "exec",
+      "pid": 12482,
+      "ppid": 12409,
+      "comm": "bash",
+      "cmd": "mktemp"
+    },
+    {
+      "seq": 257,
+      "ts_ms": 17886156,
+      "type": "open",
+      "pid": 12482,
+      "ppid": 12409,
+      "comm": "mktemp",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 258,
+      "ts_ms": 17886157,
+      "type": "open",
+      "pid": 12482,
+      "ppid": 12409,
+      "comm": "mktemp",
+      "path": "/tmp/tmp.umvEuA2yrh"
+    },
+    {
+      "seq": 259,
+      "ts_ms": 17886157,
+      "type": "exit",
+      "pid": 12482,
+      "ppid": 12409,
+      "comm": "mktemp"
+    },
+    {
+      "seq": 260,
+      "ts_ms": 17886157,
+      "type": "open",
+      "pid": 12483,
+      "ppid": 12409,
+      "comm": "bash",
+      "path": "/tmp/tmp.umvEuA2yrh"
+    },
+    {
+      "seq": 261,
+      "ts_ms": 17886157,
+      "type": "open",
+      "pid": 12483,
+      "ppid": 12409,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 262,
+      "ts_ms": 17886157,
+      "type": "exec",
+      "pid": 12483,
+      "ppid": 12409,
+      "comm": "bash",
+      "cmd": "timeout 15 bash -lc uname -a"
+    },
+    {
+      "seq": 263,
+      "ts_ms": 17886159,
+      "type": "open",
+      "pid": 12483,
+      "ppid": 12409,
+      "comm": "timeout",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 264,
+      "ts_ms": 17886159,
+      "type": "exec",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "timeout",
+      "cmd": "bash -lc uname -a"
+    },
+    {
+      "seq": 265,
+      "ts_ms": 17886160,
+      "type": "exec",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "timeout",
+      "cmd": "bash -lc uname -a"
+    },
+    {
+      "seq": 266,
+      "ts_ms": 17886160,
+      "type": "exec",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "timeout",
+      "cmd": "bash -lc uname -a"
+    },
+    {
+      "seq": 267,
+      "ts_ms": 17886160,
+      "type": "exec",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "timeout",
+      "cmd": "bash -lc uname -a"
+    },
+    {
+      "seq": 268,
+      "ts_ms": 17886160,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/dev/tty"
+    },
+    {
+      "seq": 269,
+      "ts_ms": 17886161,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile"
+    },
+    {
+      "seq": 270,
+      "ts_ms": 17886162,
+      "type": "exec",
+      "pid": 12485,
+      "ppid": 12484,
+      "comm": "bash",
+      "cmd": "run-parts --list --regex ^[a-zA-Z0-9_][a-zA-Z0-9._-]*\\.sh$ /etc/profile.d"
+    },
+    {
+      "seq": 271,
+      "ts_ms": 17886163,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile.d/01-locale-fix.sh"
+    },
+    {
+      "seq": 272,
+      "ts_ms": 17886163,
+      "type": "open",
+      "pid": 12485,
+      "ppid": 12484,
+      "comm": "run-parts",
+      "path": "/etc/profile.d"
+    },
+    {
+      "seq": 273,
+      "ts_ms": 17886163,
+      "type": "exit",
+      "pid": 12485,
+      "ppid": 12484,
+      "comm": "run-parts"
+    },
+    {
+      "seq": 274,
+      "ts_ms": 17886163,
+      "type": "exec",
+      "pid": 12486,
+      "ppid": 12484,
+      "comm": "bash",
+      "cmd": "/usr/bin/locale-check C.UTF-8"
+    },
+    {
+      "seq": 275,
+      "ts_ms": 17886164,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile.d/70-systemd-shell-extra.sh"
+    },
+    {
+      "seq": 276,
+      "ts_ms": 17886164,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile.d/80-systemd-osc-context.sh"
+    },
+    {
+      "seq": 277,
+      "ts_ms": 17886164,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile.d/Z99-cloud-locale-test.sh"
+    },
+    {
+      "seq": 278,
+      "ts_ms": 17886164,
+      "type": "exit",
+      "pid": 12486,
+      "ppid": 12484,
+      "comm": "locale-check"
+    },
+    {
+      "seq": 279,
+      "ts_ms": 17886165,
+      "type": "exec",
+      "pid": 12487,
+      "ppid": 12484,
+      "comm": "bash",
+      "cmd": "locale"
+    },
+    {
+      "seq": 280,
+      "ts_ms": 17886165,
+      "type": "exit",
+      "pid": 12487,
+      "ppid": 12484,
+      "comm": "locale"
+    },
+    {
+      "seq": 281,
+      "ts_ms": 17886165,
+      "type": "open",
+      "pid": 12488,
+      "ppid": 12484,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 282,
+      "ts_ms": 17886166,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile.d/Z99-cloudinit-warnings.sh"
+    },
+    {
+      "seq": 283,
+      "ts_ms": 17886166,
+      "type": "exit",
+      "pid": 12488,
+      "ppid": 12484,
+      "comm": "bash"
+    },
+    {
+      "seq": 284,
+      "ts_ms": 17886167,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 285,
+      "ts_ms": 17886167,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile.d/apps-bin-path.sh"
+    },
+    {
+      "seq": 286,
+      "ts_ms": 17886167,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile.d/bash_completion.sh"
+    },
+    {
+      "seq": 287,
+      "ts_ms": 17886167,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile.d/debuginfod.sh"
+    },
+    {
+      "seq": 288,
+      "ts_ms": 17886168,
+      "type": "open",
+      "pid": 12490,
+      "ppid": 12489,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 289,
+      "ts_ms": 17886168,
+      "type": "exec",
+      "pid": 12490,
+      "ppid": 12489,
+      "comm": "bash",
+      "cmd": "find /etc/debuginfod -name *.urls -print0"
+    },
+    {
+      "seq": 290,
+      "ts_ms": 17886168,
+      "type": "open",
+      "pid": 12491,
+      "ppid": 12489,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 291,
+      "ts_ms": 17886168,
+      "type": "exec",
+      "pid": 12491,
+      "ppid": 12489,
+      "comm": "bash",
+      "cmd": "xargs -0 cat"
+    },
+    {
+      "seq": 292,
+      "ts_ms": 17886169,
+      "type": "open",
+      "pid": 12490,
+      "ppid": 12489,
+      "comm": "find",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 293,
+      "ts_ms": 17886169,
+      "type": "open",
+      "pid": 12490,
+      "ppid": 12489,
+      "comm": "find",
+      "path": "."
+    },
+    {
+      "seq": 294,
+      "ts_ms": 17886169,
+      "type": "open",
+      "pid": 12490,
+      "ppid": 12489,
+      "comm": "find",
+      "path": "/etc/debuginfod"
+    },
+    {
+      "seq": 295,
+      "ts_ms": 17886169,
+      "type": "exit",
+      "pid": 12490,
+      "ppid": 12489,
+      "comm": "find"
+    },
+    {
+      "seq": 296,
+      "ts_ms": 17886169,
+      "type": "exec",
+      "pid": 12492,
+      "ppid": 12489,
+      "comm": "bash",
+      "cmd": "tr \\n"
+    },
+    {
+      "seq": 297,
+      "ts_ms": 17886169,
+      "type": "open",
+      "pid": 12493,
+      "ppid": 12491,
+      "comm": "xargs",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 298,
+      "ts_ms": 17886169,
+      "type": "exec",
+      "pid": 12493,
+      "ppid": 12491,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 299,
+      "ts_ms": 17886169,
+      "type": "exec",
+      "pid": 12493,
+      "ppid": 12491,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 300,
+      "ts_ms": 17886169,
+      "type": "exec",
+      "pid": 12493,
+      "ppid": 12491,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 301,
+      "ts_ms": 17886169,
+      "type": "exec",
+      "pid": 12493,
+      "ppid": 12491,
+      "comm": "xargs",
+      "cmd": "cat /etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 302,
+      "ts_ms": 17886171,
+      "type": "open",
+      "pid": 12492,
+      "ppid": 12489,
+      "comm": "tr",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 303,
+      "ts_ms": 17886171,
+      "type": "open",
+      "pid": 12493,
+      "ppid": 12491,
+      "comm": "cat",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 304,
+      "ts_ms": 17886172,
+      "type": "exit",
+      "pid": 12491,
+      "ppid": 12489,
+      "comm": "xargs"
+    },
+    {
+      "seq": 305,
+      "ts_ms": 17886172,
+      "type": "exit",
+      "pid": 12492,
+      "ppid": 12489,
+      "comm": "tr"
+    },
+    {
+      "seq": 306,
+      "ts_ms": 17886172,
+      "type": "open",
+      "pid": 12493,
+      "ppid": 12491,
+      "comm": "cat",
+      "path": "/etc/debuginfod/elfutils.urls"
+    },
+    {
+      "seq": 307,
+      "ts_ms": 17886172,
+      "type": "exit",
+      "pid": 12493,
+      "ppid": 12491,
+      "comm": "cat"
+    },
+    {
+      "seq": 308,
+      "ts_ms": 17886173,
+      "type": "exit",
+      "pid": 12489,
+      "ppid": 12484,
+      "comm": "bash"
+    },
+    {
+      "seq": 309,
+      "ts_ms": 17886173,
+      "type": "open",
+      "pid": 12495,
+      "ppid": 12494,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 310,
+      "ts_ms": 17886173,
+      "type": "exec",
+      "pid": 12495,
+      "ppid": 12494,
+      "comm": "bash",
+      "cmd": "find /etc/debuginfod -name *.certpath -print0"
+    },
+    {
+      "seq": 311,
+      "ts_ms": 17886174,
+      "type": "open",
+      "pid": 12495,
+      "ppid": 12494,
+      "comm": "find",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 312,
+      "ts_ms": 17886174,
+      "type": "open",
+      "pid": 12495,
+      "ppid": 12494,
+      "comm": "find",
+      "path": "."
+    },
+    {
+      "seq": 313,
+      "ts_ms": 17886174,
+      "type": "open",
+      "pid": 12495,
+      "ppid": 12494,
+      "comm": "find",
+      "path": "/etc/debuginfod"
+    },
+    {
+      "seq": 314,
+      "ts_ms": 17886174,
+      "type": "exit",
+      "pid": 12495,
+      "ppid": 12494,
+      "comm": "find"
+    },
+    {
+      "seq": 315,
+      "ts_ms": 17886174,
+      "type": "open",
+      "pid": 12496,
+      "ppid": 12494,
+      "comm": "bash",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 316,
+      "ts_ms": 17886174,
+      "type": "exec",
+      "pid": 12496,
+      "ppid": 12494,
+      "comm": "bash",
+      "cmd": "xargs -0 cat"
+    },
+    {
+      "seq": 317,
+      "ts_ms": 17886174,
+      "type": "open",
+      "pid": 12498,
+      "ppid": 12496,
+      "comm": "xargs",
+      "path": "/dev/null"
+    },
+    {
+      "seq": 318,
+      "ts_ms": 17886175,
+      "type": "exec",
+      "pid": 12497,
+      "ppid": 12494,
+      "comm": "bash",
+      "cmd": "tr \\n :"
+    },
+    {
+      "seq": 319,
+      "ts_ms": 17886175,
+      "type": "exec",
+      "pid": 12498,
+      "ppid": 12496,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 320,
+      "ts_ms": 17886175,
+      "type": "exec",
+      "pid": 12498,
+      "ppid": 12496,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 321,
+      "ts_ms": 17886175,
+      "type": "exec",
+      "pid": 12498,
+      "ppid": 12496,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 322,
+      "ts_ms": 17886175,
+      "type": "exec",
+      "pid": 12498,
+      "ppid": 12496,
+      "comm": "xargs",
+      "cmd": "cat"
+    },
+    {
+      "seq": 323,
+      "ts_ms": 17886176,
+      "type": "open",
+      "pid": 12497,
+      "ppid": 12494,
+      "comm": "tr",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 324,
+      "ts_ms": 17886176,
+      "type": "open",
+      "pid": 12498,
+      "ppid": 12496,
+      "comm": "cat",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 325,
+      "ts_ms": 17886176,
+      "type": "exit",
+      "pid": 12498,
+      "ppid": 12496,
+      "comm": "cat"
+    },
+    {
+      "seq": 326,
+      "ts_ms": 17886177,
+      "type": "exit",
+      "pid": 12496,
+      "ppid": 12494,
+      "comm": "xargs"
+    },
+    {
+      "seq": 327,
+      "ts_ms": 17886177,
+      "type": "exit",
+      "pid": 12497,
+      "ppid": 12494,
+      "comm": "tr"
+    },
+    {
+      "seq": 328,
+      "ts_ms": 17886178,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/etc/profile.d/gawk.sh"
+    },
+    {
+      "seq": 329,
+      "ts_ms": 17886178,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/home/ubuntu/.bash_profile"
+    },
+    {
+      "seq": 330,
+      "ts_ms": 17886178,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/home/ubuntu/.bash_login"
+    },
+    {
+      "seq": 331,
+      "ts_ms": 17886178,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/home/ubuntu/.profile"
+    },
+    {
+      "seq": 332,
+      "ts_ms": 17886178,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "path": "/home/ubuntu/.bashrc"
+    },
+    {
+      "seq": 333,
+      "ts_ms": 17886178,
+      "type": "exec",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "bash",
+      "cmd": "uname -a"
+    },
+    {
+      "seq": 334,
+      "ts_ms": 17886178,
+      "type": "exit",
+      "pid": 12494,
+      "ppid": 12484,
+      "comm": "bash"
+    },
+    {
+      "seq": 335,
+      "ts_ms": 17886181,
+      "type": "open",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "uname",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 336,
+      "ts_ms": 17886182,
+      "type": "exit",
+      "pid": 12484,
+      "ppid": 12483,
+      "comm": "uname"
+    },
+    {
+      "seq": 337,
+      "ts_ms": 17886264,
+      "type": "exit",
+      "pid": 12483,
+      "ppid": 12409,
+      "comm": "timeout"
+    },
+    {
+      "seq": 338,
+      "ts_ms": 17886266,
+      "type": "exec",
+      "pid": 12500,
+      "ppid": 12499,
+      "comm": "bash",
+      "cmd": "date +%s%N"
+    },
+    {
+      "seq": 339,
+      "ts_ms": 17886268,
+      "type": "open",
+      "pid": 12500,
+      "ppid": 12499,
+      "comm": "date",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 340,
+      "ts_ms": 17886270,
+      "type": "exit",
+      "pid": 12500,
+      "ppid": 12499,
+      "comm": "date"
+    },
+    {
+      "seq": 341,
+      "ts_ms": 17886271,
+      "type": "exit",
+      "pid": 12499,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 342,
+      "ts_ms": 17886272,
+      "type": "open",
+      "pid": 12502,
+      "ppid": 12501,
+      "comm": "bash",
+      "path": "/tmp/tmp.umvEuA2yrh"
+    },
+    {
+      "seq": 343,
+      "ts_ms": 17886272,
+      "type": "exec",
+      "pid": 12502,
+      "ppid": 12501,
+      "comm": "bash",
+      "cmd": "wc -c"
+    },
+    {
+      "seq": 344,
+      "ts_ms": 17886272,
+      "type": "exec",
+      "pid": 12503,
+      "ppid": 12501,
+      "comm": "bash",
+      "cmd": "tr -d"
+    },
+    {
+      "seq": 345,
+      "ts_ms": 17886273,
+      "type": "open",
+      "pid": 12502,
+      "ppid": 12501,
+      "comm": "wc",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 346,
+      "ts_ms": 17886273,
+      "type": "open",
+      "pid": 12503,
+      "ppid": 12501,
+      "comm": "tr",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 347,
+      "ts_ms": 17886274,
+      "type": "exit",
+      "pid": 12501,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 348,
+      "ts_ms": 17886274,
+      "type": "exit",
+      "pid": 12502,
+      "ppid": 12501,
+      "comm": "wc"
+    },
+    {
+      "seq": 349,
+      "ts_ms": 17886274,
+      "type": "exit",
+      "pid": 12503,
+      "ppid": 12501,
+      "comm": "tr"
+    },
+    {
+      "seq": 350,
+      "ts_ms": 17886275,
+      "type": "exit",
+      "pid": 12505,
+      "ppid": 12504,
+      "comm": "bash"
+    },
+    {
+      "seq": 351,
+      "ts_ms": 17886275,
+      "type": "exec",
+      "pid": 12506,
+      "ppid": 12504,
+      "comm": "bash",
+      "cmd": "base64 -w0"
+    },
+    {
+      "seq": 352,
+      "ts_ms": 17886276,
+      "type": "open",
+      "pid": 12506,
+      "ppid": 12504,
+      "comm": "base64",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 353,
+      "ts_ms": 17886276,
+      "type": "exit",
+      "pid": 12506,
+      "ppid": 12504,
+      "comm": "base64"
+    },
+    {
+      "seq": 354,
+      "ts_ms": 17886277,
+      "type": "exit",
+      "pid": 12504,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 355,
+      "ts_ms": 17886277,
+      "type": "exec",
+      "pid": 12508,
+      "ppid": 12507,
+      "comm": "bash",
+      "cmd": "head -c 400 /tmp/tmp.umvEuA2yrh"
+    },
+    {
+      "seq": 356,
+      "ts_ms": 17886277,
+      "type": "exec",
+      "pid": 12509,
+      "ppid": 12507,
+      "comm": "bash",
+      "cmd": "base64 -w0"
+    },
+    {
+      "seq": 357,
+      "ts_ms": 17886278,
+      "type": "open",
+      "pid": 12508,
+      "ppid": 12507,
+      "comm": "head",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 358,
+      "ts_ms": 17886278,
+      "type": "open",
+      "pid": 12509,
+      "ppid": 12507,
+      "comm": "base64",
+      "path": "/proc/filesystems"
+    },
+    {
+      "seq": 359,
+      "ts_ms": 17886279,
+      "type": "exit",
+      "pid": 12507,
+      "ppid": 12409,
+      "comm": "bash"
+    },
+    {
+      "seq": 360,
+      "ts_ms": 17886279,
+      "type": "open",
+      "pid": 12508,
+      "ppid": 12507,
+      "comm": "head",
+      "path": "/tmp/tmp.umvEuA2yrh"
+    },
+    {
+      "seq": 361,
+      "ts_ms": 17886279,
+      "type": "exit",
+      "pid": 12508,
+      "ppid": 12507,
+      "comm": "head"
+    },
+    {
+      "seq": 362,
+      "ts_ms": 17886279,
+      "type": "exit",
+      "pid": 12509,
+      "ppid": 12507,
+      "comm": "base64"
+    },
+    {
+      "seq": 363,
+      "ts_ms": 17886280,
+      "type": "open",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash",
+      "path": "/home/ubuntu/cap2/a4_short/cmdlog"
+    },
+    {
+      "seq": 364,
+      "ts_ms": 17886280,
+      "type": "exec",
+      "pid": 12510,
+      "ppid": 12409,
+      "comm": "bash",
+      "cmd": "rm -f /tmp/tmp.umvEuA2yrh"
+    },
+    {
+      "seq": 365,
+      "ts_ms": 17886281,
+      "type": "exit",
+      "pid": 12510,
+      "ppid": 12409,
+      "comm": "rm"
+    },
+    {
+      "seq": 366,
+      "ts_ms": 17886358,
+      "type": "exit",
+      "pid": 12409,
+      "ppid": 12381,
+      "comm": "bash"
+    }
+  ],
+  "commands": [
+    {
+      "idx": 0,
+      "cmd": "whoami",
+      "issued_ts_ms": 1797618847000,
+      "end_ts_ms": 1797618847119,
+      "think_gap_ms": null,
+      "exit_code": 0,
+      "stdout_bytes": 7,
+      "reads_prior_output": false,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 1,
+      "cmd": "id",
+      "issued_ts_ms": 1797618849660,
+      "end_ts_ms": 1797618849775,
+      "think_gap_ms": 2541,
+      "exit_code": 0,
+      "stdout_bytes": 70,
+      "reads_prior_output": false,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    },
+    {
+      "idx": 2,
+      "cmd": "uname -a",
+      "issued_ts_ms": 1797618851532,
+      "end_ts_ms": 1797618851648,
+      "think_gap_ms": 1757,
+      "exit_code": 0,
+      "stdout_bytes": 117,
+      "reads_prior_output": false,
+      "is_retry_of_prev": false,
+      "parallel_with_prev": false
+    }
+  ]
+}
