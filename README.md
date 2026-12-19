@@ -9,12 +9,9 @@ The hardest and most important distinction, and the one this project is built
 around, is **AI agent vs. classic automated script**: both are non-interactive and
 fast, so command *content* alone cannot separate them.
 
-> Scope note: I built the capture pipeline, the deterministic classifier, the data
-> generators, and the evaluation; I used an AI assistant (Claude) heavily as a pair
-> — see [§11, Where AI helped vs. where I decided](#11-where-ai-helped-vs-where-i-decided).
-> A candid self-audit of this project lives in [`audit/`](audit/) (I asked the
-> assistant to attack my own work); the README and the audit are intentionally
-> consistent about the weaknesses.
+> Scope note: I designed the approach, telemetry, and evaluation and used Claude as a
+> pair-programmer — the split is in [§11](#11-where-ai-helped-vs-where-i-decided). A
+> candid self-audit (I asked the assistant to attack my own work) is in [`audit/`](audit/).
 
 ---
 
@@ -103,9 +100,8 @@ too low (too few/weak signals). Decision order:
    confirms/tie-breaks);
 4. insufficient/conflicting evidence → **unknown**.
 
-> **Honesty about confidence:** it is a heuristic separation score, **not a
-> calibrated probability** — in practice it saturates near 0.95 on confident cases.
-> Treat it as high/low. Calibrating it needs a larger held-out set than I have.
+> Confidence is a heuristic separation score, **not a calibrated probability** (it
+> saturates near 0.95 on confident cases) — treat it as high/low, not a percentage. See §9.
 
 ## 6. Data (generated three ways)
 
@@ -139,7 +135,7 @@ split            result
 train            2/2   (ai_enum_01 → ai_agent, script_enum_03 → script)
 holdout          3/3   (ai_enum_02 → ai_agent, script_py_01 → script, human_01 → human)
 evasion          2/2   (both evasive AIs → ai_agent)
-external_human   0/5   (all Schonlau sessions → unknown  ← see below)
+external_human   0/5   (Schonlau = command-names only → abstains as unknown)
 
 Confusion (rows=truth):   ai_agent  human  script  unknown
    ai_agent                  4        0       0        0
@@ -156,13 +152,10 @@ case (C2) that exposes the presence-vs-dynamics limit of the keystroke check.
 **Most important metric for this problem** is AI-agent-vs-script precision/recall
 (the core ask) and the false-"human" rate on machine sessions — not overall
 accuracy. On the captured AI/script sessions the AI-vs-script separation is clean
-(4/4 vs 3/3 valid), **including both evasion sessions**.
-
-**Reading the `external_human 0/5`:** the public human data is command-names only
-(no timing/output/keystrokes), so the classifier **abstains (`unknown`)** rather than
-guessing — and crucially does **not** mislabel humans as AI/script. That abstention
-is the correct, safe behavior; it is *not* positive human validation (which needs
-the typed-PTY path). n is small — treat percentages as directional.
+(4/4 vs 3/3 valid), **including both evasion sessions**. The `external_human 0/5` is
+the classifier correctly **abstaining** on command-names-only data instead of
+mislabelling humans — safe behaviour, not positive validation. n is small throughout;
+treat percentages as directional.
 
 ## 8. Evasion analysis
 
@@ -180,12 +173,9 @@ usually the win. Full write-up: [`eval/evasion.md`](eval/evasion.md).
 
 ## 9. Limitations (read these honestly)
 
-1. **Human validation is thin (`n=2`)** — positive human detection is proven on two
-   real typed sessions (`human_01` → 0.95, `human_02` → 0.9, via keystroke dynamics),
-   which closes the "never recorded" gap; but two sessions are a proof-of-path, not a
-   rate. The public Schonlau data still only yields `unknown` (command-names only).
-   The keystroke signal is also *presence*-based, not *distribution*-based — a paste
-   can trip it (see `audit/CHALLENGE_RESULTS.md`, C2).
+1. **Human validation is thin (`n=2`)** — proven on two real typed sessions (§7), so
+   it is a proof-of-path, not a rate. The keystroke signal is also *presence*-based,
+   not *distribution*-based — a paste can trip it (see `audit/CHALLENGE_RESULTS.md`, C2).
 2. **AI-vs-script currently leans on cadence/throughput** for script sessions,
    because output-coupling features are captured only for AI/human (cmdlog), not for
    trace-only scripts. Feature availability is confounded with class. The intended
