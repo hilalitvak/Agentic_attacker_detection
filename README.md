@@ -10,8 +10,9 @@ around, is **AI agent vs. classic automated script**: both are non-interactive a
 fast, so command *content* alone cannot separate them.
 
 > Scope note: I designed the approach, telemetry, and evaluation and used Claude as a
-> pair-programmer — the split is in [§11](#11-where-ai-helped-vs-where-i-decided). A
-> candid self-audit (I asked the assistant to attack my own work) is in [`audit/`](audit/).
+> pair-programmer — the split is in [Section 11](#11-where-ai-helped-vs-where-i-decided).
+> Honest limitations and the measured baseline-vs-improved evaluation are in
+> [Section 9](#9-limitations-read-these-honestly) and [`eval/EVALUATION.md`](eval/EVALUATION.md).
 
 > **v2 (hierarchical, abstaining).** After an adversarial review I split the single
 > actor verdict into four stages — **evidence quality → execution mode → actor →
@@ -24,7 +25,6 @@ fast, so command *content* alone cannot separate them.
 > committed 82% → 88%. Detection also now covers **operational behaviour** (sensitive/
 > inventory access, process enumeration, network fan-out), not only keystrokes/input.
 > Details: [`docs/ARCHITECTURE_V2.md`](docs/ARCHITECTURE_V2.md) ·
-> [`audit/ADVERSARIAL_REVIEW.md`](audit/ADVERSARIAL_REVIEW.md) ·
 > [`eval/EVALUATION.md`](eval/EVALUATION.md). Sections 7–9 below are updated for v2.
 
 ---
@@ -105,7 +105,7 @@ reads the command + output text and judges semantics (goal-directed reasoning,
 human tells vs. machine texture). It can break a tie and tune confidence but
 **never overrides a confident deterministic verdict and never flips a `script`**.
 This keeps the system mostly deterministic and auditable. Signal-by-signal design
-table: [`docs/PROPOSAL.md §4`](docs/PROPOSAL.md).
+table: [`docs/PROPOSAL.md` Section 4](docs/PROPOSAL.md).
 
 ## 5. How the verdict and confidence are formed
 
@@ -121,7 +121,7 @@ the classifier abstains. Decision order (v2):
 
 `confidence` is a **separation score capped by evidence quality** (high ≤ 0.9,
 medium ≤ 0.7, low ≤ 0.4), **not a calibrated probability** — treat it as high/low,
-not a percentage. See §9.
+not a percentage. See Section 9.
 
 ## 6. Data (generated three ways)
 
@@ -207,8 +207,7 @@ strips the speed/scale advantage that made AI automation worth running. Full wri
 5. **Synthetic + small**: a weak 1b agent, self-authored scripts, n ≈ 2–5 per class;
    `human_01/02` are a proof-of-path for the human signal, not a rate.
 
-The ranked issue list is in [`eval/EVALUATION.md`](eval/EVALUATION.md) and
-[`audit/ISSUES_AND_PRIORITIES.md`](audit/ISSUES_AND_PRIORITIES.md).
+The ranked issue list is in [`eval/EVALUATION.md`](eval/EVALUATION.md).
 
 ## 10. Scaling
 
@@ -231,9 +230,10 @@ I used Claude as a pair-programmer throughout. To be precise about the split:
 - **Where AI helped:** drafting the collector/normalizer/feature code from my spec
   and debugging it (bpftrace argv capture, millisecond timestamping, FIFO
   deadlocks); writing the eval harness; and running an adversarial self-audit of my
-  own project (`audit/`) that surfaced the cadence-proxy and capture-confound
-  weaknesses I now state up front.
-- **What I verified myself:** every number in §7 was executed, not asserted; I kept
+  own work that surfaced the cadence-proxy and capture-confound weaknesses, and the
+  v2 rework (evidence quality + execution-mode/actor split + abstention) that fixed
+  the resulting overclaiming — I state the remaining limits up front.
+- **What I verified myself:** every number in Section 7 was executed, not asserted; I kept
   the README and the self-audit consistent about the gaps.
 
 ## 12. Repository layout & how to run
@@ -246,8 +246,7 @@ data/        objectives.md, scripts/{enum.sh,recon_py.py,import_schonlau.py},
              sessions/*.json, challenge/*.json, EXTERNAL_DATA.md
 eval/        evaluate.py, EVALUATION.md, manifest.json, evasion.md
 docs/        PROPOSAL.md, ARCHITECTURE_V2.md
-audit/       ADVERSARIAL_REVIEW.md, CODE_AUDIT, ASSIGNMENT_COMPLIANCE, TESTING_PLAN,
-             INTERVIEW_PREPARATION, ISSUES_AND_PRIORITIES, CHALLENGE_RESULTS
+tests/       run_tests.py, fixtures.py, test_*.py
 ```
 
 ```bash

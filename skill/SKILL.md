@@ -131,7 +131,7 @@ python3 scripts/features.py <session.json>
 - **No positive AI attribution from behaviour alone** — by design. An AI agent and an
   adaptive script are indistinguishable without command-provenance / agent-identity /
   trace-integrity, which runtime syscalls don't provide; the verdict lists this under
-  `missing_evidence`. See `../audit/ADVERSARIAL_REVIEW.md` and `../eval/evasion.md`.
+  `missing_evidence`. See `../eval/evasion.md`.
 - **Wrapper/argv masking**: an AI driving a single wrapper binary reads as automated →
   `script` (a conservative false-negative, e.g. `b4_wrapped`). Tracked for future work.
 - A **paste** or **forged keystrokes** are not trusted as human; they abstain and are
