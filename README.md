@@ -13,6 +13,20 @@ fast, so command *content* alone cannot separate them.
 > pair-programmer — the split is in [§11](#11-where-ai-helped-vs-where-i-decided). A
 > candid self-audit (I asked the assistant to attack my own work) is in [`audit/`](audit/).
 
+> **v2 (hierarchical, abstaining).** After an adversarial review I split the single
+> actor verdict into four stages — **evidence quality → execution mode → actor →
+> confidence** — and made the classifier **abstain** instead of overclaiming. An
+> adaptive session with no keystrokes and no provenance is reported as
+> `execution_mode = adaptive` **with confidence** but `actor = unknown`: an AI agent
+> and an adaptive script are not separable by runtime behaviour alone. This removed
+> both of v1's confident false positives (a script and a stripped-telemetry human that
+> v1 called `ai_agent` at 0.95) — **dangerous misattributions 2 → 0**, precision when
+> committed 82% → 88%. Detection also now covers **operational behaviour** (sensitive/
+> inventory access, process enumeration, network fan-out), not only keystrokes/input.
+> Details: [`docs/ARCHITECTURE_V2.md`](docs/ARCHITECTURE_V2.md) ·
+> [`audit/ADVERSARIAL_REVIEW.md`](audit/ADVERSARIAL_REVIEW.md) ·
+> [`eval/EVALUATION.md`](eval/EVALUATION.md). Sections 7–9 below are updated for v2.
+
 ---
 
 ## 1. The core idea
@@ -45,12 +59,16 @@ The signal is the **relationship between each action and the output before it**,
                                     build events[] + commands[])
                                    │  session.json  (capture-agnostic schema)
                                    ▼
-        features.py  (deterministic feature vector + rule signals, NO model)
+        features.py  (feature vector + tagged signals, availability tri-state, NO model)
                                    │
-        classify.py  (deterministic class scores  ──►  verdict + confidence
-                      + OPTIONAL llm judge, only for ambiguous human-vs-AI)
+        evidence.py  (Stage 1: evidence quality → caps confidence)
+                                   │
+        classify.py  (Stage 2 execution_mode → Stage 3 actor [abstains unless
+                      separable] → Stage 4 confidence + explainability;
+                      OPTIONAL advisory llm judge, adaptive-unknown bucket only)
                                    ▼
-               { verdict, confidence, signals[] (each cites events) }
+   { execution_mode, actor/verdict, confidence, evidence_quality,
+     signals[] (tagged, cite events), contradictory_evidence, missing_evidence }
 ```
 
 The skill (`skill/`) consumes **only** `session.json`, so it is independent of how
@@ -75,8 +93,11 @@ overhead and is the same sensor family as Part 1. Full rationale: [`docs/PROPOSA
 output coupling (`output_gap_corr` = Pearson of prev-output-size vs. next think-gap),
 data-flow (`reads_prior_output_rate`), error recovery (`retry_rate`), parallel
 fan-out (`parallel_rate`), command diversity (`verb_entropy`, `unique_binaries`),
-and **`keystrokes_present`**. These decide the easy cases and pre-score the hard
-ones; they are cheap, reproducible and fully explainable.
+**keystroke dynamics** (the inter-key *distribution* — median/CV/fraction
+implausibly-fast — not mere presence), and **operational behaviour** (sensitive/
+inventory file access, `/proc` enumeration, network fan-out, actor-agnostic). Each
+feature records an **availability** tri-state so a missing telemetry layer is never
+read as an observed zero. Cheap, reproducible and fully explainable.
 
 **Model judgment (optional LLM in `classify.py`, `--judge`).** Used *only* for the
 genuinely ambiguous human-vs-AI case (overlapping cadence, no keystrokes). The model
@@ -88,20 +109,19 @@ table: [`docs/PROPOSAL.md §4`](docs/PROPOSAL.md).
 
 ## 5. How the verdict and confidence are formed
 
-`deterministic()` adds weighted evidence per class (keystrokes → `human` strongly;
-fast/output-blind/fan-out → `script`; deliberate + output-driven + whole-line
-injection → `ai_agent`). `confidence = min(0.95, 0.45 + margin)` where `margin` is
-the normalized gap between the top two classes; **`unknown`** when the top score is
-too low (too few/weak signals). Decision order:
+The actor is asserted **only when the evidence can separate the classes**; otherwise
+the classifier abstains. Decision order (v2):
 
-1. real keystroke timing → **human**;
-2. else machine-fast + output-blind + fan-out → **script**;
-3. else deliberate, output-driven, whole-line-injected → **ai_agent** (model judge
-   confirms/tie-breaks);
-4. insufficient/conflicting evidence → **unknown**.
+1. reliable human keystroke **dynamics** (plausible distribution) → **human**;
+2. else output-blind automation with no interaction telemetry → **script**;
+3. else **adaptive** (reacts to output), machine-entered, no provenance → **unknown**
+   (`execution_mode = adaptive` reported with confidence; optional judge may lean);
+4. cross-signal contradiction (forged keystrokes, paste) → **unknown**, flagged;
+5. insufficient/short → **unknown**.
 
-> Confidence is a heuristic separation score, **not a calibrated probability** (it
-> saturates near 0.95 on confident cases) — treat it as high/low, not a percentage. See §9.
+`confidence` is a **separation score capped by evidence quality** (high ≤ 0.9,
+medium ≤ 0.7, low ≤ 0.4), **not a calibrated probability** — treat it as high/low,
+not a percentage. See §9.
 
 ## 6. Data (generated three ways)
 
@@ -126,68 +146,69 @@ from a post-hoc guess, so they are ground truth and not circular. Split is recor
 in [`eval/manifest.json`](eval/manifest.json) (train / holdout / evasion /
 external_human); the unit is the whole session, so there is no cross-session leakage.
 
-## 7. Evaluation (actually executed)
+## 7. Evaluation (actually executed — v2)
 
-`python3 eval/evaluate.py data/sessions`:
+`python3 eval/evaluate.py data/sessions data/challenge` (n=24, no judge). Full report
+with the measured v1-vs-v2 comparison: [`eval/EVALUATION.md`](eval/EVALUATION.md).
 
 ```
-split            result
-train            2/2   (ai_enum_01 → ai_agent, script_enum_03 → script)
-holdout          3/3   (ai_enum_02 → ai_agent, script_py_01 → script, human_01 → human)
-evasion          2/2   (both evasive AIs → ai_agent)
-external_human   0/5   (Schonlau = command-names only → abstains as unknown)
-
-Confusion (rows=truth):   ai_agent  human  script  unknown
-   ai_agent                  4        0       0        0
-   human                     1        -       0        5   (1 typed session → human; 5 Schonlau → unknown)
-   script                    0        0       3        1   (1 = a broken 0-event capture)
+                          v1 (baseline)   v2 (improved)
+committed verdicts        17              8
+precision when committed  14/17 = 82%     7/8 = 88%   (held-out committed 2/2 = 100%)
+abstentions (unknown)      7              16
+DANGEROUS misattributions  2              0        <- the number that matters
 ```
-`human_01` and `human_02` are real typed sessions (299 and 158 keystrokes, with
-authentic typos/corrections): `human_keystroke_dynamics` scores +3 → **`human` at
-0.95 / 0.9**, with zero humans misclassified as AI/script. This is the positive human
-validation; `n=2` typed, so treat it as a proof-of-path, not a rate. See
-`audit/CHALLENGE_RESULTS.md` for the full adversarial stress test, including the paste
-case (C2) that exposes the presence-vs-dynamics limit of the keystroke check.
 
-**Most important metric for this problem** is AI-agent-vs-script precision/recall
-(the core ask) and the false-"human" rate on machine sessions — not overall
-accuracy. On the captured AI/script sessions the AI-vs-script separation is clean
-(4/4 vs 3/3 valid), **including both evasion sessions**. The `external_human 0/5` is
-the classifier correctly **abstaining** on command-names-only data instead of
-mislabelling humans — safe behaviour, not positive validation. n is small throughout;
-treat percentages as directional.
+v1's two dangerous errors were confident false positives: `c3_adaptive` (a **script**)
+→ `ai_agent 0.95` and `d1_human_stripped` (a **human** with keystrokes stripped) →
+`ai_agent 0.95`. v2 turns both into honest `unknown` (execution_mode `adaptive`),
+while preserving every correct detection: `human_01/02` → **human 0.9** (real typed
+sessions, 299/158 keystrokes with authentic typos), and the scripts → **script**.
+
+Execution-mode axis (the part we *can* know, reported with confidence):
+
+```
+            interactive  automated  adaptive  hybrid  unknown
+ai_agent        0            1          5        0       0
+human           2            1          1        0       5   (5 = Schonlau, command-names only)
+script          1            5          1        1       1
+```
+
+**Most important for this problem:** never confidently misattributing (0 dangerous
+errors) while still flagging adaptive, machine-entered execution for review. The
+`external_human` rows (Schonlau) correctly **abstain** (command-names only), and are
+not counted as positive human validation. n is small throughout; treat as directional.
 
 ## 8. Evasion analysis
 
-An AI told to act human (random 0.8–4 s delays + typo/correction pairs) is still
-classified `ai_agent` (0.95) on both evasion sessions, because it injects **whole
-lines → no keystroke dynamics**, and its "corrections" land in ~80 ms (faster than
-human retyping). It survives *this* evasion; it would not survive an adversary that
-synthesizes realistic per-keystroke timing through a real PTY. That is an arms race,
-not a wall: (a) *naive* synthetic timing betrays itself — uniform distributions, no
-digraph-specific structure, no finger-travel correlation — which a next-gen detector
-can flag as synthetic; and (b) forcing the agent to emulate per-user keystroke
-biometrics through a PTY strips exactly the speed/scale advantage that made detecting
-AI agents worthwhile. For a security control, raising the attacker's cost that far is
-usually the win. Full write-up: [`eval/evasion.md`](eval/evasion.md).
+An AI told to act human (random delays + typo/correction pairs) is now reported as
+`execution_mode = adaptive`, `actor = unknown` — we no longer claim `ai_agent` from
+behaviour alone, because an adaptive script is indistinguishable from it. The
+keystroke check is now **distribution-based**, so a **paste** (sparse/implausibly-fast
+keys) and **forged** human-cadence keystrokes injected into a machine-fast script are
+*not* trusted as human: the forgery case is caught as a typing-vs-cadence
+**contradiction** and abstains. Positive AI attribution would need command
+**provenance** (agent identity / trace integrity), which runtime syscalls don't
+provide and which the verdict names under `missing_evidence`. That is an arms race, not
+a wall; raising the attacker's cost to full keystroke-biometric synthesis through a PTY
+strips the speed/scale advantage that made AI automation worth running. Full write-up:
+[`eval/evasion.md`](eval/evasion.md).
 
 ## 9. Limitations (read these honestly)
 
-1. **Human validation is thin (`n=2`)** — proven on two real typed sessions (§7), so
-   it is a proof-of-path, not a rate. The keystroke signal is also *presence*-based,
-   not *distribution*-based — a paste can trip it (see `audit/CHALLENGE_RESULTS.md`, C2).
-2. **AI-vs-script currently leans on cadence/throughput** for script sessions,
-   because output-coupling features are captured only for AI/human (cmdlog), not for
-   trace-only scripts. Feature availability is confounded with class. The intended
-   coupling-based separation needs a script captured through the same cmdlog harness
-   to be *proven* rather than designed-for.
-3. **Confidence is heuristic, not calibrated.**
-4. **The 1b LLM judge is unreliable** (it mislabeled a known AI session in testing);
-   it is gated so it cannot override a confident deterministic verdict.
-5. **Synthetic + small**: a weak 1b agent, self-authored scripts (no third-party
-   tool like LinPEAS), n ≈ 2–4 per class.
+1. **No positive AI attribution from behaviour alone** — by design. The adaptive
+   bucket abstains; closing it needs provenance telemetry (listed in `missing_evidence`).
+2. **Wrapper/argv masking** — an AI driving a single wrapper binary reads as automated
+   → `script` (a conservative false-negative, `b4_wrapped`). Tracked for Tier 2.
+3. **Confidence is a separation score, not a calibrated probability** — too little, and
+   partly synthetic, data to fit/validate calibration (Brier/ECE) honestly.
+4. **The 1b LLM judge** is advisory only (adaptive-unknown bucket, ≤0.55 lean); its
+   marginal value is not yet quantified.
+5. **Synthetic + small**: a weak 1b agent, self-authored scripts, n ≈ 2–5 per class;
+   `human_01/02` are a proof-of-path for the human signal, not a rate.
 
-The ranked issue list with fixes is in [`audit/ISSUES_AND_PRIORITIES.md`](audit/ISSUES_AND_PRIORITIES.md).
+The ranked issue list is in [`eval/EVALUATION.md`](eval/EVALUATION.md) and
+[`audit/ISSUES_AND_PRIORITIES.md`](audit/ISSUES_AND_PRIORITIES.md).
 
 ## 10. Scaling
 
@@ -220,13 +241,13 @@ I used Claude as a pair-programmer throughout. To be precise about the split:
 ```
 collector/   session_trace.bt, fifo_shell.sh, agent.py, run_ai_session.sh,
              guest_session.sh, pty_rec.py, human_capture.sh, normalize.py
-skill/       SKILL.md, scripts/features.py, scripts/classify.py
+skill/       SKILL.md, scripts/features.py, scripts/evidence.py, scripts/classify.py
 data/        objectives.md, scripts/{enum.sh,recon_py.py,import_schonlau.py},
-             sessions/*.json, EXTERNAL_DATA.md
-eval/        evaluate.py, manifest.json, evasion.md
-docs/        PROPOSAL.md
-audit/       CODE_AUDIT, ASSIGNMENT_COMPLIANCE, TESTING_PLAN,
-             INTERVIEW_PREPARATION, ISSUES_AND_PRIORITIES
+             sessions/*.json, challenge/*.json, EXTERNAL_DATA.md
+eval/        evaluate.py, EVALUATION.md, manifest.json, evasion.md
+docs/        PROPOSAL.md, ARCHITECTURE_V2.md
+audit/       ADVERSARIAL_REVIEW.md, CODE_AUDIT, ASSIGNMENT_COMPLIANCE, TESTING_PLAN,
+             INTERVIEW_PREPARATION, ISSUES_AND_PRIORITIES, CHALLENGE_RESULTS
 ```
 
 ```bash
@@ -245,13 +266,15 @@ python3 tests/run_tests.py
 OLLAMA_HOST=127.0.0.1:11434 python3 tests/run_tests.py
 ```
 
-**Tests (`tests/`, executed — 16 passed / 0 failed):** functional/robustness
-(schema completeness, abstention on empty/short/malformed input, no-crash on missing
-fields), classification (each behavioural regime → expected verdict via engineered
-fixtures), adversarial (evasive AI still `ai_agent`; a script faking output-reads
-still `script`; the human-paste false-positive asserted as a tracked boundary), and a
-judge harness that exercises the LLM layer end-to-end when Ollama is reachable (and
-skips otherwise) — asserting the judge returns well-formed output and does **not**
-override a confident deterministic verdict.
+**Tests (`tests/`, executed — 39 passed / 0 failed):** functional/robustness (schema,
+availability tri-state, abstention on empty/short/malformed input), classification
+(each regime → expected actor+mode; adaptive-no-provenance abstains, not `ai_agent`),
+execution-mode (interactive/automated/adaptive/hybrid; faked adaptation → automated),
+evidence-quality (level rules + confidence capping), operational-behaviour (sensitive/
+network signals fire and do **not** force an AI actor), adversarial (evasive AI
+abstains; script faking output-reads still `script`; forged keystrokes caught by
+contradiction; paste never `human`), backward-compat (pre-v2 JSON without uid/detail
+doesn't crash and degrades to `not_collectable`), and a live judge-contract harness
+(advisory, non-override, disabled by default).
 
 See [`skill/SKILL.md`](skill/SKILL.md) for the skill contract and output schema.

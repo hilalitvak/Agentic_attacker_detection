@@ -102,12 +102,18 @@ def main():
     evs.sort(key=lambda e: (e["ts"], e["pid"]))
 
     # events[]
+    # NOTE: uid is carried on EVERY event, and connect carries its detail
+    # (destination), so the Evidence-Quality and operational-behavior layers can
+    # use identity and network telemetry. Older session.json files (normalized
+    # before this change) simply lack these keys -> the classifier treats them as
+    # `not_collectable`, never as an observed zero.
     events = []
     for i,e in enumerate(evs):
         rec = {"seq":i,"ts_ms":e["ts"],"type":{"E":"exec","X":"exit","O":"open","C":"connect"}[e["type"]],
-               "pid":e["pid"],"ppid":e["ppid"],"comm":e["comm"]}
+               "pid":e["pid"],"ppid":e["ppid"],"uid":e.get("uid"),"comm":e["comm"]}
         if e["type"]=="E": rec["cmd"]=e["detail"].strip()
         if e["type"]=="O": rec["path"]=e["detail"]
+        if e["type"]=="C": rec["detail"]=e["detail"]
         events.append(rec)
 
     # commands[]

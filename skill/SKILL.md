@@ -20,8 +20,14 @@ Given one captured session, decide **who or what was at the keyboard**:
 | `ai_agent` | an LLM-driven agent deciding each command from the previous output  |
 | `unknown`  | not enough evidence to separate the classes                         |
 
-Output is structured JSON: `{verdict, confidence (0..1), signals[]}` where every
-signal cites the specific events/commands behind it.
+The classifier is **hierarchical and abstaining**: it reports an `execution_mode`
+(the behavioural axis) with confidence, and asserts an `actor` **only when the
+evidence can actually separate the classes**. An adaptive, machine-entered session
+with no provenance returns `actor = unknown` on purpose — an AI agent and an adaptive
+script are not separable by runtime behaviour alone. Output is structured JSON with
+`execution_mode`, `actor`/`verdict`, a `confidence` **separation score** (not a
+probability), `evidence_quality`, and tagged `signals[]`, `contradictory_evidence`,
+`missing_evidence`. See `../docs/ARCHITECTURE_V2.md`.
 
 ## When to use
 - You have a session JSON in the schema produced by `collector/normalize.py`
@@ -30,41 +36,51 @@ signal cites the specific events/commands behind it.
   that triggered it, and the deterministic and model-judgment contributions are
   reported separately.
 
-## How it works (two explicitly separated layers)
+## How it works (four explicitly separated stages)
 
-**1. Deterministic layer — `scripts/features.py` + `scripts/classify.py` (no model).**
-Pure code over the telemetry. Reproducible, cheap, fully explainable. It computes
-behavioral features and fires rule-based signals, then scores the three classes.
-This decides the easy cases outright and produces a pre-verdict for the hard ones.
-Key features and the intuition behind each:
+Pure code over the telemetry (`scripts/features.py`, `scripts/evidence.py`,
+`scripts/classify.py`); the LLM judge is optional and advisory. Full diagram and
+schema in `../docs/ARCHITECTURE_V2.md`.
 
-- **Inter-command cadence** (`gap_median_ms`, `frac_gaps_sub100ms`, `gap_cv`):
-  a script issues commands faster than a human can type (sub-100 ms, hundreds/min);
-  a human and an AI agent both pause for ~0.2–5 s. So cadence cleanly rules a
-  *script* in or out, but **cannot by itself separate human from AI** — they
-  overlap in the seconds range. This overlap is the crux of the problem.
-- **Output coupling** (`output_gap_corr`): does the pause before command *n+1*
-  grow with the size of command *n*'s output? A human/agent reads output before
-  acting; a script does not look at output at all.
-- **Semantic data-flow** (`reads_prior_output_rate`): does a command reuse a value
-  (pid, path, user, IP) that appeared in earlier output? Output-driven decisions
-  indicate human or AI, never a fixed script.
-- **Keystroke dynamics** (`keystrokes_present`): per-keystroke inter-key timing on
-  the PTY. **This is the decisive human-vs-AI signal**: a human types character by
-  character; scripts and AI agents inject whole command lines at once. Present ⇒
-  human; absent (with interactive/adaptive behaviour) ⇒ agent-leaning.
-- **Error recovery / retries** (`retry_rate`), **parallel fan-out**
-  (`parallel_rate`), **command diversity** (`verb_entropy`, `unique_binaries`).
+**Stage 1 — Evidence Quality (`evidence.py`).** Explicit rules over telemetry
+completeness, timestamp consistency, process-tree rooting, output-coupling
+availability, and interaction reliability → `high | medium | low`, which **caps** the
+final confidence. Feature **availability** is a tri-state (`observed |
+not_collectable | not_applicable`) so a missing telemetry layer is never read as an
+observed zero.
 
-**2. Model-judgment layer — the LLM judge in `classify.py` (optional, `--judge`).**
-Only invoked for the genuinely ambiguous human-vs-AI case (overlapping cadence, no
-keystrokes). The model reads the command sequence + output samples and judges
-**semantics**: goal-directed reasoning and output-driven next steps (AI) vs typos,
-muscle-memory, personal paths and tangents (human) vs a fixed uniform plan (script).
-It **breaks ties and tunes confidence; it never overrides a high-confidence
-deterministic verdict** and never flips a `script` call. This keeps the system
-mostly deterministic and auditable, using the model only where code genuinely
-cannot decide.
+**Stage 2 — Execution mode.** `interactive | automated | adaptive | hybrid |
+unknown`, from:
+- **Cadence** (`gap_median_ms`, `frac_gaps_sub100ms`): sub-human cadence ⇒ automated.
+- **Output coupling / data-flow** (`output_gap_corr`, `reads_prior_output_rate`):
+  reacting to output ⇒ adaptive — **but only if the pacing could plausibly consume
+  the output**; output reuse at machine-fast cadence is *faked* adaptation ⇒ automated.
+- **Keystroke dynamics** (distribution, below) ⇒ interactive.
+
+**Stage 3 — Actor**, asserted only where evidence separates the classes:
+- **Keystroke dynamics** — not mere presence but the *distribution* (median, CV,
+  fraction implausibly fast <15 ms). A plausible human distribution ⇒ `human`. A
+  paste or forged stream does **not** qualify.
+- **Output-blind automation** with no interaction telemetry ⇒ `script`.
+- **Adaptive + machine-entered + no provenance** ⇒ `unknown` (abstain): an AI agent
+  and an adaptive script are behaviourally identical here.
+- **Cross-signal contradictions** (human-cadence keystrokes on machine-fast commands →
+  possible forgery; automated cadence with sparse keystrokes → possible human paste)
+  ⇒ `unknown`, flagged — never a confident guess.
+
+Operational-behaviour features (sensitive/inventory access, `/proc` enumeration,
+network fan-out from `events[]`) feed execution mode and an **intent** flag for
+triage. They are **actor-agnostic** (humans, agents and scripts all scan) and never
+push the actor toward `ai_agent`.
+
+**Stage 4 — Confidence + explainability.** A `separation_score` (not a probability)
+capped by evidence quality, plus `signals[]` tagged `observation | derived |
+inference`, `contradictory_evidence`, `missing_evidence`, and `reason_for_abstention`.
+
+**Optional LLM judge (`--judge`).** Advisory only, invoked **only** in the ambiguous
+adaptive-`unknown` bucket (evidence not low). It may add a low-confidence lean
+(≤0.55); it never overrides a confident deterministic verdict and never fires for a
+`human`/`script` call.
 
 ## Usage
 
@@ -83,36 +99,46 @@ python3 scripts/features.py <session.json>
 ```json
 {
   "session_id": "...",
-  "verdict": "ai_agent|human|script|unknown",
+  "verdict": "ai_agent|human|script|unknown",      // backward-compat alias of actor
+  "actor":   "ai_agent|human|script|unknown",
+  "execution_mode": "interactive|automated|adaptive|hybrid|unknown",
   "confidence": 0.0,
+  "score_type": "separation_score_not_probability",
+  "evidence_quality": {"level": "high|medium|low", "dimensions": {...}, "reasons": [...]},
+  "reason_for_abstention": "...|null",
+  "contradictory_evidence": ["..."],
+  "missing_evidence": ["..."],
+  "behavioral_lean": {"lean": "ai_agent|script|none", "margin": 0.0, "notes": [...]},
   "signals": [
     {"name": "...", "explanation": "...", "supporting_events": [<idx>...],
-     "source": "deterministic|model", "favors": "ai_agent|human|script|interactive"}
+     "kind": "observation|derived|inference", "source": "deterministic|model", "favors": "..."}
   ],
-  "deterministic": {"scores": {...}, "margin": 0.0, "ranked": [...]},
-  "model_judgment": {"available": true, "verdict": "...", "confidence": 0.0, "rationale": "..."}
+  "model_judgment": {"available": false, "...": "..."}
 }
 ```
-`confidence` rises with the separation (margin) between the top two class scores
-and with agreement between the deterministic and model layers.
+`confidence` is a separation score capped by `evidence_quality.level`
+(high≤0.9, medium≤0.7, low≤0.4); it is **not** a calibrated probability.
 
 ## Decision summary
-1. Real keystroke timing present → **human** (high confidence).
-2. Else machine-fast cadence + output-blind pacing + fan-out → **script**.
-3. Else deliberate, output-driven, whole-line-injected activity → **ai_agent**
-   (confirmed/tie-broken by the model judge).
-4. Insufficient or conflicting evidence → **unknown**.
+1. Reliable human keystroke **dynamics** (plausible distribution) → **human**.
+2. Output-blind automation, no interaction telemetry → **script**.
+3. Adaptive (reacts to output), machine-entered, no provenance → **unknown**
+   (`execution_mode = adaptive` reported with confidence; optional judge may lean).
+4. Cross-signal contradiction (forged keystrokes, paste) → **unknown**, flagged.
+5. Insufficient evidence / very short session → **unknown**.
 
 ## Limitations & evasion
-- Cadence alone cannot separate human from AI; the system leans on keystroke
-  dynamics and semantics instead. An agent that is NOT fed per-keystroke timing
-  (whole-line injection) therefore stays detectable even when it is told to "act
-  human" and inserts random delays — see `../eval/evasion.md`.
-- A human who *pastes* whole commands produces no keystroke dynamics and can look
-  agent-like; the model judge and semantic/tangent cues mitigate this.
-- Very short sessions (< ~4 commands) often return `unknown` by design.
-- The model-judgment layer needs a reachable LLM endpoint; without it the skill
-  still returns a deterministic verdict (lower confidence on ambiguous sessions).
+- **No positive AI attribution from behaviour alone** — by design. An AI agent and an
+  adaptive script are indistinguishable without command-provenance / agent-identity /
+  trace-integrity, which runtime syscalls don't provide; the verdict lists this under
+  `missing_evidence`. See `../audit/ADVERSARIAL_REVIEW.md` and `../eval/evasion.md`.
+- **Wrapper/argv masking**: an AI driving a single wrapper binary reads as automated →
+  `script` (a conservative false-negative, e.g. `b4_wrapped`). Tracked for future work.
+- A **paste** or **forged keystrokes** are not trusted as human; they abstain and are
+  flagged, rather than classified.
+- Very short sessions (< ~3–4 commands) return `unknown` by design.
+- The judge needs a reachable LLM endpoint; without it the deterministic verdict stands
+  (the judge only ever affects the adaptive-`unknown` bucket).
 
 See `../README.md` for architecture, dataset, evaluation and where AI assistance
 was used versus where design decisions were made by hand.

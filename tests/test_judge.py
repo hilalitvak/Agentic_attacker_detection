@@ -1,14 +1,14 @@
 """
-LLM-judge test harness.
+LLM-judge test harness (v2).
 
 Exercises the OPTIONAL model-judgment layer end-to-end against a live Ollama if one
-is reachable; otherwise SKIPS (never fails the suite for a missing model). When it
-runs, it asserts the judge path returns well-formed output and, importantly, that it
-does NOT override the confident deterministic verdict.
+is reachable; otherwise SKIPS (never fails the suite for a missing model).
 
-Honesty note: the local judge model (llama3.2:1b) is weak and in manual testing has
-produced an unreliable/contradictory rationale. This test therefore validates the
-*contract* (shape + non-override), not the correctness of the model's opinion.
+In v2 the judge is ADVISORY only, and runs only in the ambiguous bucket (adaptive
+mode, actor currently unknown, evidence not low). When it runs, this asserts the
+contract: well-formed output, a model signal attached, and - importantly - it may at
+most supply a LOW-confidence lean (<=0.55), never a high-confidence or contradictory
+verdict. The weak local model's opinion correctness is explicitly NOT asserted.
 """
 import os, json, urllib.request
 import _bootstrap
@@ -38,12 +38,18 @@ def test_judge_contract_if_available():
     assert mj.get("available") is True, mj
     assert mj["verdict"] in VERDICTS, mj["verdict"]
     assert 0.0 <= float(mj["confidence"]) <= 1.0
-    # the judge must not override a confident deterministic ai_agent verdict
-    assert r["verdict"] == "ai_agent", (r["verdict"], mj)
-    # a model_semantic_judgment signal should be attached
+    # advisory only: the judge may lean but never asserts a high-confidence actor
+    assert r["confidence"] <= 0.55, (r["confidence"], mj)
     assert any(s.get("source") == "model" for s in r["signals"])
 
 
 def test_judge_disabled_by_default():
-    r = classify(fx.ai_adaptive())            # no --judge
+    r = classify(fx.ai_adaptive())                 # no --judge
+    assert r["model_judgment"]["available"] is False
+
+
+def test_judge_not_invoked_for_confident_verdict():
+    # a confident deterministic human verdict must never call the judge
+    r = classify(fx.human_typed(), use_judge=True, host=HOST, model=MODEL)
+    assert r["actor"] == "human"
     assert r["model_judgment"]["available"] is False
